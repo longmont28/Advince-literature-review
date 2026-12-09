@@ -21,3 +21,6 @@ Same 20 TUNIMO participants; 96 independent historical ATAP treated patients wit
 
 ### Related pooled analysis — Jirovec 2024
 52 treated across TUNIMO (20, overlaps Papers 03/03B), TUNINTIL (17), PROTA (15). Early safety: fever 11/52, no DLT. Blood DNA, neutralizing activity, serum proteins and tissue IHC/RNA/mIF. Direct IHC 7/38. OS by direct biopsy detection 280 vs 190 days (8 vs 6; P=.0405), subsequent therapy confounding. No serial necrosis or quantitative temperature association reported. [Notes](../Literature/03C_TILT123_Systemic_2024.md). Composite positivity percentage/denominator discrepancy flagged.
+
+### LOKON003 — Hamid & Ekström-Rydén 2026
+24 patients, LOAd703 + atezolizumab. Fever 14/24, two grade 3 DLTs, MTD not reached. RECIST ORR 4/24; OS 19.3 months/PFS 3.4 months post hoc. Serial lesion size, no verified necrosis or temperature kinetics. Hexon-binding IgG and atezolizumab ADA; viral DNA/shedding deferred. Paired tissue NanoString and Olink, only soluble PD-L1 FDR-significant among circulating proteins. Related Paper 04C overlaps cohort. [Notes](../Literature/04B_LOAd703_LOKON003_2026.md).
