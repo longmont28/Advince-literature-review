@@ -77,3 +77,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 06B — SPICE
 [Review](Literature/06B_Enadenotucirev_SPICE_2023.md). 51 treated, 47 efficacy set; OS 16.0 months, PFS 1.6 months, ORR 2.1%. Supplement S4 acute IL6/MCP1 pg/mL, S5 persistent Th1 increases in two cases. Four main figures, three tables, five supplement figures reviewed from text; screenshot audit pending. Distinct trial from EVOLVE.
+
+## Paper 07 — DNX-2401
+[Review](Literature/07_DNX2401_Lang_2018.md). 37 treated; 25 treatment-only, 12 surgical cohort. Three protocol-defined CRs with delayed regression and >3-year PFS; tissue viral staining 6/11. Selected pathology-confirmed necrosis cases. Main PDF text, three figures and two tables reviewed; screenshots and supplement pending.
