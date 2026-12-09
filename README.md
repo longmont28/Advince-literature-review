@@ -110,3 +110,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 10D — Malvehy 2021 T-VEC monotherapy
 [Review](Literature/10D_TVEC_Monotherapy_Malvehy_2021.md). 111 treated, noninjected lesion CD8 median2.41-fold increase, no clear clinical association. PD-L1 and checkpoint-positive CTL increase. Distinct trial; 2018 abstract same cohort. HTML/PDF text reviewed, screenshot and supplement unavailable.
+
+## Paper 10E — Kaufman 2010
+[Review](Literature/10E_TVEC_Kaufman_2010.md). 11-person substudy of Senzer phase II n50, PBMC n4, matched lesions n2. Selected MART1-specific functional responses; Treg/Ts group comparisons nonsignificant. Six figure captions/text reviewed, visual audit pending.
