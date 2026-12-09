@@ -83,3 +83,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 07B — CAPTIVE / KEYNOTE-192
 [Review](Literature/07B_DNX2401_Pembrolizumab_Nassiri_2023.md). 49 safety/48 efficacy; ORR 10.4% primary efficacy endpoint not met; OS 12.5 months, 12-month OS 52.7%. Delayed CR at 15–18 months; six-month landmark analysis. Corrected ED Fig 6a in 2025. Main HTML and captions reviewed, PDF/table/supplement audit pending.
+
+## Paper 08 — VCN-01 intravenous phase I
+[Review](Literature/08_VCN01_GarciaCarbonero_2022.md). 42 treated, single viral administration; pooled PDAC ORR 50% in 22 evaluable, OS 13.35 mo, PFS 7.22 mo. PH20 pg/mL and distinct early/late immune kinetics. Indexed primary text reviewed; full PDF, plots and supplement pending.
