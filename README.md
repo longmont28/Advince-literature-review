@@ -86,3 +86,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 08 — VCN-01 intravenous phase I
 [Review](Literature/08_VCN01_GarciaCarbonero_2022.md). 42 treated, single viral administration; pooled PDAC ORR 50% in 22 evaluable, OS 13.35 mo, PFS 7.22 mo. PH20 pg/mL and distinct early/late immune kinetics. Indexed primary text reviewed; full PDF, plots and supplement pending.
+
+## Paper 08B — VIRAGE randomized phase IIb
+[Review](Literature/08B_VCN01_VIRAGE_2026.md). ITT OS HR .69 p=.196; FAS OS HR .57 p=.055 (authors report endpoint met; phase II alpha .10). PFS and DoR improved. Repeat-dose and liver safety observations, postrandomization selection caveats. Full text/figures/SAP audit pending.
