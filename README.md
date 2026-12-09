@@ -89,3 +89,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 08B — VIRAGE randomized phase IIb
 [Review](Literature/08B_VCN01_VIRAGE_2026.md). ITT OS HR .69 p=.196; FAS OS HR .57 p=.055 (authors report endpoint met; phase II alpha .10). PFS and DoR improved. Repeat-dose and liver safety observations, postrandomization selection caveats. Full text/figures/SAP audit pending.
+
+## Paper 08C — VCN-01 stromal disruption
+[Review](Literature/08C_VCN01_Stroma_BazanPeregrino_2021.md). Eight patients; local lesion control despite distant progression; fatal hemorrhage associated with extensive necrosis; PH20 and elastography. Six main figure descriptions reviewed; screenshot and supplement audit pending.
