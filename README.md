@@ -63,3 +63,6 @@ LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity 
 
 ### Paper 04D full PDF audit
 Seven main figures verified from reader-supplied PDF, including Figures 6–7 response/OS, cross-modal correlations and Cox analyses. Supersedes earlier partial review. Supplements pending. RADNET has NPX and pg/mL per user; verify calibration and QC. Parent clinical article Clin Cancer Res 2026;32:3157–68 is next.
+
+## Paper 04E — LOKON002 clinical trial
+[Clinical review](Literature/04E_LOAd703_LOKON002_Clinical_2026.md). Same 41 patients as 04D. Primary abstract verified; full PDF restricted. Fever 76%, chills 39%, fatigue 34%; ORR by dose 0/25/12%. Full survival and figure/table audit pending.
