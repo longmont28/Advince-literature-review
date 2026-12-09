@@ -107,3 +107,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 10C — Ribas Cell 2017
 [Review](Literature/10C_TVEC_Ribas_Cell_2017.md). 21 patients; confirmed ORR62%, virus-only run-in paired biopsy, CD8/IFNG/PD-L1 tissue changes, no blood-response associations after FDR. 2018 correction to Fig2/S3. Accepted manuscript and all figure legends reviewed; images and supplementary table cells pending.
+
+## Paper 10D — Malvehy 2021 T-VEC monotherapy
+[Review](Literature/10D_TVEC_Monotherapy_Malvehy_2021.md). 111 treated, noninjected lesion CD8 median2.41-fold increase, no clear clinical association. PD-L1 and checkpoint-positive CTL increase. Distinct trial; 2018 abstract same cohort. HTML/PDF text reviewed, screenshot and supplement unavailable.
