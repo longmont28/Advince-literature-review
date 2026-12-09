@@ -41,3 +41,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 **ONCOS-102 second audit:** Figure 1 serum pg/mL at 0/6/24 h; Figure 7 tissue-marker correlations with observed OS r=.71–.87, nominal P=.0003–.009. No formal temperature correlation or cycle-by-time interaction. Exact graph digitization pending; cross-platform absolute concentrations require caution.
 
 [EVOLVE notes](../Literature/06_Enadenotucirev_EVOLVE_2019.md): 61 treated, schedule-dependent attenuation, five patients SD >12 weeks. Figure image and supplement audit pending.
+
+### SPICE — Fakih 2023
+51 treated, 47 efficacy set; distinct trial registration from EVOLVE. EnAd + PD1 blockade. Fever 25/51 all-cause TEAE; 7 DLT patients; MTD/MFD not reached. OS 16.0 mo (12.6–28.8), PFS 1.6 mo (1.6–2.9), ORR 1/47. S4 IL6/CCL2 acute pg/mL, S5 IFNG/IL12p70/IL17A persistent in two cases. Blood/tissue DNA, binding antibodies, paired tissue IHC and PBMC activation. No systematic necrosis or quantitative temperature association. [Notes](../Literature/06B_Enadenotucirev_SPICE_2023.md). Main/supplement text reviewed; graphical concentration values pending.
