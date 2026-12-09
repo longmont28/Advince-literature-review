@@ -65,3 +65,6 @@ HSV-1 + PD1 blockade, neoadjuvant surgery/adjuvant treatment. 30 treated, 27 res
 
 ### OrienX010 monotherapy — Cui 2022
 26 treated; fever19/26, no DLT, ORR5/26, PFS2.9mo, OS19.2mo. Any lesion decrease injected53/97, regional20/37, distant1/6; lesion-level not patient ORR. Transient HSV DNA, PCR not product-specific, serum binding antibody ELISA, GM-CSF pg/mL in two selected cases. Exploratory baseline NanoString and LDH Cox association. No quantified necrosis or broad acute cytokine kinetics. [Notes](../Literature/09B_OrienX010_Monotherapy_Cui_2022.md). Main and supplementary text reviewed; original images and numerical discrepancies pending.
+
+### T-VEC OPTiM — Andtbacka 2015
+ITT295/141, safety292/127. Randomized vs GM-CSF; DRR16.3/2.1%, ORR26.4/5.7%, OS23.3/18.9mo HR.79 p=.051. Fever43/9% all-cause; no related death. 42/78 responders had prior progression; TTF not PFS. No systematic necrosis or acute cytokine kinetics. 2016 lesion analysis and 2019 final OS are same cohort, not independent. [Notes](../Literature/10_TVEC_OPTiM_Andtbacka_2015.md). Original PDF text verified, screenshots failed.
