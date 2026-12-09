@@ -18,3 +18,6 @@ For every completed extraction, record source URL, figure/table, analysis popula
 
 ### Related translational analysis — TUNIMO 2025
 Same 20 TUNIMO participants; 96 independent historical ATAP treated patients with paired blood counts. ALC/CT association and exploratory OS comparisons, serial tissue IHC/transcriptomics, serum proteins and PBMC flow. Not independent replication of the parent trial; no new safety or necrosis endpoint extraction. [Notes](../Literature/03B_TILT123_Lymphocyte_2025.md).
+
+### Related pooled analysis — Jirovec 2024
+52 treated across TUNIMO (20, overlaps Papers 03/03B), TUNINTIL (17), PROTA (15). Early safety: fever 11/52, no DLT. Blood DNA, neutralizing activity, serum proteins and tissue IHC/RNA/mIF. Direct IHC 7/38. OS by direct biopsy detection 280 vs 190 days (8 vs 6; P=.0405), subsequent therapy confounding. No serial necrosis or quantitative temperature association reported. [Notes](../Literature/03C_TILT123_Systemic_2024.md). Composite positivity percentage/denominator discrepancy flagged.
