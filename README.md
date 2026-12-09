@@ -45,3 +45,6 @@ TUNIMO links clinical outcomes with blood counts, viral DNA, neutralization, tis
 
 ## Paper 03B — lymphocyte biomarker follow-up
 [Detailed review](Literature/03B_TILT123_Lymphocyte_2025.md). Same 20 TUNIMO patients plus 96 historical ATAP patients with paired counts. Early ALC change associated with OS; tissue findings caution against equating acute blood decline with infiltration. Baseline and post-dose proteomics must be distinguished. Indexed main article reviewed; PDF and supplement audit pending.
+
+## Paper 03C — systemic TILT-123 translational study
+[Detailed notes](Literature/03C_TILT123_Systemic_2024.md). Pooled 52 patients (20 TUNIMO, 17 TUNINTIL, 15 PROTA). Direct viral IHC 7/38; composite signs and direct detection are different endpoints. OS association in 14 biopsy-evaluable patients is exploratory. TUNIMO overlaps Papers 03 and 03B. Main text and captions reviewed; table image and supplement audit pending.
