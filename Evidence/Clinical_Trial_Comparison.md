@@ -62,3 +62,6 @@ Randomized GnP comparison, publication ITT 53/48, FAS 48/48. OS 10.6/8.6 mo ITT 
 
 ### OrienX010 — Liu 2024
 HSV-1 + PD1 blockade, neoadjuvant surgery/adjuvant treatment. 30 treated, 27 resected; ORR 36.7%, pathological response 77.8%, MPR33.3%; RFS 1/2yr85.2/81.5%, EFS83/73%, OS96/90%. Combination fever22/30; ori-alone fever3/30. Olink 16 paired serum patients baseline/week6, NPX processing, no verified pg/mL. IFNG/GZMA/CXCL10/IL12 increased in both groups. No quantified CT necrosis. Main figures/tables visually audited, supplement inaccessible, reported pNR and MPR denominators inconsistent. [Notes](../Literature/09_OrienX010_Toripalimab_Liu_2024.md).
+
+### OrienX010 monotherapy — Cui 2022
+26 treated; fever19/26, no DLT, ORR5/26, PFS2.9mo, OS19.2mo. Any lesion decrease injected53/97, regional20/37, distant1/6; lesion-level not patient ORR. Transient HSV DNA, PCR not product-specific, serum binding antibody ELISA, GM-CSF pg/mL in two selected cases. Exploratory baseline NanoString and LDH Cox association. No quantified necrosis or broad acute cytokine kinetics. [Notes](../Literature/09B_OrienX010_Monotherapy_Cui_2022.md). Main and supplementary text reviewed; original images and numerical discrepancies pending.
