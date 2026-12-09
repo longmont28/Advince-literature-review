@@ -71,3 +71,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 [Review](Literature/05_ONCOS102_Ranki_2016.md). 12 patients; repeated serum IL6/IL8 pg/mL at 0/6/24 h; fever in all, no formal temperature correlation. OS 8.5 months ITT, PFS 2.9 months. Nine main figure captions and three tables reviewed from HTML/PDF text; original graph image audit pending.
 
 **Paper 05 second audit:** Reopened original 18-page PDF text; verified Figure 1 concentration units and Figure 7 correlation ranges. Original graph screenshots remain inaccessible, so exact IL6/IL8 plot values and marker-specific correlation mapping remain pending.
+
+## Paper 06 — EVOLVE
+[Review](Literature/06_Enadenotucirev_EVOLVE_2019.md). 61 treated; acute IFNG/IL6/CCL2/TNF attenuation on repeat exposure, interval-dependent recovery for some proteins; fever 45/61. Five figures and two tables reviewed in text, images and supplements pending. No reported median OS/PFS. Important counterpoint to repeated-response amplification.
