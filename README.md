@@ -113,3 +113,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 10E — Kaufman 2010
 [Review](Literature/10E_TVEC_Kaufman_2010.md). 11-person substudy of Senzer phase II n50, PBMC n4, matched lesions n2. Selected MART1-specific functional responses; Treg/Ts group comparisons nonsignificant. Six figure captions/text reviewed, visual audit pending.
+
+## Paper 11 — AdVince preclinical evaluation
+[Review](Literature/11_AdVince_Preclinical_Yu_2017.md). Product-specific human-derived ex vivo evidence, not clinical trial. Fig6 MSD pg/mL blood-loop assay; full text/images and 73-fold direction pending verification.
