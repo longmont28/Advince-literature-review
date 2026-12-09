@@ -5,7 +5,7 @@ This is a reading tracker, not a systematic review. NR means not yet extracted, 
 | Study | Virus class | Safety | Serial imaging/necrosis | OS/PFS | Vital signs | Viral DNA / antibodies | Immune profiling |
 |---|---|---|---|---|---|---|---|
 | Au 2007 | Adenovirus | Hepatic chemistry | Serial CT observations | NR | NR | DNA discussed; antibodies NR | Inflammation discussed |
-| Reid 2002 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
+| Reid 2002 | Adenovirus | Reversible hepatic and systemic events | Not extracted | Not extracted | Not extracted | Blood DNA and neutralizing antibodies | Early inflammatory and later IL-10 responses |
 | TILT-123 TUNIMO | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | LOAd703 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | ONCOS-102 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
