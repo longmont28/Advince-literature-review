@@ -10,7 +10,7 @@ For each paper extract experimental design, analysis populations, endpoints, rep
 |---|---|---|
 | [01 — Au et al., ONYX-015 (2007)](Literature/01_ONYX015_Au_2007.md) | Hepatic safety and serial imaging | Initial review |
 | [02 — Reid et al., ONYX-015 (2002)](Literature/02_ONYX015_Reid_2002.md) | Clinical, viral and immune endpoints | Full-text reviewed |
-| 03 — TILT-123 TUNIMO | Phase I clinical and immune outcomes | Planned |
+| [03 — TILT-123 TUNIMO](Literature/03_TILT123_TUNIMO_2024.md) | Phase I clinical and immune outcomes | Main figures reviewed; PDF audit pending |
 | 04 — LOAd703 LOKON001 | Antiviral immunity | Planned |
 | 05 — ONCOS-102 | Fever and cytokines | Planned |
 | 06 — Enadenotucirev EVOLVE | Repeated exposure | Planned |
@@ -39,3 +39,6 @@ Au et al. examined hepatic tolerability in a 17-patient subset of a 35-patient c
 
 ## Paper 02 — key takeaways
 Full publisher PDF reviewed (7 figures, 2 tables). Reid et al. reported early inflammatory and later regulatory cytokine changes, an unusual severe reversible inflammatory event, and serial CT examples with early swelling and later changes in enhancement and size. Vital signs were monitored, but no cohort-level temperature–cytokine correlation or median OS/PFS was reported. The combination phase and older response criteria limit efficacy comparisons. See the detailed note for denominator discrepancies, figure-by-figure extraction and manuscript applications.
+
+## Paper 03 — key takeaways
+TUNIMO links clinical outcomes with blood counts, viral DNA, neutralization, tissue findings and proteomics. Median OS/PFS reported; post-day-78 response grouping requires bias-aware interpretation. Repeated inflammatory responses are precedent for RADNET, not proof of novelty. Direct full-text access blocked; table and supplement audit pending.
