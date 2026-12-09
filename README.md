@@ -101,3 +101,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 10 — T-VEC OPTiM
 [Review](Literature/10_TVEC_OPTiM_Andtbacka_2015.md). Randomized phase III, ITT 436; DRR16.3% vs2.1%, OS23.3 vs18.9mo p=.051. Delayed response, distinct lesion-level 2016 and final 2019 same-cohort reports. Main/appendix PDF text reviewed; visual audit pending.
+
+## Paper 10B — MASTERKEY-265
+[Review](Literature/10B_TVEC_MASTERKEY265_Chesney_2023.md). Randomized 692; PFS HR .86 p=.13, OS HR .96 p=.74; both primary endpoints not met, stopped for futility. ORR/DRR descriptive; phase Ib immune activation not proof of added benefit. PDF text and main figure descriptions reviewed; visual and supplement audit pending.
