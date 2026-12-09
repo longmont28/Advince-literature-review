@@ -74,3 +74,6 @@ Randomized double-blind 346/346, T-VEC+pembrolizumab vs placebo+pembrolizumab. P
 
 ### T-VEC + pembrolizumab — Ribas 2017 phase Ib
 21 treated; confirmed ORR13/21, CR7/21, OS/PFS NR; fever43%, no DLT. Week6 pre-pembro biopsy: CD8 increased8/12 injected lesions; IFNG mRNA1.63-fold p=.0004 injected, 1.41 p=.17 noninjected. PD-L1 increased8/10 injected,2/4 noninjected. Blood CD4/CD8 and PD1/TIM3 changes; no response associations survived FDR. No verified acute pg/mL or necrosis endpoint. Separate cohort from negative randomized phase III, same registration. 2018 erratum applied; images/supplement cells pending. [Notes](../Literature/10C_TVEC_Ribas_Cell_2017.md).
+
+### T-VEC monotherapy — Malvehy 2021
+NCT02366195,111 treated, ORR27.9%, DRR21.6%, OS NR, TTF8.1mo. Fever53/111. Week6 noninjected biopsy from different lesion than baseline; CD8 median2.41-fold n59; paired mIF n25, PD-L1 IHC n50 +7.86 pp. CD8 not associated with clinical endpoints; exploratory PD-L1 baseline DRR association. No verified circulating cytokines/IFNG or necrosis. [Notes](../Literature/10D_TVEC_Monotherapy_Malvehy_2021.md). Primary text reviewed, visual/supplement pending.
