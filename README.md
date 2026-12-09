@@ -95,3 +95,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 09 — OrienX010 + toripalimab
 [Review](Literature/09_OrienX010_Toripalimab_Liu_2024.md). 30 treated, 27 surgery, ORR 11/30, pathological response 21/27, MPR 9/27. Olink paired serum n16 at baseline/week6, IFNG/GZMA/CXCL10/IL12 increased in both groups. All 4 main figures and 3 tables visually audited; supplement inaccessible; multiple denominator discrepancies flagged.
+
+## Paper 09B — OrienX010 monotherapy
+[Review](Literature/09B_OrienX010_Monotherapy_Cui_2022.md). 26 patients; ORR19.2%, PFS2.9mo, OS19.2mo; injected/regional/distant lesion responses distinguished; selected GM-CSF ELISA pg/mL cases. Main and supplement PDF text/figure descriptions retrieved; screenshot audit pending.
