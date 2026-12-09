@@ -57,3 +57,6 @@ LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity 
 
 ## Paper 04C — LOKON003 immune remodeling
 [Detailed review](Literature/04C_LOAd703_Myeloid_Tcell_2026.md). Same 24 patients as Paper 04B. Tissue DC/T-cell/NK signatures and circulating CD8 effector-memory changes coexist with regulatory/myeloid signals; no multivariable survival association survived. Main HTML and six figure captions verified; PDF figures and supplement audit pending. HMP formula ambiguity and CD8–OS direction inconsistency flagged.
+
+## Paper 04D — LOKON002 pancreatic immune remodeling
+[Detailed review](Literature/04D_LOAd703_LOKON002_2026.md). 41 treated, 29 pancreatic cancer, 14 paired pancreatic biopsies. Th1-associated plasma changes, tissue adaptive signatures and exploratory survival/response associations. Separate LOKON002 trial; do not double count with its parent clinical paper. Primary indexed sections reviewed; direct full text, original figures and supplements pending.
