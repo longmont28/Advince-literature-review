@@ -1,1 +1,38 @@
-# Advince-literature-review
+# AdVince clinical literature review
+
+Journal-club knowledge base supporting the RADNET manuscript. Public literature only; no confidential or unpublished patient-level data.
+
+## Reading workflow
+For each paper extract experimental design, analysis populations, endpoints, reported results, statistical methods, figures/tables, discussion, limitations and manuscript applications. Separate published observations from our research hypotheses.
+
+## Reading index
+| Paper | Topic | Status |
+|---|---|---|
+| [01 — Au et al., ONYX-015 (2007)](Literature/01_ONYX015_Au_2007.md) | Hepatic safety and serial imaging | Initial review |
+| [02 — Reid et al., ONYX-015 (2002)](https://pubmed.ncbi.nlm.nih.gov/12414631/) | Clinical, viral and immune endpoints | Next |
+| 03 — TILT-123 TUNIMO | Phase I clinical and immune outcomes | Planned |
+| 04 — LOAd703 LOKON001 | Antiviral immunity | Planned |
+| 05 — ONCOS-102 | Fever and cytokines | Planned |
+| 06 — Enadenotucirev EVOLVE | Repeated exposure | Planned |
+| 07 — DNX-2401 | Delayed imaging changes | Planned |
+| 08 — VCN-01 | Viral DNA and neutralization | Planned |
+| 09 — OrienX010 | Imaging versus pathology | Planned |
+| 10 — TILT-123 translational studies | Immune correlates | Planned |
+| 11 — AdVince preclinical publication | Clinical rationale | Planned |
+| 12 — NET and CgA literature | Prognosis and biomarkers | Planned |
+| 13 — OV reviews | General context | Planned |
+
+## Paper 01 — key takeaways
+Au et al. examined hepatic tolerability in a 17-patient subset of a 35-patient clinical program. Serial pre-infusion liver chemistry and acute post-infusion measurements help distinguish cumulative changes from transient abnormalities. Serial imaging observations motivate a separate analysis of necrosis. These findings do not establish clinical efficacy for another product. Exact statistics and figure mapping remain to be verified against full text.
+
+## Cross-study evidence
+[Clinical evidence matrix](Evidence/Clinical_Trial_Comparison.md)
+
+## Manuscript principles
+- Report OS and PFS with censoring, confidence intervals and risk sets.
+- Separate RECIST response from radiologically reported necrosis. Persistent necrotic appearance does not establish ongoing tumour destruction.
+- Separate pre-cycle baseline changes from acute within-cycle responses and changes in response timing.
+- Analyze temperature and vital signs alongside clinical adverse events and circulating inflammation.
+- Circulating CgA is not a direct measure of lesion-specific CHGA expression or promoter activity.
+- Viral DNA detection is not proof of infectious virus or productive replication.
+- Distinguish exploratory associations from causal or predictive claims.
