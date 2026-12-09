@@ -56,3 +56,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 
 ### VIRAGE — Garcia-Carbonero 2026
 Randomized GnP comparison, publication ITT 53/48, FAS 48/48. OS 10.6/8.6 mo ITT p=.196; FAS 10.8/8.6 p=.055. PFS 5.6/4.6 ITT, 7.0/4.6 FAS. DoR 11.2/5.4 mo. Serious virus-related events 22.6%; second-dose toxicity lower descriptively; ED2 ALT/AST grade heatmaps, ED3 DNA/NAb trajectories. No verified cytokine concentration or necrosis endpoint. Cycle4 subgroup not randomized dose comparison. [Notes](../Literature/08B_VCN01_VIRAGE_2026.md). Abstract and extended captions verified; main figure/table and SAP audit pending.
+
+### VCN-01 intratumoral — Bazan-Peregrino 2021
+8 PDAC patients, distinct NCT02045589; fever 4/8, DLT 3/8, one related fatal hemorrhage with extensive CT necrosis. Injected lesions stable/smaller in 8/8; seven progressed via distant/new lesions. Tissue DNA 6/6 post-treatment, PH20 baseline-subtracted pg/mL, reduced EUS stiffness in five plotted patients. No verified median OS/PFS or acute cytokine kinetics. [Notes](../Literature/08C_VCN01_Stroma_BazanPeregrino_2021.md). Indexed PDF text reviewed; screenshot and supplementary cells pending.
