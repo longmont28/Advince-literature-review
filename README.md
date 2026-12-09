@@ -54,3 +54,6 @@ LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity 
 
 ## Paper 04B — LOKON003
 [Detailed review](Literature/04B_LOAd703_LOKON003_2026.md). 24 PD-1 refractory melanoma patients; LOAd703 + atezolizumab. OS 19.3 months, PFS 3.4 months (post hoc). Only soluble PD-L1 survived Olink FDR correction; tissue survival-group signals nominal only. Main HTML and captions reviewed; complete table/supplement audit pending. Relevant to RADNET statistics and ELC-201 clinical precedent, not product-specific safety proof.
+
+## Paper 04C — LOKON003 immune remodeling
+[Detailed review](Literature/04C_LOAd703_Myeloid_Tcell_2026.md). Same 24 patients as Paper 04B. Tissue DC/T-cell/NK signatures and circulating CD8 effector-memory changes coexist with regulatory/myeloid signals; no multivariable survival association survived. Main HTML and six figure captions verified; PDF figures and supplement audit pending. HMP formula ambiguity and CD8–OS direction inconsistency flagged.
