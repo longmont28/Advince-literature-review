@@ -15,3 +15,6 @@ This is a reading tracker, not a systematic review. NR means not yet extracted, 
 | OrienX010 | HSV-1 | Pending | Pending | Pending | Pending | Pending | Pending |
 
 For every completed extraction, record source URL, figure/table, analysis population, timepoint, denominator, effect estimate and uncertainty. Distinguish unreported, unmeasured, null and not yet extracted. Avoid pooling overlapping clinical cohorts.
+
+### Related translational analysis — TUNIMO 2025
+Same 20 TUNIMO participants; 96 independent historical ATAP treated patients with paired blood counts. ALC/CT association and exploratory OS comparisons, serial tissue IHC/transcriptomics, serum proteins and PBMC flow. Not independent replication of the parent trial; no new safety or necrosis endpoint extraction. [Notes](../Literature/03B_TILT123_Lymphocyte_2025.md).
