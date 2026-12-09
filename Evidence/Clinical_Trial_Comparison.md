@@ -71,3 +71,6 @@ ITT295/141, safety292/127. Randomized vs GM-CSF; DRR16.3/2.1%, ORR26.4/5.7%, OS2
 
 ### MASTERKEY-265 — Chesney 2023
 Randomized double-blind 346/346, T-VEC+pembrolizumab vs placebo+pembrolizumab. PFS14.3/8.5mo HR.86 p=.13; OS HR.96 p=.74; final HR.97. ORR48.6/41.3%, DRR42.2/34.1%, descriptive. TRAE fever35.1/5.0%; four vs one related fatal events. Baseline PD-L1 IHC, no verified serial cytokine or necrosis endpoint. Phase Ib mechanistic evidence separate; no proven added survival benefit. [Notes](../Literature/10B_TVEC_MASTERKEY265_Chesney_2023.md). Safety denominator/abstract discrepancy flagged; PDF screenshot and supplement pending.
+
+### T-VEC + pembrolizumab — Ribas 2017 phase Ib
+21 treated; confirmed ORR13/21, CR7/21, OS/PFS NR; fever43%, no DLT. Week6 pre-pembro biopsy: CD8 increased8/12 injected lesions; IFNG mRNA1.63-fold p=.0004 injected, 1.41 p=.17 noninjected. PD-L1 increased8/10 injected,2/4 noninjected. Blood CD4/CD8 and PD1/TIM3 changes; no response associations survived FDR. No verified acute pg/mL or necrosis endpoint. Separate cohort from negative randomized phase III, same registration. 2018 erratum applied; images/supplement cells pending. [Notes](../Literature/10C_TVEC_Ribas_Cell_2017.md).
