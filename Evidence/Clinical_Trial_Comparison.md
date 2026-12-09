@@ -9,7 +9,7 @@ This is a reading tracker, not a systematic review. NR means not yet extracted, 
 | TILT-123 TUNIMO | Adenovirus | No DLT; AE table | CT/PET and case necrosis | OS 124.5 d; PFS 87.5 d | Vital signs monitored; temperature analysis not verified | Blood DNA, antibodies, tissue staining | Serum proteomics and tissue IHC |
 | LOAd703 LOKON001 | Adenovirus | 21 treated; one DLT; MTD not reached | Serial SLD; no verified necrosis endpoint | OS 9.3 mo activity/8.7 mo safety; PFS 5.4 mo activity | Fever 14/21 virus-attributed; quantitative temperature not verified | Hexon binding IgG; not neutralization | ELISpot and CD8 memory flow; no verified Olink |
 | ONCOS-102 | Adenovirus | Fever 12/12; no DLT | RECIST/PET; no systematic necrosis | OS 8.5 mo ITT; PFS 2.9 mo | Fever coincident with cytokines, no quantitative correlation | Blood DNA, shedding and functional NAb | Serum CBA pg/mL IL6/IL8 at 0/6/24 h; IHC, ELISpot, microarray |
-| EVOLVE | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
+| Enadenotucirev EVOLVE | Adenovirus | Fever 45/61; final MTD determined | Single biopsy necrosis; no serial CT necrosis | Median OS/PFS not reported | Acute AE events per dose decrease; no formal temperature correlation | Blood DNA, binding antibodies, infectivity | IFNG/IL6/CCL2/TNF ng/L = pg/mL; repeat-dose attenuation |
 | DNX-2401 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | VCN-01 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | OrienX010 | HSV-1 | Pending | Pending | Pending | Pending | Pending | Pending |
@@ -39,3 +39,5 @@ Same 41 patients as Wenthe 04D; do not double count. Virus-attributed fever 76%,
 ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping case reports/macrophage analyses not independent. CBA concentrations not interchangeable with Olink calibration.
 
 **ONCOS-102 second audit:** Figure 1 serum pg/mL at 0/6/24 h; Figure 7 tissue-marker correlations with observed OS r=.71–.87, nominal P=.0003–.009. No formal temperature correlation or cycle-by-time interaction. Exact graph digitization pending; cross-platform absolute concentrations require caution.
+
+[EVOLVE notes](../Literature/06_Enadenotucirev_EVOLVE_2019.md): 61 treated, schedule-dependent attenuation, five patients SD >12 weeks. Figure image and supplement audit pending.
