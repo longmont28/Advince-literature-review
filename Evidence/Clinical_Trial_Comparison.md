@@ -83,3 +83,6 @@ NCT02366195,111 treated, ORR27.9%, DRR21.6%, OS NR, TTF8.1mo. Fever53/111. Week6
 
 ### AdVince — Yu 2017 (preclinical, not a clinical cohort)
 Human NET cells, hepatocytes and blood ex vivo; authors report selective cytotoxicity and limited cytokine/complement induction. Fig6 MSD pg/mL; exact concentrations unverified. No clinical OS/PFS or safety estimates. Abstract and indexed excerpts only; full figure audit pending. [Notes](../Literature/11_AdVince_Preclinical_Yu_2017.md).
+
+### NET CgA biomarker evidence (not virotherapy cohorts)
+CASPAR 2024 n153/459 visits: sensitivity34.4%, specificity93.4%, AUC.73. Dam 2020 n239 rho.15. Tissue-serum CgA categorical phi.308; PPI confounding. CgA is not direct CHGA promoter activity. [Notes](../Literature/12_NET_Chromogranin_A_Clinical_Biomarkers.md). CASPAR text audit, other primary studies partial.
