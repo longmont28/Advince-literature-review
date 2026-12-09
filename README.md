@@ -92,3 +92,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 08C — VCN-01 stromal disruption
 [Review](Literature/08C_VCN01_Stroma_BazanPeregrino_2021.md). Eight patients; local lesion control despite distant progression; fatal hemorrhage associated with extensive necrosis; PH20 and elastography. Six main figure descriptions reviewed; screenshot and supplement audit pending.
+
+## Paper 09 — OrienX010 + toripalimab
+[Review](Literature/09_OrienX010_Toripalimab_Liu_2024.md). 30 treated, 27 surgery, ORR 11/30, pathological response 21/27, MPR 9/27. Olink paired serum n16 at baseline/week6, IFNG/GZMA/CXCL10/IL12 increased in both groups. All 4 main figures and 3 tables visually audited; supplement inaccessible; multiple denominator discrepancies flagged.
