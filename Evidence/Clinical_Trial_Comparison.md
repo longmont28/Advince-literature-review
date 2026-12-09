@@ -50,3 +50,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 
 ### CAPTIVE — Nassiri 2023
 49 treated, 48 combination efficacy; distinct trial from Lang 2018. No DLT; related edema 37%, serious edema 16%. ORR 5/48, primary efficacy benchmark not met; median OS 12.5 months, 12-month OS 52.7%. Two delayed CRs 15–18 months; no confirmed necrosis in new distant lesion. Six-month landmark survival analysis; tissue NanoString/IHC and binding IgG, no acute cytokine or temperature analysis. 2025 ED6a image correction noted. [Notes](../Literature/07B_DNX2401_Pembrolizumab_Nassiri_2023.md).
+
+### VCN-01 — Garcia-Carbonero 2022
+42 treated (16/12/14), single IV dose; chemotherapy combination efficacy n=22, ORR 11/22, PFS 7.22 mo, OS 13.35 mo post hoc. Fever/flu-like illness common; fatal thrombocytopenia/enterocolitis in concurrent arm. Tissue DNA 5/6 day8, E1A IHC, PH20 baseline-subtracted pg/mL n=33. IL6 6h, IFNG/CXCL10/IL10/sLAG3/IDO1 24–48h, IL18/sTIM3 day8. Delayed RECIST responses, no systematic necrosis endpoint verified. No repeated-virus evidence. [Notes](../Literature/08_VCN01_GarciaCarbonero_2022.md). Partial primary-source audit; exact cytokine concentrations and supplement pending.
