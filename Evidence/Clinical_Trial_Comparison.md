@@ -68,3 +68,6 @@ HSV-1 + PD1 blockade, neoadjuvant surgery/adjuvant treatment. 30 treated, 27 res
 
 ### T-VEC OPTiM — Andtbacka 2015
 ITT295/141, safety292/127. Randomized vs GM-CSF; DRR16.3/2.1%, ORR26.4/5.7%, OS23.3/18.9mo HR.79 p=.051. Fever43/9% all-cause; no related death. 42/78 responders had prior progression; TTF not PFS. No systematic necrosis or acute cytokine kinetics. 2016 lesion analysis and 2019 final OS are same cohort, not independent. [Notes](../Literature/10_TVEC_OPTiM_Andtbacka_2015.md). Original PDF text verified, screenshots failed.
+
+### MASTERKEY-265 — Chesney 2023
+Randomized double-blind 346/346, T-VEC+pembrolizumab vs placebo+pembrolizumab. PFS14.3/8.5mo HR.86 p=.13; OS HR.96 p=.74; final HR.97. ORR48.6/41.3%, DRR42.2/34.1%, descriptive. TRAE fever35.1/5.0%; four vs one related fatal events. Baseline PD-L1 IHC, no verified serial cytokine or necrosis endpoint. Phase Ib mechanistic evidence separate; no proven added survival benefit. [Notes](../Literature/10B_TVEC_MASTERKEY265_Chesney_2023.md). Safety denominator/abstract discrepancy flagged; PDF screenshot and supplement pending.
