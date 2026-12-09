@@ -51,3 +51,6 @@ TUNIMO links clinical outcomes with blood counts, viral DNA, neutralization, tis
 
 ## Paper 04 — key takeaways
 LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity evaluable; OS 9.3 months activity vs 8.7 months safety set. ELISpot and CD8 memory phenotyping provide cellular evidence, while hexon IgG is a binding assay, not neutralization. Paired Wilcoxon without multiplicity adjustment. Original figures, complete Table 1 and appendix still require audit.
+
+## Paper 04B — LOKON003
+[Detailed review](Literature/04B_LOAd703_LOKON003_2026.md). 24 PD-1 refractory melanoma patients; LOAd703 + atezolizumab. OS 19.3 months, PFS 3.4 months (post hoc). Only soluble PD-L1 survived Olink FDR correction; tissue survival-group signals nominal only. Main HTML and captions reviewed; complete table/supplement audit pending. Relevant to RADNET statistics and ELC-201 clinical precedent, not product-specific safety proof.
