@@ -37,3 +37,5 @@ Same 24 participants as Paper 04B; no independent cohort. Olink 172 markers, tis
 Same 41 patients as Wenthe 04D; do not double count. Virus-attributed fever 76%, chills 39%, fatigue 34%; ORR by dose 0%,25%,12%; first-line pancreatic subgroup ORR 35%. OS/PFS, DLT/MTD and figure/table details not verified (full text restricted). [Notes](../Literature/04E_LOAd703_LOKON002_Clinical_2026.md).
 
 ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping case reports/macrophage analyses not independent. CBA concentrations not interchangeable with Olink calibration.
+
+**ONCOS-102 second audit:** Figure 1 serum pg/mL at 0/6/24 h; Figure 7 tissue-marker correlations with observed OS r=.71–.87, nominal P=.0003–.009. No formal temperature correlation or cycle-by-time interaction. Exact graph digitization pending; cross-platform absolute concentrations require caution.
