@@ -27,3 +27,6 @@ Same 20 TUNIMO participants; 96 independent historical ATAP treated patients wit
 
 ### LOKON003 translational follow-up — Grauers Wiktorin 2026
 Same 24 participants as Paper 04B; no independent cohort. Olink 172 markers, tissue NanoString 770 genes, PBMC flow 19 baseline/14 W9. DC-like CD40 and CD8 EM phenotype changes; tissue activation/regulatory signals coexist. NK and M-MDSC frequencies unchanged. Exploratory OS by median split, k-means and Cox; none of multivariable gene/cell associations significant. No new viral DNA, necrosis, safety or vital-sign analysis. [Notes](../Literature/04C_LOAd703_Myeloid_Tcell_2026.md). Main text verified; supplements and plotted values pending.
+
+### LOKON002 translational analysis — Wenthe 2026
+41 treated (29 pancreatic), distinct registered trial from LOKON001/003; overlaps its own parent clinical publication. Olink W1/7/13/17 n=39/39/27/21; tissue paired pancreatic n=14; flow. IFN-associated plasma response and adaptive tissue signatures; OS thresholds 7.5 and 10.8 months are analysis-specific. No verified additional safety, PFS, necrosis, vital signs, viral DNA or neutralization endpoints. [Notes](../Literature/04D_LOAd703_LOKON002_2026.md). Original figures and supplements pending.
