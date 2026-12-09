@@ -116,3 +116,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 11 — AdVince preclinical evaluation
 [Review](Literature/11_AdVince_Preclinical_Yu_2017.md). Product-specific human-derived ex vivo evidence, not clinical trial. Fig6 MSD pg/mL blood-loop assay; full text/images and 73-fold direction pending verification.
+
+## Paper 12 — NET circulating chromogranin A
+[Review](Literature/12_NET_Chromogranin_A_Clinical_Biomarkers.md). CASPAR prospective n153, sensitivity34.4%, specificity93.4%; Dam n239 weak correlation; liver burden, tissue IHC and PPI studies. CASPAR PDF text reviewed; other full texts and visual audits pending.
