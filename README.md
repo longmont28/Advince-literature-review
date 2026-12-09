@@ -104,3 +104,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 10B — MASTERKEY-265
 [Review](Literature/10B_TVEC_MASTERKEY265_Chesney_2023.md). Randomized 692; PFS HR .86 p=.13, OS HR .96 p=.74; both primary endpoints not met, stopped for futility. ORR/DRR descriptive; phase Ib immune activation not proof of added benefit. PDF text and main figure descriptions reviewed; visual and supplement audit pending.
+
+## Paper 10C — Ribas Cell 2017
+[Review](Literature/10C_TVEC_Ribas_Cell_2017.md). 21 patients; confirmed ORR62%, virus-only run-in paired biopsy, CD8/IFNG/PD-L1 tissue changes, no blood-response associations after FDR. 2018 correction to Fig2/S3. Accepted manuscript and all figure legends reviewed; images and supplementary table cells pending.
