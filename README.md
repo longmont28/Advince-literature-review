@@ -11,7 +11,7 @@ For each paper extract experimental design, analysis populations, endpoints, rep
 | [01 — Au et al., ONYX-015 (2007)](Literature/01_ONYX015_Au_2007.md) | Hepatic safety and serial imaging | Initial review |
 | [02 — Reid et al., ONYX-015 (2002)](Literature/02_ONYX015_Reid_2002.md) | Clinical, viral and immune endpoints | Full-text reviewed |
 | [03 — TILT-123 TUNIMO](Literature/03_TILT123_TUNIMO_2024.md) | Phase I clinical and immune outcomes | Main figures reviewed; PDF audit pending |
-| 04 — LOAd703 LOKON001 | Antiviral immunity | Planned |
+| [04 — LOAd703 LOKON001](Literature/04_LOAd703_LOKON001_2024.md) | Antiviral immunity | Main results and captions reviewed; appendix audit pending |
 | 05 — ONCOS-102 | Fever and cytokines | Planned |
 | 06 — Enadenotucirev EVOLVE | Repeated exposure | Planned |
 | 07 — DNX-2401 | Delayed imaging changes | Planned |
@@ -48,3 +48,6 @@ TUNIMO links clinical outcomes with blood counts, viral DNA, neutralization, tis
 
 ## Paper 03C — systemic TILT-123 translational study
 [Detailed notes](Literature/03C_TILT123_Systemic_2024.md). Pooled 52 patients (20 TUNIMO, 17 TUNINTIL, 15 PROTA). Direct viral IHC 7/38; composite signs and direct detection are different endpoints. OS association in 14 biopsy-evaluable patients is exploratory. TUNIMO overlaps Papers 03 and 03B. Main text and captions reviewed; table image and supplement audit pending.
+
+## Paper 04 — key takeaways
+LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity evaluable; OS 9.3 months activity vs 8.7 months safety set. ELISpot and CD8 memory phenotyping provide cellular evidence, while hexon IgG is a binding assay, not neutralization. Paired Wilcoxon without multiplicity adjustment. Original figures, complete Table 1 and appendix still require audit.
