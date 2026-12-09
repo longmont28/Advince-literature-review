@@ -60,3 +60,6 @@ LOKON001 arm 1 combines LOAd703 and chemotherapy in PDAC. 21 safety/18 activity 
 
 ## Paper 04D — LOKON002 pancreatic immune remodeling
 [Detailed review](Literature/04D_LOAd703_LOKON002_2026.md). 41 treated, 29 pancreatic cancer, 14 paired pancreatic biopsies. Th1-associated plasma changes, tissue adaptive signatures and exploratory survival/response associations. Separate LOKON002 trial; do not double count with its parent clinical paper. Primary indexed sections reviewed; direct full text, original figures and supplements pending.
+
+### Paper 04D full PDF audit
+Seven main figures verified from reader-supplied PDF, including Figures 6–7 response/OS, cross-modal correlations and Cox analyses. Supersedes earlier partial review. Supplements pending. RADNET has NPX and pg/mL per user; verify calibration and QC. Parent clinical article Clin Cancer Res 2026;32:3157–68 is next.
