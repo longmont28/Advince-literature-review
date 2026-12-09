@@ -66,3 +66,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 04E — LOKON002 clinical trial
 [Clinical review](Literature/04E_LOAd703_LOKON002_Clinical_2026.md). Same 41 patients as 04D. Primary abstract verified; full PDF restricted. Fever 76%, chills 39%, fatigue 34%; ORR by dose 0/25/12%. Full survival and figure/table audit pending.
+
+## Paper 05 — ONCOS-102
+[Review](Literature/05_ONCOS102_Ranki_2016.md). 12 patients; repeated serum IL6/IL8 pg/mL at 0/6/24 h; fever in all, no formal temperature correlation. OS 8.5 months ITT, PFS 2.9 months. Nine main figure captions and three tables reviewed from HTML/PDF text; original graph image audit pending.
