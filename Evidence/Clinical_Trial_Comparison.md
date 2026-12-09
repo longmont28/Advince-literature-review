@@ -59,3 +59,6 @@ Randomized GnP comparison, publication ITT 53/48, FAS 48/48. OS 10.6/8.6 mo ITT 
 
 ### VCN-01 intratumoral — Bazan-Peregrino 2021
 8 PDAC patients, distinct NCT02045589; fever 4/8, DLT 3/8, one related fatal hemorrhage with extensive CT necrosis. Injected lesions stable/smaller in 8/8; seven progressed via distant/new lesions. Tissue DNA 6/6 post-treatment, PH20 baseline-subtracted pg/mL, reduced EUS stiffness in five plotted patients. No verified median OS/PFS or acute cytokine kinetics. [Notes](../Literature/08C_VCN01_Stroma_BazanPeregrino_2021.md). Indexed PDF text reviewed; screenshot and supplementary cells pending.
+
+### OrienX010 — Liu 2024
+HSV-1 + PD1 blockade, neoadjuvant surgery/adjuvant treatment. 30 treated, 27 resected; ORR 36.7%, pathological response 77.8%, MPR33.3%; RFS 1/2yr85.2/81.5%, EFS83/73%, OS96/90%. Combination fever22/30; ori-alone fever3/30. Olink 16 paired serum patients baseline/week6, NPX processing, no verified pg/mL. IFNG/GZMA/CXCL10/IL12 increased in both groups. No quantified CT necrosis. Main figures/tables visually audited, supplement inaccessible, reported pNR and MPR denominators inconsistent. [Notes](../Literature/09_OrienX010_Toripalimab_Liu_2024.md).
