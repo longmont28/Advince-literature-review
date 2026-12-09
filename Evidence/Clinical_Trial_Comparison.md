@@ -47,3 +47,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 
 ### DNX-2401 — Lang 2018
 37 treated; A n=25 median OS 9.5 months, B n=12 median OS 13 months with surgery. No DLT; related fever 1/37. Three modified-Macdonald CRs; delayed MRI regression, selected pathology-confirmed necrosis, viral tissue protein 6/11 at day 14. Tissue IHC, in vitro DAMPs; binding anti-Ad5 titres. No quantitative circulating cytokine/temperature analysis. [Notes](../Literature/07_DNX2401_Lang_2018.md). No systematic necrosis–OS association; no RECIST equivalence.
+
+### CAPTIVE — Nassiri 2023
+49 treated, 48 combination efficacy; distinct trial from Lang 2018. No DLT; related edema 37%, serious edema 16%. ORR 5/48, primary efficacy benchmark not met; median OS 12.5 months, 12-month OS 52.7%. Two delayed CRs 15–18 months; no confirmed necrosis in new distant lesion. Six-month landmark survival analysis; tissue NanoString/IHC and binding IgG, no acute cytokine or temperature analysis. 2025 ED6a image correction noted. [Notes](../Literature/07B_DNX2401_Pembrolizumab_Nassiri_2023.md).
