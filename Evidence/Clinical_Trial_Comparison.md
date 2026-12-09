@@ -53,3 +53,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 
 ### VCN-01 — Garcia-Carbonero 2022
 42 treated (16/12/14), single IV dose; chemotherapy combination efficacy n=22, ORR 11/22, PFS 7.22 mo, OS 13.35 mo post hoc. Fever/flu-like illness common; fatal thrombocytopenia/enterocolitis in concurrent arm. Tissue DNA 5/6 day8, E1A IHC, PH20 baseline-subtracted pg/mL n=33. IL6 6h, IFNG/CXCL10/IL10/sLAG3/IDO1 24–48h, IL18/sTIM3 day8. Delayed RECIST responses, no systematic necrosis endpoint verified. No repeated-virus evidence. [Notes](../Literature/08_VCN01_GarciaCarbonero_2022.md). Partial primary-source audit; exact cytokine concentrations and supplement pending.
+
+### VIRAGE — Garcia-Carbonero 2026
+Randomized GnP comparison, publication ITT 53/48, FAS 48/48. OS 10.6/8.6 mo ITT p=.196; FAS 10.8/8.6 p=.055. PFS 5.6/4.6 ITT, 7.0/4.6 FAS. DoR 11.2/5.4 mo. Serious virus-related events 22.6%; second-dose toxicity lower descriptively; ED2 ALT/AST grade heatmaps, ED3 DNA/NAb trajectories. No verified cytokine concentration or necrosis endpoint. Cycle4 subgroup not randomized dose comparison. [Notes](../Literature/08B_VCN01_VIRAGE_2026.md). Abstract and extended captions verified; main figure/table and SAP audit pending.
