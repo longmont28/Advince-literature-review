@@ -98,3 +98,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 09B — OrienX010 monotherapy
 [Review](Literature/09B_OrienX010_Monotherapy_Cui_2022.md). 26 patients; ORR19.2%, PFS2.9mo, OS19.2mo; injected/regional/distant lesion responses distinguished; selected GM-CSF ELISA pg/mL cases. Main and supplement PDF text/figure descriptions retrieved; screenshot audit pending.
+
+## Paper 10 — T-VEC OPTiM
+[Review](Literature/10_TVEC_OPTiM_Andtbacka_2015.md). Randomized phase III, ITT 436; DRR16.3% vs2.1%, OS23.3 vs18.9mo p=.051. Delayed response, distinct lesion-level 2016 and final 2019 same-cohort reports. Main/appendix PDF text reviewed; visual audit pending.
