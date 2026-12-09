@@ -9,7 +9,7 @@ For each paper extract experimental design, analysis populations, endpoints, rep
 | Paper | Topic | Status |
 |---|---|---|
 | [01 — Au et al., ONYX-015 (2007)](Literature/01_ONYX015_Au_2007.md) | Hepatic safety and serial imaging | Initial review |
-| [02 — Reid et al., ONYX-015 (2002)](Literature/02_ONYX015_Reid_2002.md) | Clinical, viral and immune endpoints | Partial review; full text pending |
+| [02 — Reid et al., ONYX-015 (2002)](Literature/02_ONYX015_Reid_2002.md) | Clinical, viral and immune endpoints | Full-text reviewed |
 | 03 — TILT-123 TUNIMO | Phase I clinical and immune outcomes | Planned |
 | 04 — LOAd703 LOKON001 | Antiviral immunity | Planned |
 | 05 — ONCOS-102 | Fever and cytokines | Planned |
@@ -38,4 +38,4 @@ Au et al. examined hepatic tolerability in a 17-patient subset of a 35-patient c
 - Distinguish exploratory associations from causal or predictive claims.
 
 ## Paper 02 — key takeaways
-Reid et al. reported heterogeneous inflammatory responses, early inflammatory and later regulatory cytokine changes, and an unusual cytokine profile accompanying severe reversible inflammation. These motivate patient-aware, time-aligned vital-sign and proteomic analyses. Full-text figure/table and statistical verification remains pending.
+Full publisher PDF reviewed (7 figures, 2 tables). Reid et al. reported early inflammatory and later regulatory cytokine changes, an unusual severe reversible inflammatory event, and serial CT examples with early swelling and later changes in enhancement and size. Vital signs were monitored, but no cohort-level temperature–cytokine correlation or median OS/PFS was reported. The combination phase and older response criteria limit efficacy comparisons. See the detailed note for denominator discrepancies, figure-by-figure extraction and manuscript applications.
