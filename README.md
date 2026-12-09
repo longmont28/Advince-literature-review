@@ -74,3 +74,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 06 — EVOLVE
 [Review](Literature/06_Enadenotucirev_EVOLVE_2019.md). 61 treated; acute IFNG/IL6/CCL2/TNF attenuation on repeat exposure, interval-dependent recovery for some proteins; fever 45/61. Five figures and two tables reviewed in text, images and supplements pending. No reported median OS/PFS. Important counterpoint to repeated-response amplification.
+
+## Paper 06B — SPICE
+[Review](Literature/06B_Enadenotucirev_SPICE_2023.md). 51 treated, 47 efficacy set; OS 16.0 months, PFS 1.6 months, ORR 2.1%. Supplement S4 acute IL6/MCP1 pg/mL, S5 persistent Th1 increases in two cases. Four main figures, three tables, five supplement figures reviewed from text; screenshot audit pending. Distinct trial from EVOLVE.
