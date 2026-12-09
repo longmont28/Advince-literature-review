@@ -77,3 +77,6 @@ Randomized double-blind 346/346, T-VEC+pembrolizumab vs placebo+pembrolizumab. P
 
 ### T-VEC monotherapy — Malvehy 2021
 NCT02366195,111 treated, ORR27.9%, DRR21.6%, OS NR, TTF8.1mo. Fever53/111. Week6 noninjected biopsy from different lesion than baseline; CD8 median2.41-fold n59; paired mIF n25, PD-L1 IHC n50 +7.86 pp. CD8 not associated with clinical endpoints; exploratory PD-L1 baseline DRR association. No verified circulating cytokines/IFNG or necrosis. [Notes](../Literature/10D_TVEC_Monotherapy_Malvehy_2021.md). Primary text reviewed, visual/supplement pending.
+
+### OncoVEX — Kaufman 2010
+11-person substudy of Senzer 2009 n50 (do not double count); PBMC n4, matched injected/noninjected lesions n2. MART1-specific IFNG ELISpot after ex vivo expansion in selected responder; MDSC functional suppression assay. Tumor Treg p=.14 and CD8 FoxP3 p=.4 despite abstract wording. No serum pg/mL or cohort survival/necrosis analysis. [Notes](../Literature/10E_TVEC_Kaufman_2010.md). PDF text verified; screenshots failed.
