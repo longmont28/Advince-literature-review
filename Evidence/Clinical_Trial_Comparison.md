@@ -24,3 +24,6 @@ Same 20 TUNIMO participants; 96 independent historical ATAP treated patients wit
 
 ### LOKON003 — Hamid & Ekström-Rydén 2026
 24 patients, LOAd703 + atezolizumab. Fever 14/24, two grade 3 DLTs, MTD not reached. RECIST ORR 4/24; OS 19.3 months/PFS 3.4 months post hoc. Serial lesion size, no verified necrosis or temperature kinetics. Hexon-binding IgG and atezolizumab ADA; viral DNA/shedding deferred. Paired tissue NanoString and Olink, only soluble PD-L1 FDR-significant among circulating proteins. Related Paper 04C overlaps cohort. [Notes](../Literature/04B_LOAd703_LOKON003_2026.md).
+
+### LOKON003 translational follow-up — Grauers Wiktorin 2026
+Same 24 participants as Paper 04B; no independent cohort. Olink 172 markers, tissue NanoString 770 genes, PBMC flow 19 baseline/14 W9. DC-like CD40 and CD8 EM phenotype changes; tissue activation/regulatory signals coexist. NK and M-MDSC frequencies unchanged. Exploratory OS by median split, k-means and Cox; none of multivariable gene/cell associations significant. No new viral DNA, necrosis, safety or vital-sign analysis. [Notes](../Literature/04C_LOAd703_Myeloid_Tcell_2026.md). Main text verified; supplements and plotted values pending.
