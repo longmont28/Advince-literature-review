@@ -80,3 +80,6 @@ NCT02366195,111 treated, ORR27.9%, DRR21.6%, OS NR, TTF8.1mo. Fever53/111. Week6
 
 ### OncoVEX — Kaufman 2010
 11-person substudy of Senzer 2009 n50 (do not double count); PBMC n4, matched injected/noninjected lesions n2. MART1-specific IFNG ELISpot after ex vivo expansion in selected responder; MDSC functional suppression assay. Tumor Treg p=.14 and CD8 FoxP3 p=.4 despite abstract wording. No serum pg/mL or cohort survival/necrosis analysis. [Notes](../Literature/10E_TVEC_Kaufman_2010.md). PDF text verified; screenshots failed.
+
+### AdVince — Yu 2017 (preclinical, not a clinical cohort)
+Human NET cells, hepatocytes and blood ex vivo; authors report selective cytotoxicity and limited cytokine/complement induction. Fig6 MSD pg/mL; exact concentrations unverified. No clinical OS/PFS or safety estimates. Abstract and indexed excerpts only; full figure audit pending. [Notes](../Literature/11_AdVince_Preclinical_Yu_2017.md).
