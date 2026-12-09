@@ -8,7 +8,7 @@ This is a reading tracker, not a systematic review. NR means not yet extracted, 
 | Reid 2002 | Adenovirus | All-cause AE table; reversible hepatic and systemic events | Figure 7 serial CT; enhancement and size | Not reported | Fever and respiratory changes; no formal temperature–protein correlation | Serial blood DNA and neutralizing activity | ELISA, nine patients; Figures 5–6 |
 | TILT-123 TUNIMO | Adenovirus | No DLT; AE table | CT/PET and case necrosis | OS 124.5 d; PFS 87.5 d | Vital signs monitored; temperature analysis not verified | Blood DNA, antibodies, tissue staining | Serum proteomics and tissue IHC |
 | LOAd703 LOKON001 | Adenovirus | 21 treated; one DLT; MTD not reached | Serial SLD; no verified necrosis endpoint | OS 9.3 mo activity/8.7 mo safety; PFS 5.4 mo activity | Fever 14/21 virus-attributed; quantitative temperature not verified | Hexon binding IgG; not neutralization | ELISpot and CD8 memory flow; no verified Olink |
-| ONCOS-102 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
+| ONCOS-102 | Adenovirus | Fever 12/12; no DLT | RECIST/PET; no systematic necrosis | OS 8.5 mo ITT; PFS 2.9 mo | Fever coincident with cytokines, no quantitative correlation | Blood DNA, shedding and functional NAb | Serum CBA pg/mL IL6/IL8 at 0/6/24 h; IHC, ELISpot, microarray |
 | EVOLVE | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | DNX-2401 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | VCN-01 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
@@ -35,3 +35,5 @@ Same 24 participants as Paper 04B; no independent cohort. Olink 172 markers, tis
 
 ### LOKON002 parent clinical report — Hahn 2026
 Same 41 patients as Wenthe 04D; do not double count. Virus-attributed fever 76%, chills 39%, fatigue 34%; ORR by dose 0%,25%,12%; first-line pancreatic subgroup ORR 35%. OS/PFS, DLT/MTD and figure/table details not verified (full text restricted). [Notes](../Literature/04E_LOAd703_LOKON002_Clinical_2026.md).
+
+ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping case reports/macrophage analyses not independent. CBA concentrations not interchangeable with Olink calibration.
