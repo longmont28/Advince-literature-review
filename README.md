@@ -80,3 +80,6 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 07 — DNX-2401
 [Review](Literature/07_DNX2401_Lang_2018.md). 37 treated; 25 treatment-only, 12 surgical cohort. Three protocol-defined CRs with delayed regression and >3-year PFS; tissue viral staining 6/11. Selected pathology-confirmed necrosis cases. Main PDF text, three figures and two tables reviewed; screenshots and supplement pending.
+
+## Paper 07B — CAPTIVE / KEYNOTE-192
+[Review](Literature/07B_DNX2401_Pembrolizumab_Nassiri_2023.md). 49 safety/48 efficacy; ORR 10.4% primary efficacy endpoint not met; OS 12.5 months, 12-month OS 52.7%. Delayed CR at 15–18 months; six-month landmark analysis. Corrected ED Fig 6a in 2025. Main HTML and captions reviewed, PDF/table/supplement audit pending.
