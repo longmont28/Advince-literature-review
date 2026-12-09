@@ -7,7 +7,7 @@ This is a reading tracker, not a systematic review. NR means not yet extracted, 
 | Au 2007 | Adenovirus | Hepatic chemistry | Serial CT observations | NR | NR | DNA discussed; antibodies NR | Inflammation discussed |
 | Reid 2002 | Adenovirus | All-cause AE table; reversible hepatic and systemic events | Figure 7 serial CT; enhancement and size | Not reported | Fever and respiratory changes; no formal temperature–protein correlation | Serial blood DNA and neutralizing activity | ELISA, nine patients; Figures 5–6 |
 | TILT-123 TUNIMO | Adenovirus | No DLT; AE table | CT/PET and case necrosis | OS 124.5 d; PFS 87.5 d | Vital signs monitored; temperature analysis not verified | Blood DNA, antibodies, tissue staining | Serum proteomics and tissue IHC |
-| LOAd703 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
+| LOAd703 LOKON001 | Adenovirus | 21 treated; one DLT; MTD not reached | Serial SLD; no verified necrosis endpoint | OS 9.3 mo activity/8.7 mo safety; PFS 5.4 mo activity | Fever 14/21 virus-attributed; quantitative temperature not verified | Hexon binding IgG; not neutralization | ELISpot and CD8 memory flow; no verified Olink |
 | ONCOS-102 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | EVOLVE | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
 | DNX-2401 | Adenovirus | Pending | Pending | Pending | Pending | Pending | Pending |
