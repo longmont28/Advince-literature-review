@@ -44,3 +44,6 @@ ONCOS-102 [Paper 05 notes](../Literature/05_ONCOS102_Ranki_2016.md): overlapping
 
 ### SPICE — Fakih 2023
 51 treated, 47 efficacy set; distinct trial registration from EVOLVE. EnAd + PD1 blockade. Fever 25/51 all-cause TEAE; 7 DLT patients; MTD/MFD not reached. OS 16.0 mo (12.6–28.8), PFS 1.6 mo (1.6–2.9), ORR 1/47. S4 IL6/CCL2 acute pg/mL, S5 IFNG/IL12p70/IL17A persistent in two cases. Blood/tissue DNA, binding antibodies, paired tissue IHC and PBMC activation. No systematic necrosis or quantitative temperature association. [Notes](../Literature/06B_Enadenotucirev_SPICE_2023.md). Main/supplement text reviewed; graphical concentration values pending.
+
+### DNX-2401 — Lang 2018
+37 treated; A n=25 median OS 9.5 months, B n=12 median OS 13 months with surgery. No DLT; related fever 1/37. Three modified-Macdonald CRs; delayed MRI regression, selected pathology-confirmed necrosis, viral tissue protein 6/11 at day 14. Tissue IHC, in vitro DAMPs; binding anti-Ad5 titres. No quantitative circulating cytokine/temperature analysis. [Notes](../Literature/07_DNX2401_Lang_2018.md). No systematic necrosis–OS association; no RECIST equivalence.
