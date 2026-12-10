@@ -1,0 +1,11 @@
+# Paper 27 — Adenovirus neutralization and repeat dosing
+Audit 2026-12-10: original indexed abstracts/results and Figure 3–4 captions, no complete visual or supplement audit. Linked cohorts already indexed; do not double count.
+## ONYX-015
+Reid 2002 PMID12414631 https://pubmed.ncbi.nlm.nih.gov/12414631/ phase II n27 hepatic arterial GI liver metastases. In seven patients with relevant sampling, input DNA cleared by 6h to <=LOD (10^4 genomes/mL); 5/7 day4–5 detectable 17–400 times LOD, reported p<.001 6 vs72h. Fig4 patient3016 C4 earlier secondary peak than C1 despite NAb, modeled peak 2.2e5 genomes/mL at60h, AUC3.2e5 genomes/mL*days, estimated shed genomes1.3e11. Model-dependent, not infectious progeny or direct tumor replication proof. Subsequent cycles include chemotherapy.
+Phase I n11 https://pmc.ncbi.nlm.nih.gov/articles/PMC7092315/ and linked review https://pmc.ncbi.nlm.nih.gov/articles/PMC7091735/ : ~50% baseline NAb positive, median ~1:10000 after first cycle; qPCR clearance half-lives C1/C3 alpha10/14 min beta113/135 min. Small selected PK subset, no equivalence test; no formal antibody-toxicity/efficacy association established.
+## EVOLVE
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6348630/ antibody plateau ~20 days, live virus detectable in most assessed C2 participants, activity decreases C2 then C3. Tumor delivery effect unknown. Binding antibody versus functional neutralization must be distinguished. Different vector, IV route, assay and interval prevent direct comparison.
+## Hepatic safety linked subset
+Au 2007 https://pmc.ncbi.nlm.nih.gov/articles/PMC7091580/ 17 of35 parent phase I/II patients, delayed viremia about half, not associated with observed hepatic toxicity; transient early AST/ALT in one, bilirubin in two later cycles. Not independent cohort or proof of AdVince safety.
+## RADNET
+Match pre-cycle NAb to subsequent DNA exposure, compare same-dose and same-window paired cycles, distinguish input clearance, delayed DNA, infectivity, tissue localization. Account for assay LOD/ULOQ, dilution censoring, dose, interval, missing samples, prior treatment. Test patient-level associations with acute cytokine induction and baseline drift, not causal mediation. No confidential data.
