@@ -169,3 +169,8 @@ Partial original-text audit; visual audit pending.
 ## Paper 25 — VSV-IFNβ-NIS
 [Clinical kinetics](Literature/25_VSV_IFNb_NIS_Clinical_Kinetics.md)
 Partial source audit; visual audit pending.
+
+
+## Paper 26 — Fever and cytokines
+[Fever kinetics](Literature/26_OV_Fever_Cytokine_Kinetics.md)
+Partial original-text audit; visual audit pending.
