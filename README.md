@@ -232,3 +232,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 39 — Antiviral vs antitumour immunity
 [Notes](Literature/39_Antiviral_vs_Antitumour_Immunity.md)
+
+
+## Paper 40 — Adenovirus prime-boost hypothesis
+[Notes](Literature/40_Adenovirus_Prime_Boost_Comparative_Evidence.md)
