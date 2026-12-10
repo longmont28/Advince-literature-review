@@ -119,3 +119,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ## Paper 12 — NET circulating chromogranin A
 [Review](Literature/12_NET_Chromogranin_A_Clinical_Biomarkers.md). CASPAR prospective n153, sensitivity34.4%, specificity93.4%; Dam n239 weak correlation; liver burden, tissue IHC and PPI studies. CASPAR PDF text reviewed; other full texts and visual audits pending.
+
+
+### Paper 13 — SVV / NTX-010 randomized counterevidence
+- [Alliance N0923](Literature/13_SVV_NTX010_Alliance_N0923.md): negative randomized phase II; viral persistence associated with worse outcomes in exploratory analyses. Original text reviewed; visual figure/table audit pending. Relevant to v7.1 viral kinetics and negative-evidence audit.
