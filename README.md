@@ -127,3 +127,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 14 — SVV phase I
 - [Rudin 2011](Literature/14_SVV001_PhaseI_Rudin_2011.md): replication evidence, neutralization and no RECIST objective responses. Full-text narrative reviewed; visual audit pending.
+
+
+### Paper 15 — SVV + cyclophosphamide
+- [Burke 2015](Literature/15_SVV_Cyclophosphamide_Burke_2015.md): no demonstrated suppression of neutralization or delayed clearance; sequential small cohorts. Visual audit pending.
