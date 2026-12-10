@@ -143,3 +143,8 @@ Partial original-text audit; visual audit pending.
 ## Paper 25 — VSV-IFNβ-NIS
 [Clinical kinetics](../Literature/25_VSV_IFNb_NIS_Clinical_Kinetics.md): 2022 n15, TCL responses 3/7, CR peak IFNβ 18213 pg/mL with NAb; 2026 endometrial n21 limited activity despite IFNβ and NAb. Transgene PD differs from host cytokines; no causal surrogate.
 Partial source audit; visual audit pending.
+
+
+## Paper 26 — Fever and cytokines
+[Fever kinetics](../Literature/26_OV_Fever_Cytokine_Kinetics.md): ONYX-015 hepatic arterial fever >90%, in vitro temperature-dependent replication; linked VSV/VCN01 acute cytokine kinetics. No verified formal temperature-protein correlation in retrieved excerpts; patient-level matched analysis recommended.
+Partial original-text audit; visual audit pending.
