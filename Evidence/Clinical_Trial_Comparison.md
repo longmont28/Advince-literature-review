@@ -125,3 +125,7 @@ PROMID n85: low vs high hepatic burden OS 107.6 vs 57.5 months, HR 2.49, p=.002;
 
 ## Paper 20 — 2026 TILT-123 longitudinal Olink
 Melanoma TILT+TIL: Olink pre-dose/1h/16h across days 1,8,22,36,50,64; BH correction. Linked humoral study: baseline LTa associated with OS in pooled analysis (p=.0293), not consistently across individual trials; split-dose IV report shows opposite humoral survival association. Distinguish estimands and cohort overlap. [Note](../Literature/20_TILT123_Longitudinal_Olink_2026.md). Indexed original excerpts only; direct full-text access failed.
+
+
+## Paper 21 — OH2 melanoma (Wang 2025)
+44 patients; Olink 22 paired baseline/maximal efficacy samples. Nine baseline proteins higher in <12-month treatment group, including IFNG/CXCL9/CXCL11/IL18/VEGFR2. ANC 3.93 vs 3.16, p=.04687. Postbaseline duration grouping, variable sampling and unclear multiplicity limit inference. [Note](../Literature/21_OH2_Olink_Wang_2025.md). Visual audit pending.
