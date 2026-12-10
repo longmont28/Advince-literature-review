@@ -147,3 +147,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 19 — Repeat-dose immune kinetics
 - [Reovirus and refractory period](Literature/19_Reovirus_Repeat_Dose_Immune_Kinetics.md): 2026 comparative cohort, overlapping 2015 NK study, EVOLVE context. Partial source audit.
+
+
+### Paper 20 — TILT-123 longitudinal Olink (2026)
+- [Longitudinal proteomics and humoral immunity](Literature/20_TILT123_Longitudinal_Olink_2026.md): close RADNET comparator; original indexed excerpts only, full audit pending.
