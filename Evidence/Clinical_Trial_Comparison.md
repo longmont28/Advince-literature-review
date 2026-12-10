@@ -89,3 +89,11 @@ CASPAR 2024 n153/459 visits: sensitivity34.4%, specificity93.4%, AUC.73. Dam 202
 
 ### Paper 12C/12D deep-read update
 Han 2015 abstract verified; full text inaccessible, exact Cox HRs and liver-volume definition pending. Tian 2016 publisher full HTML/PDF text reviewed (6 figures,1 table); liver mets137 vs64.4 ng/mL p=.023; grade p=.165; IP/SSA response associations nonsignificant; tissue IHC phi .308 p=.007; OS unadjusted p=.045, no Cox model. Screenshots failed and supplement cells pending. See updated Paper12 notes.
+
+
+## Paper 13 — SVV / NTX-010 (Alliance N0923)
+| Design | Population | Primary result | Viral persistence | RADNET relevance |
+|---|---|---|---|---|
+| Randomized double-blind phase II, single IV dose | ES-SCLC, 26 active / 24 placebo | PFS 1.7 vs 1.7 months; HR 1.03, p=.92 | Day 7 detectable vs cleared OS 3.1 vs 9.9 months, exploratory p=.01 | Do not assume persistence is beneficial; assess timing, missingness and confounding; distinct virus and disease |
+
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7279615/ ; [detailed note](../Literature/13_SVV_NTX010_Alliance_N0923.md). Full-text narrative reviewed; visual figure/table audit pending. No direct cross-trial efficacy inference.
