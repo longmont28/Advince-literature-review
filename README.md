@@ -155,3 +155,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 21 — OH2 Olink biomarkers
 - [Wang 2025](Literature/21_OH2_Olink_Wang_2025.md): baseline inflammation associated with shorter treatment duration; partial source audit.
+
+
+### Paper 22 — V937 CAPRA
+- [Silk 2023](Literature/22_V937_CAPRA_Silk_2023.md): CXCL10/CCL22 changes, viral exposure and response; partial figure audit.
