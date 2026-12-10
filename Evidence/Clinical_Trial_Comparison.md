@@ -185,3 +185,7 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 34 — Thiis-Evensen 2022
 [Notes](../Literature/34_Thiis_Evensen_PanNET_SINET_Olink_2022.md): baseline n39/135/144, internal CV PanNET vs SI-NET AUC .98, sensitivity .61 for top BT with CgA; site/grade confounding, EXPLAIN overlap, no external validation.
+
+
+## Paper 35 — Kjellman EXPLAIN SI-NET
+[Notes](../Literature/35_Kjellman_EXPLAIN_SINET_Olink_2020.md): baseline n135/143; 12 markers including CgA AUC .99 internal CV; normal CgA sensitivity .56, no external validation. EXPLAIN overlap 32/34/35; DART CAIX and Grönberg ITGAV contextual comparisons, not independent validation.
