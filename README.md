@@ -220,3 +220,7 @@ Partial original-text audit; visual audit pending.
 ## Paper 36 — Baseline CgA and CHGA
 [Notes](Literature/36_Baseline_CgA_CHGA_Tumour_Burden.md)
 Partial original text audit; visual audit pending.
+
+
+## Paper 37 — CABINET late-line NET OS
+[Notes](Literature/37_NET_OS_Benchmark_CABINET.md)
