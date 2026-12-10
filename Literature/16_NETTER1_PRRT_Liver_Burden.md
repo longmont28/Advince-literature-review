@@ -1,0 +1,12 @@
+# Paper 16 — NETTER-1 linked reports (one randomized cohort)
+Audit 2026-12-10: 2020 original methods/results/discussion excerpts reviewed; 2021 original abstract and publisher excerpts reviewed; 2017 primary result verified through 2021 report, original 2017 full text pending. No visual figure/table or supplement audit.
+16A Strosberg NEJM 2017 DOI 10.1056/NEJMoa1607427 (primary PFS HR 0.18, 95% CI 0.11–0.29, p<0.0001 as reported in 16C).
+16B Strosberg EJNMMI 2020 DOI 10.1007/s00259-020-04709-x https://pmc.ncbi.nlm.nih.gov/articles/PMC7396396/
+16C Strosberg Lancet Oncol 2021 DOI 10.1016/S1470-2045(21)00572-6 https://pubmed.ncbi.nlm.nih.gov/34793718/
+NCT01578239; progressive well-differentiated SSTR-positive midgut NET, Ki-67 <=20%, KPS >=60. 229 at primary cutoff, 231 final randomized (117/114), not independent cohorts. PRRT plus octreotide versus high-dose octreotide.
+## Liver burden (16B)
+Central blinded CT/MRI estimate of tumor volume / total liver volume: <25%, 25–50%, >50%. Control median PFS 9.1, 8.7, 5.4 months (within-arm log-rank p=.0169); PRRT medians not reached, within-arm p=.7225. Treatment HRs 0.187, 0.216, 0.145 respectively. Elevated ALP control median PFS 5.8 vs normal 8.5 months; treatment HRs .177 and .153. Within PRRT, absence of target lesion >30 mm associated with longer PFS (p=.0222). Grade 3–4 LFT abnormalities rare; extreme >90% burden not separately assessed. Fig 1 burden and Fig 2 ALP KM identified from text; visual audit pending. Cox included treatment, factor and interaction; do not infer interaction from different within-arm p-values. Lesion shrinkage MMRM included visit, size and interaction.
+## Final OS (16C)
+142 deaths; median follow-up ~76 months. OS 48.0 vs 36.3 months, HR .84 (95% CI .60–1.17), p=.30. Control crossover to subsequent radioligand therapy 41/114 (36%) per JCO 2021 abstract DOI 10.1200/JCO.2021.39.15_suppl.4112. MDS 2/111 PRRT patients. OS endpoint not met.
+## RADNET implications
+Record baseline liver burden separately from RECIST SLD, largest lesion, necrosis, ALP, bilirubin, albumin, Ki-67, primary site, SSTR status and prior PRRT. Prefer continuous burden and descriptive patient-level plots in small cohort; published thresholds contextual only. Do not equate prior PRRT association with treatment benefit; selection, prior response, time since PRRT and subsequent treatment confound. NETTER-1 is not an external control for heterogeneous late-line RADNET. No claim of AdVince superiority. No confidential data.
