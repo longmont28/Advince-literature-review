@@ -143,3 +143,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 18 — NET liver imaging
 - [Five studies of size and enhancement](Literature/18_NET_Liver_Imaging_Necrosis.md): complementary imaging metrics, conflicting survival associations and radiology QC. Partial source audit.
+
+
+### Paper 19 — Repeat-dose immune kinetics
+- [Reovirus and refractory period](Literature/19_Reovirus_Repeat_Dose_Immune_Kinetics.md): 2026 comparative cohort, overlapping 2015 NK study, EVOLVE context. Partial source audit.
