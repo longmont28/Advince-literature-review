@@ -113,3 +113,7 @@ Sequential nonrandomized phase I, 12 vs 6 evaluable. NAb 11/12 vs 6/6; median ti
 
 ## Paper 17 — PROMID / CLARINET (two distinct randomized cohorts)
 PROMID n85: low vs high hepatic burden OS 107.6 vs 57.5 months, HR 2.49, p=.002; crossover 38/43. CLARINET n204: 96% stable before entry, placebo median PFS 18 months, 24-month PFS 33%; active vs placebo HR .47. SD alone cannot establish RADNET efficacy. Linked follow-ups not independent cohorts. [Note](../Literature/17_PROMID_CLARINET_NET_Natural_History.md). Partial audit, no visual verification.
+
+
+## Paper 18 — NET liver imaging
+202-patient TACE study: RECIST/mRECIST responders associated with longer OS; 119-patient CT LETB and 51-patient MRI ETB studies found volumetric enhancement associated with OS while conventional criteria did not. 71-patient functional MRI and 267-patient TAE studies provide additional context. Retrospective, possible cohort overlap, thresholds not validated for RADNET; enhancement loss not histologic necrosis. [Detailed note](../Literature/18_NET_Liver_Imaging_Necrosis.md). Visual audit pending.
