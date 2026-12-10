@@ -202,3 +202,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 38 — Cross-platform OV protein kinetics
 [Notes](../Literature/38_Cross_Platform_OV_Protein_Kinetics.md): shared IL6/IFNG/CXCL10/CCL2 induction; ASP9801 vaccinia stronger second injection, counterexample to adenovirus-specific boost; reovirus combination overlapping reports; targeted text audit only.
+
+
+## Paper 39 — Antiviral vs antitumour immunity
+[Notes](../Literature/39_Antiviral_vs_Antitumour_Immunity.md): TILT melanoma virus-specific ELISpot decrease trends toward longer OS (p=.0744/.0854, nonsignificant); ONCOS102 tumour-antigen responses in two patients. Previously indexed cohorts; Olink cannot establish antigen specificity.
