@@ -1,0 +1,12 @@
+# Paper 20 — TILT-123 longitudinal proteomics and humoral immunity (2026)
+Audit 2026-12-10: indexed original article excerpts retrieved; direct PMC open failed for 20A/B. Full text, figures, tables, sample counts, exact models and supplements NOT independently audited. Do not mark complete.
+## 20A Immune-cytokine signature predicts survival
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13504940/
+Advanced melanoma TILT-123 + TIL, without chemotherapy/IL2 conditioning. Olink Target 96 Immuno-Oncology; serum pre-dose, 1h, 16h on days 1,8,22,36,50,64. NPX and baseline pg/mL; Welch or Wilcoxon comparisons, BH correction, GO enrichment. NAb assay 80% luciferase inhibition. This is a close methodological comparator; longitudinal proteomics alone is not novel. Verify paired estimands, pre-cycle drift, amplitude/timing interaction and survival models before asserting differences.
+## 20B Antiviral humoral immunity as biomarker and effector
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13735263/
+T115/T215/T563 linked cohorts; baseline Olink and longitudinal T563 lymphotoxin-alpha (LTa/TNF-beta). Fig5 caption and results excerpt: baseline LTa associated with OS p=.0312, disease control trend p=.0954; day1 LTa peak precedes day8 NAb peak. Pooled baseline LTa survival association p=.0293; T563 p=.0960, T215 p=.1396, not replicated in T115. Exploratory, not causal or validated predictive biomarker. Fig5 uses correlation, unpaired tests and Gehan-Breslow-Wilcoxon survival comparisons. Verify cutpoints, multiplicity, N, censoring and cohort overlap. PBMC phenotyping and healthy donor experiments are distinct from clinical association.
+## 20C counterevidence
+https://pubmed.ncbi.nlm.nih.gov/42136030/ fully IV split-dose TILT-123 abstract: stronger humoral activity associated with shorter OS; full text pending. Do not generalize direction across cohorts/regimens.
+## RADNET
+Prioritize explicit paired acute induction versus pre-cycle baseline drift, cycle-by-time contrasts, matched sampling, recovery interval and prospective NAb associations. Audit LTa assay availability; do not confuse TNF-alpha and LTa. Compare IFN/chemokine modules and clinical outcomes with exact assay and time alignment. No claim of first longitudinal Olink study. TILT transgenes and TIL/other combinations confound comparisons. Cross-trial TILT reports may overlap earlier notes; do not count as independent. No confidential data.
