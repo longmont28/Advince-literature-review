@@ -173,3 +173,7 @@ Original guidance excerpts audited; proposed methods not executed on RADNET data
 ## Paper 31 — DART PNEN Olink (non-OV extension)
 [DART notes](../Literature/31_DART_PNEN_Olink_Patel_2025.md): n19 clinical, n11 Olink, 10/11 BOR PD; PDCD1, IL10, CAIX, HMOX1 induction despite limited benefit. Supplement Fig3 exact effects pending.
 Partial original-text audit; visual audit pending.
+
+
+## Paper 32 — EXPLAIN SSA (2018)
+[Notes](../Literature/32_EXPLAIN_SSA_KLK14_2018.md): SSA n52, CgA >70% reduction 9/52; baseline KLK14 OR36.04 CI2.85–455.43 p=.0056; abstract only, multiplicity unknown, likely overlap with EXPLAIN diagnostic cohorts.
