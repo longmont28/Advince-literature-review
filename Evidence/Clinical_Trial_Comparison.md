@@ -138,3 +138,8 @@ n36 melanoma, ORR47%, PFS11.9mo, OS30.9mo. Day1–29 CXCL10/CCL22 increases asso
 ## Papers 23–24 — Pexa-Vec
 [Vascular disruption](../Literature/23_PexaVec_Vascular_Disruption.md): human endothelial infection and early MRI perfusion loss. [PHOCUS/TRAVERSE](../Literature/24_PexaVec_PHOCUS_TRAVERSE.md): randomized trials failed OS objectives despite earlier biological activity. No validated surrogate or external control.
 Partial original-text audit; visual audit pending.
+
+
+## Paper 25 — VSV-IFNβ-NIS
+[Clinical kinetics](../Literature/25_VSV_IFNb_NIS_Clinical_Kinetics.md): 2022 n15, TCL responses 3/7, CR peak IFNβ 18213 pg/mL with NAb; 2026 endometrial n21 limited activity despite IFNβ and NAb. Transgene PD differs from host cytokines; no causal surrogate.
+Partial source audit; visual audit pending.
