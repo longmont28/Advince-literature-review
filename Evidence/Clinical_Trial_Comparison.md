@@ -133,3 +133,8 @@ Melanoma TILT+TIL: Olink pre-dose/1h/16h across days 1,8,22,36,50,64; BH correct
 
 ## Paper 22 — CAPRA V937 + pembrolizumab
 n36 melanoma, ORR47%, PFS11.9mo, OS30.9mo. Day1–29 CXCL10/CCL22 increases associated with response (nominal p=.0143/.0421); viral detection 12/17 vs 6/18, maximum levels nonsignificant; antibody levels similar. Combination and exploratory testing limit inference. [Note](../Literature/22_V937_CAPRA_Silk_2023.md). Visual audit pending.
+
+
+## Papers 23–24 — Pexa-Vec
+[Vascular disruption](../Literature/23_PexaVec_Vascular_Disruption.md): human endothelial infection and early MRI perfusion loss. [PHOCUS/TRAVERSE](../Literature/24_PexaVec_PHOCUS_TRAVERSE.md): randomized trials failed OS objectives despite earlier biological activity. No validated surrogate or external control.
+Partial original-text audit; visual audit pending.
