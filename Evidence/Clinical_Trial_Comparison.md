@@ -163,3 +163,8 @@ Documentation audit; proposed methods not tested on RADNET raw data.
 ## Paper 29 — Small-sample survival
 [REMARK methods](../Literature/29_Small_Sample_Survival_REMARK.md): continuous markers, event counts, landmark for postbaseline features, exploratory univariable Cox, no optimized cutoff or validated signature.
 Original guidance excerpts audited; proposed methods not executed on RADNET data.
+
+
+## Paper 30 — Integrated audit and v8 addendum
+[Audit](../Literature/30_Integrated_Evidence_Audit.md) | [v8 supplement](../AdVince_Claude_Prompt_v8_Addendum.md)
+30 numbered topics indexed; full primary visual verification and raw-data analysis remain pending.
