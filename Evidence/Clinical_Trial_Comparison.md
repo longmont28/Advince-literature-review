@@ -86,3 +86,6 @@ Human NET cells, hepatocytes and blood ex vivo; authors report selective cytotox
 
 ### NET CgA biomarker evidence (not virotherapy cohorts)
 CASPAR 2024 n153/459 visits: sensitivity34.4%, specificity93.4%, AUC.73. Dam 2020 n239 rho.15. Tissue-serum CgA categorical phi.308; PPI confounding. CgA is not direct CHGA promoter activity. [Notes](../Literature/12_NET_Chromogranin_A_Clinical_Biomarkers.md). CASPAR text audit, other primary studies partial.
+
+### Paper 12C/12D deep-read update
+Han 2015 abstract verified; full text inaccessible, exact Cox HRs and liver-volume definition pending. Tian 2016 publisher full HTML/PDF text reviewed (6 figures,1 table); liver mets137 vs64.4 ng/mL p=.023; grade p=.165; IP/SSA response associations nonsignificant; tissue IHC phi .308 p=.007; OS unadjusted p=.045, no Cox model. Screenshots failed and supplement cells pending. See updated Paper12 notes.
