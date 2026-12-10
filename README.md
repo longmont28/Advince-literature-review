@@ -199,3 +199,7 @@ Original guidance excerpts audited; proposed methods not executed on RADNET data
 ## Paper 31 — DART PNEN Olink (non-OV extension)
 [DART notes](Literature/31_DART_PNEN_Olink_Patel_2025.md)
 Partial original-text audit; visual audit pending.
+
+
+## Paper 32 — EXPLAIN SSA (2018)
+[Notes](Literature/32_EXPLAIN_SSA_KLK14_2018.md)
