@@ -194,3 +194,7 @@ Partial original-text audit; visual audit pending.
 ## Paper 36 — Baseline CgA and CHGA
 [Notes](../Literature/36_Baseline_CgA_CHGA_Tumour_Burden.md): PMID18547872 n344, imaging n102 rho .57, overall HR2.14 per log10 CgA; joint CgA HR4.83. Reuses Paper12 Han/Tian, not independent evidence. Prognostic not promoter activity or treatment predictive.
 Partial original text audit; visual audit pending.
+
+
+## Paper 37 — CABINET late-line NET OS
+[Notes](../Literature/37_NET_OS_Benchmark_CABINET.md): corrected EMA OS epNET21.95 vs23.39 months; pNET37.26 vs28.65; immature OS and crossover. Context only, not external control.
