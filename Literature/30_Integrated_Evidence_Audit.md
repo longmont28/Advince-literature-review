@@ -1,0 +1,2 @@
+# Paper 30 — Integrated evidence audit
+Synthesis of topics 1–29; not a completed systematic review. Original visual and supplement audits remain incomplete. Key conclusions: repeated-dose immune kinetics, longitudinal proteomics, necrosis and NAb are not individually novel; integrated matched hepatic arterial NET pharmacodynamics is a candidate contribution, conditional on data and novelty verification. Negative randomized evidence prevents surrogate efficacy claims. See [v8 addendum](../AdVince_Claude_Prompt_v8_Addendum.md). No patient data analyzed.
