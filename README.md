@@ -224,3 +224,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 37 — CABINET late-line NET OS
 [Notes](Literature/37_NET_OS_Benchmark_CABINET.md)
+
+
+## Paper 38 — Cross-platform OV protein kinetics
+[Notes](Literature/38_Cross_Platform_OV_Protein_Kinetics.md)
