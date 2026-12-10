@@ -153,3 +153,8 @@ Partial original-text audit; visual audit pending.
 ## Paper 27 — Adenovirus NAb and repeat dosing
 [Repeat dosing](../Literature/27_Adenovirus_NAb_Repeat_Dosing.md): ONYX-015 delayed DNA despite NAb, 5/7; EVOLVE declining live-virus activity across cycles. Distinguish DNA and infectivity; linked cohorts not independent.
 Partial original-text audit; visual audit pending.
+
+
+## Paper 28 — Olink longitudinal methods
+[Methods and estimands](../Literature/28_Olink_Longitudinal_Statistical_Methods.md): official Olink documentation supports paired/mixed models and BH; retain measured low NPX with platform-specific verification; reproduce 84-assay filter and sensitivity 89; define patient-level drift, amplification, timing and residual contrasts.
+Documentation audit; proposed methods not tested on RADNET raw data.
