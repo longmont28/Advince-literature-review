@@ -168,3 +168,8 @@ Original guidance excerpts audited; proposed methods not executed on RADNET data
 ## Paper 30 — Integrated audit and v8 addendum
 [Audit](../Literature/30_Integrated_Evidence_Audit.md) | [v8 supplement](../AdVince_Claude_Prompt_v8_Addendum.md)
 30 numbered topics indexed; full primary visual verification and raw-data analysis remain pending.
+
+
+## Paper 31 — DART PNEN Olink (non-OV extension)
+[DART notes](../Literature/31_DART_PNEN_Olink_Patel_2025.md): n19 clinical, n11 Olink, 10/11 BOR PD; PDCD1, IL10, CAIX, HMOX1 induction despite limited benefit. Supplement Fig3 exact effects pending.
+Partial original-text audit; visual audit pending.
