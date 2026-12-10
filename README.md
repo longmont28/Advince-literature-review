@@ -131,3 +131,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 15 — SVV + cyclophosphamide
 - [Burke 2015](Literature/15_SVV_Cyclophosphamide_Burke_2015.md): no demonstrated suppression of neutralization or delayed clearance; sequential small cohorts. Visual audit pending.
+
+
+### Paper 16 — NETTER-1 linked reports
+- [PRRT, liver burden and final OS](Literature/16_NETTER1_PRRT_Liver_Burden.md). One cohort; disease context, not external control. Partial primary-source audit.
