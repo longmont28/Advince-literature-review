@@ -206,3 +206,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 39 — Antiviral vs antitumour immunity
 [Notes](../Literature/39_Antiviral_vs_Antitumour_Immunity.md): TILT melanoma virus-specific ELISpot decrease trends toward longer OS (p=.0744/.0854, nonsignificant); ONCOS102 tumour-antigen responses in two patients. Previously indexed cohorts; Olink cannot establish antigen specificity.
+
+
+## Paper 40 — Adenovirus prime-boost hypothesis
+[Notes](../Literature/40_Adenovirus_Prime_Boost_Comparative_Evidence.md): TILT split-dose amplification, EVOLVE attenuation, vaccinia ASP9801 amplification; no evidence of adenovirus platform superiority. Distinguish residual response, innate conditioning and adaptive memory.
