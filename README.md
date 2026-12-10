@@ -159,3 +159,8 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 22 — V937 CAPRA
 - [Silk 2023](Literature/22_V937_CAPRA_Silk_2023.md): CXCL10/CCL22 changes, viral exposure and response; partial figure audit.
+
+
+## Papers 23–24 — Pexa-Vec
+[Vascular disruption](Literature/23_PexaVec_Vascular_Disruption.md); [PHOCUS/TRAVERSE](Literature/24_PexaVec_PHOCUS_TRAVERSE.md).
+Partial original-text audit; visual audit pending.
