@@ -148,3 +148,8 @@ Partial source audit; visual audit pending.
 ## Paper 26 — Fever and cytokines
 [Fever kinetics](../Literature/26_OV_Fever_Cytokine_Kinetics.md): ONYX-015 hepatic arterial fever >90%, in vitro temperature-dependent replication; linked VSV/VCN01 acute cytokine kinetics. No verified formal temperature-protein correlation in retrieved excerpts; patient-level matched analysis recommended.
 Partial original-text audit; visual audit pending.
+
+
+## Paper 27 — Adenovirus NAb and repeat dosing
+[Repeat dosing](../Literature/27_Adenovirus_NAb_Repeat_Dosing.md): ONYX-015 delayed DNA despite NAb, 5/7; EVOLVE declining live-virus activity across cycles. Distinguish DNA and infectivity; linked cohorts not independent.
+Partial original-text audit; visual audit pending.
