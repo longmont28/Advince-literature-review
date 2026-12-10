@@ -139,3 +139,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 17 — PROMID / CLARINET
 - [NET natural history and stability](Literature/17_PROMID_CLARINET_NET_Natural_History.md): placebo PFS, liver burden and pretreatment growth; partial source audit.
+
+
+### Paper 18 — NET liver imaging
+- [Five studies of size and enhancement](Literature/18_NET_Liver_Imaging_Necrosis.md): complementary imaging metrics, conflicting survival associations and radiology QC. Partial source audit.
