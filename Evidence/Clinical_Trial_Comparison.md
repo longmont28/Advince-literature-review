@@ -158,3 +158,8 @@ Partial original-text audit; visual audit pending.
 ## Paper 28 — Olink longitudinal methods
 [Methods and estimands](../Literature/28_Olink_Longitudinal_Statistical_Methods.md): official Olink documentation supports paired/mixed models and BH; retain measured low NPX with platform-specific verification; reproduce 84-assay filter and sensitivity 89; define patient-level drift, amplification, timing and residual contrasts.
 Documentation audit; proposed methods not tested on RADNET raw data.
+
+
+## Paper 29 — Small-sample survival
+[REMARK methods](../Literature/29_Small_Sample_Survival_REMARK.md): continuous markers, event counts, landmark for postbaseline features, exploratory univariable Cox, no optimized cutoff or validated signature.
+Original guidance excerpts audited; proposed methods not executed on RADNET data.
