@@ -228,3 +228,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 38 — Cross-platform OV protein kinetics
 [Notes](Literature/38_Cross_Platform_OV_Protein_Kinetics.md)
+
+
+## Paper 39 — Antiviral vs antitumour immunity
+[Notes](Literature/39_Antiviral_vs_Antitumour_Immunity.md)
