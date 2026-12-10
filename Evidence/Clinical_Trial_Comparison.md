@@ -177,3 +177,7 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 32 — EXPLAIN SSA (2018)
 [Notes](../Literature/32_EXPLAIN_SSA_KLK14_2018.md): SSA n52, CgA >70% reduction 9/52; baseline KLK14 OR36.04 CI2.85–455.43 p=.0056; abstract only, multiplicity unknown, likely overlap with EXPLAIN diagnostic cohorts.
+
+
+## Paper 33 — Grönberg SI-NET Olink 2026
+[Notes](../Literature/33_Gronberg_SINET_Olink_2026.md): n107,72 deaths; RTBDN grade association, stage IV sensitivity not Bonferroni significant; RTBDN/MDK/ITGAV adjusted survival associations. Cross-sectional, not treatment response; partial text audit.
