@@ -1,0 +1,10 @@
+# Paper 14 — Rudin et al., SVV-001 phase I (2011)
+Clin Cancer Res 17:888–895. DOI 10.1158/1078-0432.CCR-10-1706; PMID 21304001; https://pmc.ncbi.nlm.nih.gov/articles/PMC5317273/
+Audit 2026-12-10: original full-text narrative reviewed; visual figures, complete table cells and supplement not independently verified.
+
+## Design and findings
+30 heavily pretreated patients with neuroendocrine features (6 small cell carcinoma, 24 other, mostly carcinoid); single IV dose, five log-spaced dose cohorts; 12 at highest dose. No DLT; MTD not reached. No RECIST 1.0 CR/PR; one refractory SCLC patient SD 10 months. Two baseline NAb positive; all developed NAb within two weeks. Clearance temporally coincided with or followed NAb; not causal proof. Delayed viral peaks in subset of small cell patients, estimated total viral abundance >1000-fold administered dose. One autopsy at day 28 showed intracellular viral antigen in liver metastases but not adjacent liver or examined uninvolved kidney/pancreas; blood peak day 3 >1e9 vp/mL. Tissue antigen and kinetic evidence jointly support replication but do not establish population-wide selectivity. Single patient died of progressive disease. One nonprotocol PET case SUV decreased >50% despite SD; anecdotal.
+## Figure/table map (text-based, not visual audit)
+Fig 1 neutralization; Fig 2 viral kinetics; Fig 3 autopsy IHC; Fig 4 PFS/OS by histology. Table 1 cohort, Table 2 toxicity. Supplementary CT example not independently retrieved.
+## RADNET relevance
+Separate qPCR DNA detection, delayed kinetics, infectious virus assays, tissue localization and productive replication. Do not equate SVV RNA/titer with adenovirus DNA. Compare pre-cycle NAb with next-cycle exposure and immune response, not concurrent correlation alone. Histology and dose confounded (small cell cohort lowest dose); no efficacy inference. Pair with Paper 13 randomized null result: replication evidence does not establish clinical benefit. Cyclophosphamide and anti-CD20 were proposed in discussion, not tested here. Single IV RNA virus is not a direct comparator for repeated hepatic arterial adenovirus. No confidential data.
