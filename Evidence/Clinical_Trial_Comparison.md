@@ -198,3 +198,7 @@ Partial original text audit; visual audit pending.
 
 ## Paper 37 — CABINET late-line NET OS
 [Notes](../Literature/37_NET_OS_Benchmark_CABINET.md): corrected EMA OS epNET21.95 vs23.39 months; pNET37.26 vs28.65; immature OS and crossover. Context only, not external control.
+
+
+## Paper 38 — Cross-platform OV protein kinetics
+[Notes](../Literature/38_Cross_Platform_OV_Protein_Kinetics.md): shared IL6/IFNG/CXCL10/CCL2 induction; ASP9801 vaccinia stronger second injection, counterexample to adenovirus-specific boost; reovirus combination overlapping reports; targeted text audit only.
