@@ -164,3 +164,8 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 ## Papers 23–24 — Pexa-Vec
 [Vascular disruption](Literature/23_PexaVec_Vascular_Disruption.md); [PHOCUS/TRAVERSE](Literature/24_PexaVec_PHOCUS_TRAVERSE.md).
 Partial original-text audit; visual audit pending.
+
+
+## Paper 25 — VSV-IFNβ-NIS
+[Clinical kinetics](Literature/25_VSV_IFNb_NIS_Clinical_Kinetics.md)
+Partial source audit; visual audit pending.
