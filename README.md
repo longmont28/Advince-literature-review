@@ -211,3 +211,7 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 34 — Thiis-Evensen 2022
 [Notes](Literature/34_Thiis_Evensen_PanNET_SINET_Olink_2022.md)
+
+
+## Paper 35 — Kjellman EXPLAIN SI-NET
+[Notes](Literature/35_Kjellman_EXPLAIN_SINET_Olink_2020.md)
