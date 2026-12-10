@@ -121,3 +121,7 @@ PROMID n85: low vs high hepatic burden OS 107.6 vs 57.5 months, HR 2.49, p=.002;
 
 ## Paper 19 — Repeat-dose immune kinetics
 2026 reovirus study: two nonrandomized cohorts (n10 repeated, n9 single), no marked amplification/prolongation with consecutive doses; CXCL9/CXCL10/CCL4 transient. 2015 NK study likely overlaps n10 cohort; EVOLVE already indexed. Distinguish within-cycle dosing from between-cycle recovery. [Note](../Literature/19_Reovirus_Repeat_Dose_Immune_Kinetics.md). Partial audit, no visual verification.
+
+
+## Paper 20 — 2026 TILT-123 longitudinal Olink
+Melanoma TILT+TIL: Olink pre-dose/1h/16h across days 1,8,22,36,50,64; BH correction. Linked humoral study: baseline LTa associated with OS in pooled analysis (p=.0293), not consistently across individual trials; split-dose IV report shows opposite humoral survival association. Distinguish estimands and cohort overlap. [Note](../Literature/20_TILT123_Longitudinal_Olink_2026.md). Indexed original excerpts only; direct full-text access failed.
