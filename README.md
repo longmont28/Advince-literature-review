@@ -184,3 +184,8 @@ Partial original-text audit; visual audit pending.
 ## Paper 28 — Olink longitudinal methods
 [Methods and estimands](Literature/28_Olink_Longitudinal_Statistical_Methods.md)
 Documentation audit; proposed methods not tested on RADNET raw data.
+
+
+## Paper 29 — Small-sample survival
+[REMARK methods](Literature/29_Small_Sample_Survival_REMARK.md)
+Original guidance excerpts audited; proposed methods not executed on RADNET data.
