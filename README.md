@@ -151,3 +151,7 @@ Seven main figures verified from reader-supplied PDF, including Figures 6–7 re
 
 ### Paper 20 — TILT-123 longitudinal Olink (2026)
 - [Longitudinal proteomics and humoral immunity](Literature/20_TILT123_Longitudinal_Olink_2026.md): close RADNET comparator; original indexed excerpts only, full audit pending.
+
+
+### Paper 21 — OH2 Olink biomarkers
+- [Wang 2025](Literature/21_OH2_Olink_Wang_2025.md): baseline inflammation associated with shorter treatment duration; partial source audit.
