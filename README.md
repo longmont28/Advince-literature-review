@@ -174,3 +174,8 @@ Partial source audit; visual audit pending.
 ## Paper 26 — Fever and cytokines
 [Fever kinetics](Literature/26_OV_Fever_Cytokine_Kinetics.md)
 Partial original-text audit; visual audit pending.
+
+
+## Paper 27 — Adenovirus NAb and repeat dosing
+[Repeat dosing](Literature/27_Adenovirus_NAb_Repeat_Dosing.md)
+Partial original-text audit; visual audit pending.
