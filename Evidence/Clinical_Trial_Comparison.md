@@ -181,3 +181,7 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 33 — Grönberg SI-NET Olink 2026
 [Notes](../Literature/33_Gronberg_SINET_Olink_2026.md): n107,72 deaths; RTBDN grade association, stage IV sensitivity not Bonferroni significant; RTBDN/MDK/ITGAV adjusted survival associations. Cross-sectional, not treatment response; partial text audit.
+
+
+## Paper 34 — Thiis-Evensen 2022
+[Notes](../Literature/34_Thiis_Evensen_PanNET_SINET_Olink_2022.md): baseline n39/135/144, internal CV PanNET vs SI-NET AUC .98, sensitivity .61 for top BT with CgA; site/grade confounding, EXPLAIN overlap, no external validation.
