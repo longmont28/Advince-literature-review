@@ -117,3 +117,7 @@ PROMID n85: low vs high hepatic burden OS 107.6 vs 57.5 months, HR 2.49, p=.002;
 
 ## Paper 18 — NET liver imaging
 202-patient TACE study: RECIST/mRECIST responders associated with longer OS; 119-patient CT LETB and 51-patient MRI ETB studies found volumetric enhancement associated with OS while conventional criteria did not. 71-patient functional MRI and 267-patient TAE studies provide additional context. Retrospective, possible cohort overlap, thresholds not validated for RADNET; enhancement loss not histologic necrosis. [Detailed note](../Literature/18_NET_Liver_Imaging_Necrosis.md). Visual audit pending.
+
+
+## Paper 19 — Repeat-dose immune kinetics
+2026 reovirus study: two nonrandomized cohorts (n10 repeated, n9 single), no marked amplification/prolongation with consecutive doses; CXCL9/CXCL10/CCL4 transient. 2015 NK study likely overlaps n10 cohort; EVOLVE already indexed. Distinguish within-cycle dosing from between-cycle recovery. [Note](../Literature/19_Reovirus_Repeat_Dose_Immune_Kinetics.md). Partial audit, no visual verification.
