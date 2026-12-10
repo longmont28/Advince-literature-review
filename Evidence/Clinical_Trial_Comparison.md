@@ -101,3 +101,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7279615/ ; [detailed note](../L
 
 ## Paper 14 — Rudin SVV phase I
 30 patients, single IV dose; no DLT or RECIST CR/PR; all developed NAb within two weeks. Delayed viral peaks and one autopsy showing tumor-localized antigen support replication in selected cases, not universal selectivity. Pair with Paper 13 randomized null result. [Detailed note](../Literature/14_SVV001_PhaseI_Rudin_2011.md); [original](https://pmc.ncbi.nlm.nih.gov/articles/PMC5317273/). Visual audit pending.
+
+
+## Paper 15 — Burke 2015 pediatric SVV ± CTX
+Sequential nonrandomized phase I, 12 vs 6 evaluable. NAb 11/12 vs 6/6; median titers 1280 vs 3840; blood clearance 1.5 vs 1 week; no CR/PR. No consistent Treg reduction. No demonstrated CTX benefit on neutralization or clearance; confounding prevents causal inference. [Note](../Literature/15_SVV_Cyclophosphamide_Burke_2015.md); [original](https://pmc.ncbi.nlm.nih.gov/articles/PMC4376652/). Visual audit pending.
