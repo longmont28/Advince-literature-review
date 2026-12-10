@@ -97,3 +97,7 @@ Han 2015 abstract verified; full text inaccessible, exact Cox HRs and liver-volu
 | Randomized double-blind phase II, single IV dose | ES-SCLC, 26 active / 24 placebo | PFS 1.7 vs 1.7 months; HR 1.03, p=.92 | Day 7 detectable vs cleared OS 3.1 vs 9.9 months, exploratory p=.01 | Do not assume persistence is beneficial; assess timing, missingness and confounding; distinct virus and disease |
 
 Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7279615/ ; [detailed note](../Literature/13_SVV_NTX010_Alliance_N0923.md). Full-text narrative reviewed; visual figure/table audit pending. No direct cross-trial efficacy inference.
+
+
+## Paper 14 — Rudin SVV phase I
+30 patients, single IV dose; no DLT or RECIST CR/PR; all developed NAb within two weeks. Delayed viral peaks and one autopsy showing tumor-localized antigen support replication in selected cases, not universal selectivity. Pair with Paper 13 randomized null result. [Detailed note](../Literature/14_SVV001_PhaseI_Rudin_2011.md); [original](https://pmc.ncbi.nlm.nih.gov/articles/PMC5317273/). Visual audit pending.
