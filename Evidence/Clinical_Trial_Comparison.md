@@ -105,3 +105,7 @@ Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7279615/ ; [detailed note](../L
 
 ## Paper 15 — Burke 2015 pediatric SVV ± CTX
 Sequential nonrandomized phase I, 12 vs 6 evaluable. NAb 11/12 vs 6/6; median titers 1280 vs 3840; blood clearance 1.5 vs 1 week; no CR/PR. No consistent Treg reduction. No demonstrated CTX benefit on neutralization or clearance; confounding prevents causal inference. [Note](../Literature/15_SVV_Cyclophosphamide_Burke_2015.md); [original](https://pmc.ncbi.nlm.nih.gov/articles/PMC4376652/). Visual audit pending.
+
+
+## Paper 16 — NETTER-1 (one linked randomized cohort)
+231 final randomized; progressive SSTR-positive midgut NET. Primary PFS HR .18; final OS 48.0 vs 36.3 months, HR .84, p=.30. Control PFS by liver burden <25%, 25–50%, >50%: 9.1, 8.7, 5.4 months; within-arm p=.0169. Prior PRRT and burden are important contextual covariates, not proof of predictive benefit. [Note](../Literature/16_NETTER1_PRRT_Liver_Burden.md). Partial audit; no visual verification.
