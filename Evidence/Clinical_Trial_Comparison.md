@@ -189,3 +189,8 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 35 — Kjellman EXPLAIN SI-NET
 [Notes](../Literature/35_Kjellman_EXPLAIN_SINET_Olink_2020.md): baseline n135/143; 12 markers including CgA AUC .99 internal CV; normal CgA sensitivity .56, no external validation. EXPLAIN overlap 32/34/35; DART CAIX and Grönberg ITGAV contextual comparisons, not independent validation.
+
+
+## Paper 36 — Baseline CgA and CHGA
+[Notes](../Literature/36_Baseline_CgA_CHGA_Tumour_Burden.md): PMID18547872 n344, imaging n102 rho .57, overall HR2.14 per log10 CgA; joint CgA HR4.83. Reuses Paper12 Han/Tian, not independent evidence. Prognostic not promoter activity or treatment predictive.
+Partial original text audit; visual audit pending.
