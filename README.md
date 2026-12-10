@@ -207,3 +207,7 @@ Partial original-text audit; visual audit pending.
 
 ## Paper 33 — Grönberg SI-NET Olink 2026
 [Notes](Literature/33_Gronberg_SINET_Olink_2026.md)
+
+
+## Paper 34 — Thiis-Evensen 2022
+[Notes](Literature/34_Thiis_Evensen_PanNET_SINET_Olink_2022.md)
