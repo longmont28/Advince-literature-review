@@ -1,0 +1,310 @@
+{
+ "grades": {
+  "direct": "Direct observation in the study under review",
+  "assoc": "Association (post hoc; nominal or within-family q)",
+  "lit": "Literature-supported (repository note; verify primary source)",
+  "ext": "Literature outside the repository (found by web search; verify before citing)",
+  "hyp": "Hypothesis",
+  "no": "Unsupported; do not claim"
+ },
+ "biology": [
+  {
+   "id": "B1",
+   "title": "Oncolytic-virus biology",
+   "question": "What do OVs do to tumour, host immunity and blood proteins, and where do repeated hepatic-arterial neuroendocrine observations fit?",
+   "items": [
+    {
+     "claim": "Blood viral DNA reflects early input and clearance after hepatic arterial delivery, with possible delayed re-appearance. It does not show infectious virus or tumour replication.",
+     "grade": "direct",
+     "studies": [
+      "onyx015_reid2002",
+      "tilt123"
+     ],
+     "conflicts": [],
+     "donot": "Do not call DNA detection replication, infectious shedding or productive tumour infection."
+    },
+    {
+     "claim": "An early innate burst with fever is the expected acute pharmacology of intravascular or locoregional adenovirus; repeated cycles may change its size.",
+     "grade": "lit",
+     "studies": [
+      "onyx015_reid2002",
+      "oncos102",
+      "vcn01_iv",
+      "vsv_ifnb"
+     ],
+     "conflicts": [
+      "enad_evolve",
+      "reovirus_repeat"
+     ],
+     "donot": "Do not call fever cytokine release syndrome. Do not claim global immune priming from a single-family FDR result."
+    },
+    {
+     "claim": "Repeat-dose behaviour is platform- and schedule-dependent: amplification (vaccinia ASP9801, split-dose TILT-123), attenuation (EnAd EVOLVE), no marked change (reovirus). Whether a given study falls in one group depends on the contrast, window and adjustment used.",
+     "grade": "lit",
+     "studies": [
+      "asp9801",
+      "tilt123"
+     ],
+     "conflicts": [
+      "enad_evolve",
+      "reovirus_repeat"
+     ],
+     "donot": "Do not claim adaptive memory, prime–boost biology or adenovirus specificity. Competing explanations: residual first-dose response, baseline drift, innate conditioning, antibody-associated signalling, cyclophosphamide, route."
+    },
+    {
+     "claim": "Rising neutralising activity does not prevent later inflammatory responses, and no linear link to inflammation, DNA or CXCL9/CXCL10 was found.",
+     "grade": "assoc",
+     "studies": [
+      "onyx015_reid2002",
+      "tilt123",
+      "svv_rudin"
+     ],
+     "conflicts": [],
+     "donot": "Do not read nulls as independence. Do not claim antibody escape. NAb is humoral antiviral evidence, not T-cell specificity."
+    },
+    {
+     "claim": "A delayed IFN–CXCR3 chemokine response (CXCL9/10/13) follows early inflammation and is described in several OV trials, but blood proteins cannot show lymphocyte recruitment.",
+     "grade": "lit",
+     "studies": [
+      "vcn01_iv",
+      "tilt123",
+      "loAd703_lokon002",
+      "v937_capra",
+      "orienx010_toripalimab"
+     ],
+     "conflicts": [
+      "oh2",
+      "dart_pnet"
+     ],
+     "donot": "Do not call the score a signature of antitumour T-cell activity; individual patients can show strong chemokine induction and early progression."
+    },
+    {
+     "claim": "OVs can produce necrosis, vascular disruption or delayed regression that standard size criteria miss, but these have not been validated as surrogates and sometimes accompany harm or progression.",
+     "grade": "lit",
+     "studies": [
+      "dnx2401_lang",
+      "dnx2401_captive",
+      "vcn01_it",
+      "pexavec",
+      "onyx015_reid2002",
+      "net_imaging"
+     ],
+     "conflicts": [
+      "pexavec"
+     ],
+     "donot": "Do not equate radiologic necrosis with oncolysis, histologic necrosis or benefit."
+    },
+    {
+     "claim": "Immune activation is not benefit: randomised OV trials failed their primary endpoints despite biological activity, and checkpoint-inhibitor induction in a NEN did not produce responses.",
+     "grade": "lit",
+     "studies": [
+      "tvec_masterkey265",
+      "pexavec",
+      "svv_alliance",
+      "vcn01_virage",
+      "enad_spice",
+      "dart_pnet"
+     ],
+     "conflicts": [],
+     "donot": "Do not present immune signals as evidence of efficacy in a single-arm phase I."
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "title": "AdVince biology",
+   "question": "What is specific to AdVince, and how does that change how the data are read?",
+   "items": [
+    {
+     "claim": "AdVince was designed with CgA-associated transcriptional regulation to restrict replication to neuroendocrine cells, plus modifications to improve tumour infection and reduce hepatocyte toxicity; ex vivo, primary NET cells from liver metastases were killed with selectivity over hepatocytes.",
+     "grade": "lit",
+     "studies": [
+      "advince_preclinical"
+     ],
+     "conflicts": [],
+     "donot": "Do not state clinical tumour selectivity or hepatocyte sparing as shown. The 73-fold statement is ambiguously worded in the abstract."
+    },
+    {
+     "claim": "Ex vivo human blood showed limited cytokine induction and no complement activation. A blood loop lacks tissue, Kupffer cells, repeated exposure and the infusion route, so it may not predict clinical fever or systemic inflammation.",
+     "grade": "hyp",
+     "studies": [
+      "advince_preclinical"
+     ],
+     "conflicts": [],
+     "donot": "Do not call the preclinical result wrong; say it did not predict clinical systemic inflammation."
+    },
+    {
+     "claim": "If AdVince carries no cytokine transgene (to be verified), circulating TNF, IL2 and CSF2 are host-derived, unlike TILT-123 (TNF/IL2) or GM-CSF-encoding HSV vectors. This makes the amplification result easier to interpret as host response.",
+     "grade": "hyp",
+     "studies": [
+      "tilt123",
+      "oncos102",
+      "orienx010_mono",
+      "tvec_optim"
+     ],
+     "conflicts": [],
+     "donot": "Do not state until the vector genome is confirmed."
+    },
+    {
+     "claim": "Liver-directed delivery makes hepatic and haemodynamic events part of the safety signal. ONYX-015 data support limited, transient hepatic injury; VIRAGE tracks ALT/AST grades after repeated dosing.",
+     "grade": "lit",
+     "studies": [
+      "onyx015_au2007",
+      "vcn01_virage"
+     ],
+     "conflicts": [],
+     "donot": "Do not claim liver-sparing safety. Absence of DLT in a small cohort does not exclude serious risk."
+    },
+    {
+     "claim": "Dose, route (hepatic arterial vs intratumoral) and cyclophosphamide are often non-uniform in phase I trials. Small dose cohorts cannot separate dose effects from patient and disease factors.",
+     "grade": "direct",
+     "studies": [
+      "oncos102",
+      "svv_rudin"
+     ],
+     "conflicts": [],
+     "donot": "Do not infer dose dependence of toxicity or efficacy."
+    },
+    {
+     "claim": "Tumour-selective replication, intratumoral infection and cell death cannot be shown from blood. They need timed tissue sampling and validated assays.",
+     "grade": "direct",
+     "studies": [
+      "tilt123",
+      "dnx2401_lang",
+      "tvec_ribas"
+     ],
+     "conflicts": [],
+     "donot": "Do not infer CgA-promoter activity from blood CgA."
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "title": "Disease-derived biology",
+   "question": "What do NEN type, grade, site, liver burden, prior therapy and natural history contribute?",
+   "items": [
+    {
+     "claim": "Neuroendocrine cohorts often mix well-differentiated GEP-NET, pulmonary carcinoid and NEC with widely differing Ki-67 and tempo. The NCI consensus treats site, differentiation, grade and tempo as key to trial interpretation.",
+     "grade": "direct",
+     "studies": [],
+     "conflicts": [],
+     "donot": "Do not pool NET and NEC for any efficacy statement."
+    },
+    {
+     "claim": "Natural history is driven by liver burden and pre-treatment tempo: in PROMID, low vs high burden OS was 107.6 vs 57.5 months; CLARINET placebo PFS was 18 months with 96% stable at entry; NETTER-1 control PFS fell with burden.",
+     "grade": "lit",
+     "studies": [
+      "promid_clarinet",
+      "netter1"
+     ],
+     "conflicts": [],
+     "donot": "Stable disease alone cannot show efficacy; no historical control."
+    },
+    {
+     "claim": "Later-line NET trials report long survival (CABINET epNET ~22 months, pNET ~37 months) in selected populations. Differences in histology, liver burden, eligibility, time origin and data cut prevent comparison with small phase I cohorts.",
+     "grade": "lit",
+     "studies": [
+      "cabinet",
+      "netter1"
+     ],
+     "conflicts": [],
+     "donot": "No cross-trial efficacy ranking; CABINET OS is immature and crossover-affected."
+    },
+    {
+     "claim": "In small mixed cohorts, longer survivors commonly have lower Ki-67, smaller baseline burden and longer disease duration, so disease biology is a competing explanation for survival and imaging findings.",
+     "grade": "direct",
+     "studies": [
+      "promid_clarinet"
+     ],
+     "conflicts": [],
+     "donot": "Do not attribute survival to AdVince-induced necrosis."
+    },
+    {
+     "claim": "Liver NEN metastases are typically hypervascular, so loss of enhancement is measurable and is used in TACE/TAE and enhancement-volume studies; these studies tie enhancement metrics, not always RECIST, to survival. Contrast phase, prior therapy and vascular change can mimic necrosis.",
+     "grade": "lit",
+     "studies": [
+      "net_imaging"
+     ],
+     "conflicts": [],
+     "donot": "No threshold or surrogate validation; enhancement loss is not histologic necrosis."
+    },
+    {
+     "claim": "Circulating CgA tracks liver burden (rho 0.57) and prognosis (HR 2.14 per log10) but is not tissue CHGA expression or promoter activity; baseline NEN proteins (KLK14, RTBDN, MDK, ITGAV, CAIX) are context, with unverified overlap with the Olink panels used in OV studies.",
+     "grade": "lit",
+     "studies": [
+      "net_cga",
+      "explain_ssa",
+      "gronberg_sinet",
+      "explain_sinet"
+     ],
+     "conflicts": [],
+     "donot": "Do not transfer effect direction across contexts; do not infer promoter activity."
+    },
+    {
+     "claim": "NENs outside NEC are generally considered immunologically 'cold' with limited checkpoint-inhibitor activity, and the liver is an immunologically tolerant organ. This is general knowledge, not yet in the repository.",
+     "grade": "ext",
+     "studies": [
+      "dart_pnet"
+     ],
+     "conflicts": [],
+     "donot": "Add and verify literature notes before using; do not assert as a study finding."
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "title": "Patient-baseline-derived biology",
+   "question": "Which pre-treatment or pre-cycle features could explain differences in response, and which cannot be separated from treatment?",
+   "items": [
+    {
+     "claim": "Baseline level and treatment-induced change are different quantities. High baseline IFN-related proteins were linked to shorter treatment duration in OH2, whereas induced chemokines have been linked to response in other trials.",
+     "grade": "assoc",
+     "studies": [
+      "oh2",
+      "loAd703_lokon002"
+     ],
+     "conflicts": [],
+     "donot": "Small-n hazard ratios are unstable."
+    },
+    {
+     "claim": "Pre-existing and rising antiviral immunity may modify delivery and inflammation. Baseline neutralisation was present in about half of ONYX-015 patients and was not tied to disease control in TILT-123.",
+     "grade": "lit",
+     "studies": [
+      "onyx015_reid2002",
+      "tilt123"
+     ],
+     "conflicts": [],
+     "donot": "Do not compare titres across different assays."
+    },
+    {
+     "claim": "Prior therapy and disease history (PRRT, chemotherapy, somatostatin analogues, time since diagnosis) shape immune competence and tempo.",
+     "grade": "direct",
+     "studies": [
+      "promid_clarinet"
+     ],
+     "conflicts": [],
+     "donot": "Do not treat prior-treatment counts as a comparable stratum without the interval since the last therapy."
+    },
+    {
+     "claim": "Landmark selection: later-cycle markers exist only for patients well enough to continue, and groups defined by recorded survival are circular.",
+     "grade": "direct",
+     "studies": [
+      "tilt123",
+      "loAd703_lokon003"
+     ],
+     "conflicts": [],
+     "donot": "Do not use outcome-defined groups as prognostic strata; do not derive cut-offs."
+    },
+    {
+     "claim": "Collinear baseline variables (CRP, albumin, platelets, burden) travel with immune markers, and small-n hazard ratios are very imprecise.",
+     "grade": "assoc",
+     "studies": [],
+     "conflicts": [],
+     "donot": "No multivariable adjustment is credible at very small event counts."
+    }
+   ]
+  }
+ ],
+ "discussion_points": [],
+ "literature_gaps": []
+}

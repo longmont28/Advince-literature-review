@@ -1,0 +1,604 @@
+{
+ "note": "Direction means what the source reported for the stated window, not a pooled estimate. 'Not extracted' means the repository notes do not say, not that the protein was absent. Do not pool NPX and pg/mL. Encoded = the vector carries the gene, so circulating levels are not purely host-derived.",
+ "windows": [
+  "acute (0–8 h)",
+  "intermediate (8–48 h)",
+  "late (>48 h)",
+  "baseline",
+  "any"
+ ],
+ "proteins": [
+  {
+   "protein": "IL6",
+   "class": "Innate inflammation",
+   "rows": [
+    {
+     "study": "onyx015_reid2002",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "ELISA",
+     "strength": "descriptive",
+     "note": "Early rise; ~20× cohort average in one severe case"
+    },
+    {
+     "study": "oncos102",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "CBA pg/mL, 0/6/24 h",
+     "strength": "descriptive",
+     "note": "Fever in 12/12"
+    },
+    {
+     "study": "enad_evolve",
+     "direction": "down",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum ng/L",
+     "strength": "descriptive",
+     "note": "Attenuated on repeat exposure"
+    },
+    {
+     "study": "enad_spice",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum pg/mL",
+     "strength": "descriptive",
+     "note": "Acute IL6 and MCP1"
+    },
+    {
+     "study": "vcn01_iv",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum panel",
+     "strength": "descriptive",
+     "note": "Peak ~6 h"
+    },
+    {
+     "study": "asp9801",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Stronger after second injection; not linked to CRS"
+    },
+    {
+     "study": "reovirus_repeat",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum",
+     "strength": "nominal",
+     "note": "1.98-fold day 8 (related combination report)"
+    },
+    {
+     "study": "advince_preclinical",
+     "direction": "null",
+     "window": "acute (0–8 h)",
+     "assay": "MSD ex vivo blood",
+     "strength": "descriptive",
+     "note": "Authors report limited induction ex vivo"
+    }
+   ]
+  },
+  {
+   "protein": "TNF",
+   "class": "Innate inflammation",
+   "rows": [
+    {
+     "study": "onyx015_reid2002",
+     "direction": "mixed",
+     "window": "acute (0–8 h)",
+     "assay": "ELISA",
+     "strength": "descriptive",
+     "note": "Individual case; cytokines moved in different directions"
+    },
+    {
+     "study": "enad_evolve",
+     "direction": "down",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Attenuated on repeat"
+    },
+    {
+     "study": "tilt123",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Vector encodes TNF; post-dose abundance is not induction"
+    }
+   ]
+  },
+  {
+   "protein": "IL2",
+   "class": "T-cell associated",
+   "rows": [
+    {
+     "study": "tilt123",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Vector encodes IL2"
+    }
+   ]
+  },
+  {
+   "protein": "CSF2 (GM-CSF)",
+   "class": "Myeloid growth factor",
+   "rows": [
+    {
+     "study": "reovirus_repeat",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum",
+     "strength": "nominal",
+     "note": "3.56-fold day 15"
+    },
+    {
+     "study": "orienx010_mono",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "ELISA pg/mL",
+     "strength": "descriptive",
+     "note": "Vector-encoded GM-CSF in two selected cases"
+    }
+   ]
+  },
+  {
+   "protein": "CCL2",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "enad_evolve",
+     "direction": "down",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Attenuated on repeat"
+    },
+    {
+     "study": "enad_spice",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum pg/mL",
+     "strength": "descriptive",
+     "note": "MCP1"
+    },
+    {
+     "study": "asp9801",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Stronger second injection"
+    }
+   ]
+  },
+  {
+   "protein": "CXCL8 (IL8)",
+   "class": "Innate inflammation",
+   "rows": [
+    {
+     "study": "oncos102",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "CBA pg/mL",
+     "strength": "descriptive",
+     "note": "0/6/24 h"
+    }
+   ]
+  },
+  {
+   "protein": "IFNG",
+   "class": "IFN / cytotoxic",
+   "rows": [
+    {
+     "study": "onyx015_reid2002",
+     "direction": "mixed",
+     "window": "acute (0–8 h)",
+     "assay": "ELISA",
+     "strength": "descriptive",
+     "note": "Different cytokines moved in different directions"
+    },
+    {
+     "study": "tilt123",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Stronger after later intratumoral exposure"
+    },
+    {
+     "study": "enad_evolve",
+     "direction": "down",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Attenuated on repeat"
+    },
+    {
+     "study": "vcn01_iv",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum panel",
+     "strength": "descriptive",
+     "note": "24–48 h"
+    },
+    {
+     "study": "asp9801",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Stronger second injection"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 7"
+    },
+    {
+     "study": "orienx010_toripalimab",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 6, n=16"
+    },
+    {
+     "study": "oh2",
+     "direction": "up",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "Higher baseline in short-treatment group"
+    },
+    {
+     "study": "reovirus_repeat",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum",
+     "strength": "nominal",
+     "note": "1.86-fold day 15"
+    }
+   ]
+  },
+  {
+   "protein": "CXCL9",
+   "class": "IFN–CXCR3 chemokine",
+   "rows": [
+    {
+     "study": "tilt123",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "With CXCL10, CXCL11"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 7"
+    },
+    {
+     "study": "oh2",
+     "direction": "up",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "Higher baseline in short-treatment group"
+    }
+   ]
+  },
+  {
+   "protein": "CXCL10",
+   "class": "IFN–CXCR3 chemokine",
+   "rows": [
+    {
+     "study": "tilt123",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Early and later"
+    },
+    {
+     "study": "vcn01_iv",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum panel",
+     "strength": "descriptive",
+     "note": "24–48 h"
+    },
+    {
+     "study": "asp9801",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Stronger second injection"
+    },
+    {
+     "study": "v937_capra",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum",
+     "strength": "nominal",
+     "note": "Day 1–29 increase associated with response (p=.0143)"
+    },
+    {
+     "study": "orienx010_toripalimab",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 6"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 7"
+    },
+    {
+     "study": "reovirus_repeat",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "serum",
+     "strength": "descriptive",
+     "note": "Transient"
+    }
+   ]
+  },
+  {
+   "protein": "CXCL13",
+   "class": "B/T-cell organising chemokine",
+   "rows": [
+    {
+     "study": "tilt123",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Day 36 with TIL combination (Paper 39)"
+    }
+   ]
+  },
+  {
+   "protein": "IL10",
+   "class": "Regulatory",
+   "rows": [
+    {
+     "study": "onyx015_reid2002",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "ELISA",
+     "strength": "descriptive",
+     "note": "Later regulatory response; fell in the severe case"
+    },
+    {
+     "study": "vcn01_iv",
+     "direction": "up",
+     "window": "intermediate (8–48 h)",
+     "assay": "serum panel",
+     "strength": "descriptive",
+     "note": "24–48 h"
+    },
+    {
+     "study": "dart_pnet",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "Induced despite limited benefit (non-OV)"
+    }
+   ]
+  },
+  {
+   "protein": "IL18",
+   "class": "Inflammasome / IFN",
+   "rows": [
+    {
+     "study": "vcn01_iv",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum panel",
+     "strength": "descriptive",
+     "note": "Day 8"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 7"
+    },
+    {
+     "study": "oh2",
+     "direction": "up",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "Higher baseline in short-treatment group"
+    }
+   ]
+  },
+  {
+   "protein": "IL15",
+   "class": "T/NK cytokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Week 7"
+    }
+   ]
+  },
+  {
+   "protein": "HGF",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Higher HR for survival (HR 5.13), selected marker"
+    }
+   ]
+  },
+  {
+   "protein": "sPD-L1",
+   "class": "Checkpoint (soluble)",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Only FDR-significant circulating protein; atezolizumab interaction"
+    }
+   ]
+  },
+  {
+   "protein": "CCL22",
+   "class": "Regulatory chemokine",
+   "rows": [
+    {
+     "study": "v937_capra",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum",
+     "strength": "nominal",
+     "note": "Response association (p=.0421)"
+    }
+   ]
+  },
+  {
+   "protein": "Chromogranin A",
+   "class": "NET secretory marker",
+   "rows": [
+    {
+     "study": "net_cga",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "serum/plasma ng/mL or U/L",
+     "strength": "descriptive",
+     "note": "Tracks liver burden (rho 0.57); HR 2.14 per log10; not promoter activity"
+    },
+    {
+     "study": "explain_ssa",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink/CgA",
+     "strength": "nominal",
+     "note": "CgA fall >70% in 9/52 on SSA"
+    }
+   ]
+  },
+  {
+   "protein": "KLK14 / RTBDN / MDK / ITGAV / CAIX / HMOX1 / PDCD1",
+   "class": "NEN baseline proteins",
+   "rows": [
+    {
+     "study": "explain_ssa",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "KLK14 OR 36"
+    },
+    {
+     "study": "gronberg_sinet",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "RTBDN, MDK, ITGAV and survival"
+    },
+    {
+     "study": "dart_pnet",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "PDCD1, CAIX, HMOX1 induced"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "ITGAV decreased (non-NEN)"
+    }
+   ]
+  },
+  {
+   "protein": "PH20 (hyaluronidase)",
+   "class": "Encoded transgene",
+   "rows": [
+    {
+     "study": "vcn01_iv",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "pg/mL, baseline-subtracted",
+     "strength": "descriptive",
+     "note": "Viral transgene, not host response"
+    },
+    {
+     "study": "vcn01_it",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "pg/mL",
+     "strength": "descriptive",
+     "note": "Reduced stiffness in five plotted patients"
+    }
+   ]
+  },
+  {
+   "protein": "Neutralising antibody (functional)",
+   "class": "Humoral antiviral",
+   "rows": [
+    {
+     "study": "onyx015_reid2002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "neutralisation",
+     "strength": "descriptive",
+     "note": "About half baseline-positive; rises after exposure"
+    },
+    {
+     "study": "tilt123",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "neutralisation",
+     "strength": "descriptive",
+     "note": "Nearly all positive by day 8"
+    },
+    {
+     "study": "svv_rudin",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "neutralisation",
+     "strength": "descriptive",
+     "note": "All within two weeks (non-adenovirus)"
+    }
+   ]
+  }
+ ]
+}

@@ -2,6 +2,16 @@
 
 Journal-club knowledge base supporting the RADNET manuscript. Public literature only; no confidential or unpublished patient-level data.
 
+## Meta-database and website
+Open [`docs/index.html`](docs/index.html) in a browser (or serve the `docs/` folder with GitHub Pages) to browse every study by patient population, disease target, virus design (backbone, entry targeting, replication control, payload), cycles and schedule, experimental design, sample collection, key findings and blood protein biomarkers, to compare studies side by side, and to read the four biology questions (oncolytic virus, AdVince, disease-derived, patient-baseline-derived).
+- Data: [`data/studies.json`](data/studies.json), [`data/biomarkers.json`](data/biomarkers.json), [`data/discussion.json`](data/discussion.json). Literature only.
+- Virus design and cycle fields are marked in each record as from a repository note, general knowledge or a search snippet. Treat the unmarked-source ones as leads until checked against the primary paper.
+- The Discussion pipeline prompt, manuscript, patient-level analysis and the Discussion checklist are kept in a separate private repository.
+- Generated synthesis: [`Discussion/Discussion_Biology_Synthesis.md`](Discussion/Discussion_Biology_Synthesis.md).
+- Rebuild after any data change: `python3 scripts/build.py`, then `python3 scripts/check_public.py` before committing.
+
+**This repository is public.** Unpublished AdVince / RADNET results are not stored here. The website has a "Load private AdVince file" button that reads a JSON file from your own computer in the browser; keep that file in `data/private/` (git-ignored) or elsewhere.
+
 ## Reading workflow
 For each paper extract experimental design, analysis populations, endpoints, reported results, statistical methods, figures/tables, discussion, limitations and manuscript applications. Separate published observations from our research hypotheses.
 

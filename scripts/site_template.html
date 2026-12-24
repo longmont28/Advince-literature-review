@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdVince clinical literature meta-database</title>
+<style>
+main{overflow-wrap:anywhere}
+:root{--bg:#f7f6f2;--panel:#fff;--ink:#1d2433;--mut:#5c6578;--line:#dcd9cf;--acc:#0f5c6e;--acc2:#e4eff1;--up:#c4502b;--down:#2b6cb0;--mix:#7a4fa3;--nul:#8a909c;--enc:#2f8f6b;--warn:#8a5a00;--warnbg:#fff4d6}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{font-size:22px;margin:0}h2{font-size:18px;margin:0 0 8px}h3{font-size:15px;margin:14px 0 4px}
+a{color:var(--acc)}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header .sub{color:var(--mut);font-size:13px}
+.spacer{flex:1}
+button,select,input[type=search]{font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;color:var(--ink)}
+button{cursor:pointer}button:hover{background:var(--acc2)}
+button.primary{background:var(--acc);color:#fff;border-color:var(--acc)}button.primary:hover{background:#0b4756}
+:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+.banner{background:var(--warnbg);color:var(--warn);padding:8px 20px;font-size:13px;border-bottom:1px solid #ecd9a0}
+nav{display:flex;gap:4px;padding:8px 20px 0;background:var(--panel);border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{border:none;border-bottom:3px solid transparent;border-radius:0;background:none;padding:8px 12px;white-space:nowrap}
+nav button[aria-selected=true]{border-bottom-color:var(--acc);color:var(--acc);font-weight:600}
+main{padding:18px 20px;max-width:1280px;margin:0 auto}
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+.kpi b{font-size:28px;display:block}.kpi span{color:var(--mut);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+table{border-collapse:collapse;width:100%;background:var(--panel);font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#efede6;position:sticky;top:0;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--acc2)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;max-height:70vh}
+.chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;border:1px solid var(--line);background:#fff;margin:0 4px 2px 0;white-space:normal;max-width:100%}
+.chip.high{background:#fde4dc;border-color:#f2b9a6}.chip.medium{background:#fff1cc;border-color:#ecd28a}.chip.low{background:#e6f1e7;border-color:#b9d4bd}
+.chip.gap{background:#fde4dc}.chip.partial{background:#fff1cc}.chip.present{background:#e6f1e7}
+dl{margin:0;display:grid;grid-template-columns:170px 1fr;gap:6px 14px}dt{color:var(--mut);font-size:13px}dd{margin:0}
+@media(max-width:640px){dl{grid-template-columns:1fr}dt{margin-top:6px}}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(640px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-8px 0 24px rgba(0,0,0,.12);padding:18px;overflow-y:auto;transform:translateX(100%);transition:transform .18s ease-out;z-index:20}
+.drawer.open{transform:none}
+@media(prefers-reduced-motion:reduce){.drawer{transition:none}}
+.hm td,.hm th{padding:0;text-align:center;font-size:12px}.hm th.l,.hm td.l{text-align:left;padding:4px 8px;white-space:nowrap;position:sticky;left:0;background:var(--panel);z-index:1}
+.hm th.c{writing-mode:vertical-rl;transform:rotate(180deg);height:150px;padding:6px 2px;font-weight:500;text-transform:none;letter-spacing:0;white-space:nowrap}
+.cell{display:block;width:30px;height:26px;line-height:26px;margin:1px auto;border-radius:4px;color:#fff;font-weight:700;cursor:pointer;border:0;padding:0}
+.cell.up{background:var(--up)}.cell.down{background:var(--down)}.cell.mixed{background:var(--mix)}.cell.null{background:var(--nul)}.cell.encoded{background:repeating-linear-gradient(45deg,var(--enc),var(--enc) 4px,#6bb89a 4px,#6bb89a 8px)}
+.legend span{margin-right:14px;font-size:13px}.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.note{background:var(--acc2);border-left:4px solid var(--acc);padding:8px 12px;border-radius:4px;font-size:13px;margin:10px 0}
+.bad{background:#fdecea;border-left-color:#c0392b}
+.donot{color:#8a2b1a;font-size:13px}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}.bar .lab{width:min(280px,45%);}.bar .tr{flex:1;background:#eceae2;border-radius:4px;height:18px;position:relative}.bar .fi{height:100%;border-radius:4px;background:var(--acc)}.bar .fi.me{background:var(--up)}.bar .fi.net{background:#8a909c}
+.small{font-size:13px;color:var(--mut)}
+.cmpgrid{overflow-x:auto}
+.cmpgrid table{min-width:700px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>AdVince clinical literature meta-database</h1><div class="sub" id="sub"></div></div>
+ <div class="spacer"></div>
+ <input type="file" id="pf" accept=".json,application/json" class="hide">
+ <button id="loadp" class="primary" title="Reads a JSON file from your computer into this page only">Load private AdVince file</button>
+ <button id="clearp" class="hide">Remove private data</button>
+</header>
+<div class="banner" id="banner">Public literature view. No unpublished AdVince / RADNET results are stored in this repository. Load your private file to add the AdVince column, discussion status and manuscript checks. The file is read in your browser and is not uploaded.</div>
+<nav role="tablist" id="tabs"></nav>
+<main id="main"></main>
+<aside class="drawer" id="drawer" aria-label="Study details" tabindex="-1"></aside>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const S=D.studies, BM=D.biomarkers, DS=D.discussion;
+let PRIV=null, state={tab:'overview',q:'',cat:'',vc:'',route:'',sel:new Set(),win:''};
+const CAT={ov_clinical:'OV clinical',ov_preclinical:'OV preclinical',net_context:'NET context',net_biomarker:'NEN biomarker'};
+const GL={up:'↑',down:'↓',mixed:'±',null:'○',encoded:'T'};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const all=()=>PRIV&&PRIV.radnet?[PRIV.radnet,...S]:S;
+const byId=id=>all().find(s=>s.id===id);
+const label=id=>{const s=byId(id);return s?s.label:id};
+const TABS=[['overview','Overview'],['studies','Studies'],['biomarkers','Blood biomarkers'],['compare','Compare with AdVince'],['biology','Four biology questions'],['discussion','Discussion checklist']];
+function renderTabs(){const n=document.getElementById('tabs');n.innerHTML=TABS.map(([k,v])=>`<button role="tab" aria-selected="${state.tab===k}" data-t="${k}">${v}</button>`).join('');n.querySelectorAll('button').forEach(b=>b.onclick=()=>{state.tab=b.dataset.t;render()})}
+function chips(a){return (a||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}
+function render(){renderTabs();document.getElementById('sub').textContent=`${S.length} studies · ${BM.proteins.length} protein groups · built from ${D.meta.notes} repository notes · ${D.meta.date}`+(PRIV?' · private AdVince data loaded':'');
+ document.getElementById('banner').classList.toggle('hide',!!PRIV);
+ document.getElementById('clearp').classList.toggle('hide',!PRIV);
+ const m=document.getElementById('main');m.innerHTML='';({overview,studies,biomarkers,compare,biology,discussion})[state.tab](m);m.focus&&0}
+/* ---------- overview ---------- */
+function count(f){const o={};all().forEach(s=>{const k=f(s);o[k]=(o[k]||0)+1});return o}
+function barset(o,title){const mx=Math.max(...Object.values(o));return `<div class="card"><h2>${title}</h2>`+Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar"><div class="lab">${esc(k)}</div><div class="tr"><div class="fi" style="width:${v/mx*100}%"></div></div><b>${v}</b></div>`).join('')+'</div>'}
+function overview(m){
+ const ov=S.filter(s=>s.category==='ov_clinical');const withOS=S.filter(s=>s.os_months!=null).length;
+ const nProt=BM.proteins.reduce((a,p)=>a+p.rows.length,0);
+ m.innerHTML=`<div class="grid g4"><div class="card kpi"><b>${S.length}</b><span>study records</span></div><div class="card kpi"><b>${ov.length}</b><span>clinical oncolytic-virus records</span></div><div class="card kpi"><b>${nProt}</b><span>protein × study observations</span></div><div class="card kpi"><b>${withOS}</b><span>records with a median OS</span></div></div>
+ <div class="note">Each record carries the six fields you asked for: <b>patient population, disease target, experimental design, sample collection, key findings, blood protein biomarkers</b>. Notes are leads, not verified primary evidence; every record shows its verification status. Linked papers on the same cohort are merged, so sample sizes are never summed.</div>
+ <div class="grid g2">${barset(count(s=>CAT[s.category]),'Records by type')}${barset(count(s=>s.virus_class),'Records by virus or modality')}${barset(count(s=>s.route),'Records by route')}${barset(count(s=>s.armed.startsWith('unarmed')?'unarmed':s.armed.startsWith('not')?'not applicable':'armed / other'),'Armed vs unarmed vectors')}</div>
+ <div class="card" style="margin-top:14px"><h2>How to use</h2><p class="small">Studies: filter and open a record. Blood biomarkers: protein × study matrix by time window. Compare: tick studies for a side-by-side table; the AdVince column appears after you load your private file. Four biology questions: oncolytic virus, AdVince, disease-derived and patient-baseline-derived biology with evidence grades. Discussion checklist: topics to cover, with priority.</p></div>`}
+/* ---------- studies ---------- */
+function filt(){const q=state.q.toLowerCase();return all().filter(s=>(!state.cat||s.category===state.cat)&&(!state.vc||s.virus_class===state.vc)&&(!state.route||s.route===state.route)&&(!q||JSON.stringify(s).toLowerCase().includes(q)))}
+function opts(vals,cur){return `<option value="">All</option>`+[...new Set(vals)].sort().map(v=>`<option ${v===cur?'selected':''}>${esc(v)}</option>`).join('')}
+function studies(m){
+ const rows=filt();
+ m.innerHTML=`<div class="filters"><input type="search" id="q" placeholder="Search any field" aria-label="Search" value="${esc(state.q)}"><label>Type <select id="fc">${[['','All'],...Object.entries(CAT)].map(([k,v])=>`<option value="${k}" ${state.cat===k?'selected':''}>${v}</option>`).join('')}</select></label><label>Virus <select id="fv">${opts(all().map(s=>s.virus_class),state.vc)}</select></label><label>Route <select id="fr">${opts(all().map(s=>s.route),state.route)}</select></label><span class="small">${rows.length} shown</span></div>
+ <div class="wrap"><table><thead><tr><th>Study</th><th>Disease target</th><th>Population</th><th>Virus design</th><th>Route</th><th>Cycles and schedule</th><th>Median OS (mo)</th><th>Blood proteins</th></tr></thead><tbody>${rows.map(s=>`<tr class="row" tabindex="0" data-id="${s.id}"><td><b>${esc(s.label)}</b><br><span class="chip">${CAT[s.category]}</span><span class="chip">${esc(s.virus_class)}</span></td><td>${esc(s.disease)}</td><td>${esc(s.population)}</td><td class="small">${esc(vdv(s,'backbone'))}<br><b>Payload:</b> ${esc(vdv(s,'payload'))}</td><td>${esc(s.route)}</td><td class="small">${esc(s.cycle_plan||'')}</td><td>${s.os_months==null?'<span class="small">n/r</span>':s.os_months}</td><td>${esc(s.biomarkers)}</td></tr>`).join('')}</tbody></table></div>`;
+ const b=(id,k)=>{const e=document.getElementById(id);e.oninput=e.onchange=()=>{state[k]=e.value;studies(m)};};
+ const q=document.getElementById('q');q.oninput=()=>{state.q=q.value;const p=q.selectionStart;studies(m);const n=document.getElementById('q');n.focus();n.setSelectionRange(p,p)};
+ b('fc','cat');b('fv','vc');b('fr','route');
+ m.querySelectorAll('tr.row').forEach(r=>{r.onclick=()=>openStudy(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')openStudy(r.dataset.id)}});}
+const vdv=(s,k)=>(s.virus_design&&s.virus_design[k])||'';
+function openStudy(id){const s=byId(id),d=document.getElementById('drawer');
+ const F=[['Patient population',s.population],['Disease target',s.disease],['Experimental design',s.design],['Sample collection',s.sampling],['Key findings',s.findings],['Blood protein biomarkers',s.biomarkers],['Survival',(s.os_months!=null?`Median OS ${s.os_months} mo. `:'')+(s.pfs_months!=null?`Median PFS ${s.pfs_months} mo. `:'')+s.survival_note],['Necrosis / imaging',s.necrosis_imaging],['Antibody and viral DNA',s.nab_dna],['Fever',s.fever],['Vector',`${s.virus}; ${s.armed}`],['Virus backbone',vdv(s,'backbone')],['Targeting (entry)',vdv(s,'targeting')],['Replication control',vdv(s,'replication')],['Payload (transgene)',vdv(s,'payload')],['Virus biology',vdv(s,'biology')],['Cycles and schedule',s.cycle_plan||''],['Cycle information source',s.cycle_basis||''],['Why it matters',s.relevance],['Caveats',s.caveats],['Verification',s.verification]];
+ const bm=BM.proteins.flatMap(p=>p.rows.filter(r=>r.study===id).map(r=>`<tr><td>${esc(p.protein)}</td><td>${GL[r.direction]||''} ${esc(r.direction)}</td><td>${esc(r.window)}</td><td>${esc(r.strength)}</td><td>${esc(r.note)}</td></tr>`)).concat((PRIV&&PRIV.biomarkers||[]).filter(x=>x.study===id).map(r=>`<tr><td>${esc(r.protein)}</td><td>${GL[r.direction]||''} ${esc(r.direction)}</td><td>${esc(r.window)}</td><td>${esc(r.strength)}</td><td>${esc(r.note)}</td></tr>`));
+ d.innerHTML=`<button id="cl" aria-label="Close details" style="float:right">Close</button><h2>${esc(s.label)}</h2><dl>${F.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>${bm.length?`<h3>Protein observations</h3><div class="wrap"><table><thead><tr><th>Protein</th><th>Direction</th><th>Window</th><th>Strength</th><th>Note</th></tr></thead><tbody>${bm.join('')}</tbody></table></div>`:''}${(s.papers||[]).length?`<h3>Repository notes</h3><p>${s.papers.map(p=>`<a href="../Literature/${p}" target="_blank" rel="noopener">${esc(p)}</a>`).join('<br>')}</p>`:''}`;
+ d.classList.add('open');d.focus();document.getElementById('cl').onclick=()=>d.classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('drawer').classList.remove('open')});
+/* ---------- biomarkers ---------- */
+function bmData(){const P=BM.proteins.map(p=>({...p,rows:[...p.rows]}));if(PRIV&&PRIV.biomarkers)PRIV.biomarkers.forEach(r=>{let p=P.find(x=>x.protein===r.protein);if(!p){p={protein:r.protein,class:r.class||'',rows:[]};P.push(p)}p.rows.push(r)});return P}
+function biomarkers(m){
+ const P=bmData();const studs=[...new Set(P.flatMap(p=>p.rows.map(r=>r.study)))];
+ if(PRIV&&PRIV.radnet){const i=studs.indexOf('radnet');if(i>0){studs.splice(i,1);studs.unshift('radnet')}}
+ const wins=['',...BM.windows];
+ m.innerHTML=`<div class="filters"><label>Time window <select id="fw">${wins.map(w=>`<option value="${esc(w)}" ${state.win===w?'selected':''}>${w||'All windows'}</option>`).join('')}</select></label><div class="legend"><span><i style="background:var(--up)"></i>↑ up</span><span><i style="background:var(--down)"></i>↓ down</span><span><i style="background:var(--mix)"></i>± mixed</span><span><i style="background:var(--nul)"></i>○ null / limited</span><span><i style="background:var(--enc)"></i>T encoded by vector</span></div></div>
+ <div class="note bad">${esc(BM.note)}</div>
+ <div class="wrap"><table class="hm"><thead><tr><th class="l">Protein</th>${studs.map(s=>`<th class="c">${esc(label(s))}</th>`).join('')}</tr></thead><tbody>${P.map(p=>`<tr><td class="l"><b>${esc(p.protein)}</b><br><span class="small">${esc(p.class)}</span></td>${studs.map(s=>{const rs=p.rows.filter(r=>r.study===s&&(!state.win||r.window===state.win));if(!rs.length)return '<td></td>';const r=rs[0];const dir=rs.length>1&&new Set(rs.map(x=>x.direction)).size>1?'mixed':r.direction;return `<td><button class="cell ${dir}" data-p="${esc(p.protein)}" data-s="${s}" aria-label="${esc(p.protein)} in ${esc(label(s))}: ${dir}">${GL[dir]||''}</button></td>`}).join('')}</tr>`).join('')}</tbody></table></div><div class="card hide" id="bd" style="margin-top:12px"></div>`;
+ document.getElementById('fw').onchange=e=>{state.win=e.target.value;biomarkers(m)};
+ m.querySelectorAll('.cell').forEach(c=>c.onclick=()=>{const p=P.find(x=>x.protein===c.dataset.p);const rs=p.rows.filter(r=>r.study===c.dataset.s&&(!state.win||r.window===state.win));const b=document.getElementById('bd');b.classList.remove('hide');b.innerHTML=`<h2>${esc(p.protein)} · ${esc(label(c.dataset.s))}</h2>`+rs.map(r=>`<p><b>${GL[r.direction]||''} ${esc(r.direction)}</b> · ${esc(r.window)} · ${esc(r.assay)} · <span class="chip">${esc(r.strength)}</span><br>${esc(r.note)}</p>`).join('')+`<button onclick="openStudy('${c.dataset.s}')">Open study record</button>`})}
+/* ---------- compare ---------- */
+function compare(m){
+ const list=all();const ids=[...state.sel].filter(id=>byId(id));
+ const FL=[['Patient population','population'],['Disease target','disease'],['Virus backbone','vd:backbone'],['Targeting (entry)','vd:targeting'],['Replication control','vd:replication'],['Payload (transgene)','vd:payload'],['Virus biology','vd:biology'],['Cycles and schedule','cycle_plan'],['Experimental design','design'],['Sample collection','sampling'],['Key findings','findings'],['Blood protein biomarkers','biomarkers'],['Antibody and viral DNA','nab_dna'],['Necrosis / imaging','necrosis_imaging'],['Fever','fever'],['Survival note','survival_note']];
+ const cols=(PRIV&&PRIV.radnet?['radnet']:[]).concat(ids.filter(i=>i!=='radnet'));
+ m.innerHTML=`<div class="note">${PRIV&&PRIV.radnet?'AdVince is the first column.':'Load your private AdVince file to add the AdVince column.'} Medians come from different populations, lines of therapy and data cuts. Charts and tables are descriptive and are not an efficacy comparison.</div>
+ <div class="card"><h2>Choose studies</h2><div class="filters">${S.map(s=>`<label class="chip"><input type="checkbox" data-id="${s.id}" ${state.sel.has(s.id)?'checked':''}> ${esc(s.label)}</label>`).join('')}</div><button id="pick">Select all clinical OV with OS</button> <button id="none">Clear</button></div>
+ <div class="cmpgrid" style="margin-top:14px">${cols.length?`<table><thead><tr><th></th>${cols.map(c=>`<th>${esc(label(c))}</th>`).join('')}</tr></thead><tbody>${FL.map(([n,k])=>`<tr><th scope="row">${n}</th>${cols.map(c=>`<td>${esc(k.startsWith('vd:')?vdv(byId(c),k.slice(3)):byId(c)[k])}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p class="small">Tick one or more studies above.</p>'}</div>
+ <div class="card" style="margin-top:14px"><h2>Reported median overall survival (months)</h2><p class="small">Bars show the headline analysis population stated in each record. Colour: <span style="color:var(--acc)">■</span> oncolytic virus, <span style="color:#8a909c">■</span> NET context trials${PRIV&&PRIV.radnet?', <span style="color:var(--up)">■</span> AdVince (provisional)':''}.</p>${(()=>{const L=list.filter(s=>s.os_months!=null).sort((a,b)=>b.os_months-a.os_months);const mx=Math.max(...L.map(s=>s.os_months));return L.map(s=>`<div class="bar"><div class="lab">${esc(s.label)}</div><div class="tr"><div class="fi ${s.id==='radnet'?'me':s.category==='net_context'?'net':''}" style="width:${s.os_months/mx*100}%"></div></div><b>${s.os_months}</b></div>`).join('')})()}<p class="small">Populations include randomised and single-arm trials, combinations with chemotherapy or checkpoint blockade, and different cancers. Do not rank products.</p></div>`;
+ m.querySelectorAll('input[data-id]').forEach(c=>c.onchange=()=>{c.checked?state.sel.add(c.dataset.id):state.sel.delete(c.dataset.id);compare(m)});
+ document.getElementById('pick').onclick=()=>{S.filter(s=>s.category==='ov_clinical'&&s.os_months!=null).forEach(s=>state.sel.add(s.id));compare(m)};
+ document.getElementById('none').onclick=()=>{state.sel.clear();compare(m)}}
+/* ---------- biology ---------- */
+function biology(m){
+ m.innerHTML=DS.biology.map(b=>`<section class="card" style="margin-bottom:14px"><h2>${b.id} · ${esc(b.title)}</h2><p class="small">${esc(b.question)}</p>${b.items.map(it=>{const pv=PRIV&&PRIV.biology&&PRIV.biology[b.id+'-'+b.items.indexOf(it)];return `<div style="border-top:1px solid var(--line);padding:10px 0"><span class="chip">${esc(DS.grades[it.grade]||it.grade)}</span><p style="margin:6px 0">${esc(it.claim)}</p>${pv?`<p class="note"><b>AdVince (private):</b> ${esc(pv)}</p>`:''}<p class="donot"><b>Do not claim:</b> ${esc(it.donot)}</p>${(it.studies||[]).length?`<div class="small">Supports: ${it.studies.map(s=>`<a href="#" data-s="${s}">${esc(label(s))}</a>`).join(' · ')}</div>`:''}${(it.conflicts||[]).length?`<div class="small">Conflicting or different: ${it.conflicts.map(s=>`<a href="#" data-s="${s}">${esc(label(s))}</a>`).join(' · ')}</div>`:''}</div>`}).join('')}</section>`).join('');
+ m.querySelectorAll('a[data-s]').forEach(a=>a.onclick=e=>{e.preventDefault();openStudy(a.dataset.s)})}
+/* ---------- discussion ---------- */
+function discussion(m){
+ const pd=PRIV&&PRIV.discussion||{};
+ m.innerHTML=`<div class="note">${(PRIV&&PRIV.discussion_points||DS.discussion_points).length?'':'The Discussion checklist is not published here. '}Topics a Discussion that compares AdVince with other oncolytic-virus and NEN studies should cover, with priority. ${PRIV?'Status, finding and suggested wording come from your private file.':'Load your private file to see gap status, findings and suggested wording.'}</div>
+ <div class="wrap"><table><thead><tr><th>Priority</th><th>Topic</th><th>Biology</th>${PRIV?'<th>Status in draft</th><th>Finding</th><th>Suggested wording</th>':''}<th>Action</th><th>Sources</th></tr></thead><tbody>${(PRIV&&PRIV.discussion_points||DS.discussion_points).map(p=>{const x=pd[p.id]||{};return `<tr><td><span class="chip ${p.priority.toLowerCase()}">${p.priority}</span></td><td><b>${esc(p.topic)}</b></td><td>${chips(p.biology)}</td>${PRIV?`<td><span class="chip ${esc(x.status||'')}">${esc(x.status||'')}</span></td><td>${esc(x.finding||'')}</td><td>${esc(x.wording||'')}<div class="donot">${esc(x.donot||'')}</div></td>`:''}<td>${esc(p.action)}</td><td>${(p.studies||[]).map(s=>`<a href="#" data-s="${s}">${esc(label(s))}</a>`).join('<br>')}</td></tr>`}).join('')}</tbody></table></div>
+ ${PRIV&&PRIV.manuscript_checks?`<div class="card" style="margin-top:14px"><h2>Manuscript checks (private)</h2><ul>${PRIV.manuscript_checks.map(c=>`<li><b>${esc(c.where)}:</b> ${esc(c.issue)} <i>${esc(c.action)}</i></li>`).join('')}</ul></div>`:''}
+ <div class="card" style="margin-top:14px"><h2>Literature still to find or verify</h2><ul>${(PRIV&&PRIV.literature_gaps||DS.literature_gaps).map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>`;
+ m.querySelectorAll('a[data-s]').forEach(a=>a.onclick=e=>{e.preventDefault();openStudy(a.dataset.s)})}
+/* ---------- private file ---------- */
+const pf=document.getElementById('pf');
+document.getElementById('loadp').onclick=()=>pf.click();
+document.getElementById('clearp').onclick=()=>{PRIV=null;state.sel.delete('radnet');render()};
+pf.onchange=()=>{const f=pf.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{PRIV=JSON.parse(r.result);if(PRIV.radnet){PRIV.radnet.id='radnet';state.sel.add('radnet')}render()}catch(e){alert('That file is not valid JSON.')}};r.readAsText(f)};
+render();
+</script>
+</body>
+</html>
