@@ -8,6 +8,7 @@ bm = json.load(open(R/'data/biomarkers.json'))
 ds = json.load(open(R/'data/discussion.json'))
 pr = json.load(open(R/'data/products.json'))
 rv = json.load(open(R/'data/reviews.json'))
+labs = json.load(open(R/'data/lab_findings.json'))
 meta = {'notes': len(list((R/'Literature').glob('*.md'))), 'date': datetime.date.today().isoformat()}
 # integrity checks
 ids = {s['id'] for s in studies}
@@ -37,10 +38,11 @@ for r in rv['reviews']: assert r['article'] in pr['articles'], f"review article 
 for g in rv['gaps']:
     for a in g['sources']: assert a in pr['articles'], f"gap source {a} unknown"
     for q in g.get('products', []): assert q in pids, f"gap product {q} unknown"
+for r in labs['rows']: assert r['study'] in ids, f"lab finding references unknown study {r['study']}"
 for s in studies:
     for f in s['papers']:
         assert (R/'Literature'/f).exists(), f"missing note {f}"
-payload = json.dumps({'studies': studies, 'biomarkers': bm, 'discussion': ds, 'products': pr, 'reviews': rv, 'meta': meta}, ensure_ascii=False).replace('</', '<\\/')
+payload = json.dumps({'studies': studies, 'biomarkers': bm, 'discussion': ds, 'products': pr, 'reviews': rv, 'labs': labs, 'meta': meta}, ensure_ascii=False).replace('</', '<\\/')
 tpl = (R/'scripts/site_template.html').read_text()
 (R/'docs').mkdir(exist_ok=True)
 (R/'docs/index.html').write_text(tpl.replace('__DATA__', payload))
@@ -80,4 +82,35 @@ for p in pr['products']:
         md.append(f"  - {x['cite']} ({x['type']}; {x['status']}){' ' + link if link else ''}")
     md.append('')
 (R/'Evidence/OV_Product_Profiles.md').write_text('\n'.join(md) + '\n')
+# ---- marker x trial matrix (CSV)
+import csv, re
+SKIP = re.compile(r'^(not extracted|not reported|not verified|na$|not applicable|none circulating|none \(|none$)', re.I)
+def clean(v):
+    v = (v or '').strip()
+    return '' if (not v or re.match(r'^(not extracted|not reported|not verified|na$|not applicable)', v, re.I)) else v
+pmap = {}
+for p_ in pr['products']:
+    for s_ in p_['studies']: pmap[s_] = p_['name']
+cols = [(p_['protein'], p_['class']) for p_ in bm['proteins']]
+txt_cols = [('Antibody and viral DNA', 'nab_dna'), ('Fever / CRS', 'fever'), ('Imaging / necrosis', 'necrosis_imaging')]
+labmap = {}
+for r_ in labs['rows']: labmap.setdefault(r_['study'], []).append(f"{r_['marker']}: {r_['text']}")
+outrows = []
+for s_ in studies:
+    cells = {}
+    for p_ in bm['proteins']:
+        rs = [r_ for r_ in p_['rows'] if r_['study'] == s_['id']]
+        if rs: cells[p_['protein']] = ' | '.join(f"{r_['direction']} ({r_['window']}; {r_['assay']}; {r_['strength']}): {r_['note']}" for r_ in rs)
+    for name, f_ in txt_cols:
+        v_ = clean(s_.get(f_))
+        if v_: cells[name] = v_
+    if s_['id'] in labmap: cells['Clinical laboratory'] = ' | '.join(labmap[s_['id']])
+    if cells: outrows.append((s_, cells))
+head = ['study', 'product', 'category'] + [c[0] for c in cols] + [c[0] for c in txt_cols] + ['Clinical laboratory']
+for dest in (R/'Evidence/Marker_Trial_Matrix.csv', R/'docs/Marker_Trial_Matrix.csv'):
+    with open(dest, 'w', newline='', encoding='utf-8') as fh:
+        w = csv.writer(fh); w.writerow(head)
+        for s_, cells in outrows:
+            w.writerow([s_['label'], pmap.get(s_['id'], ''), s_['category']] + [cells.get(h, '') for h in head[3:]])
+print('matrix rows', len(outrows), 'columns', len(head) - 3)
 print('built', len(studies), 'studies;', sum(len(p['rows']) for p in bm['proteins']), 'protein rows;', len(pr['products']), 'product profiles')

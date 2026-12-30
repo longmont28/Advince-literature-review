@@ -43,7 +43,7 @@ dl{margin:0;display:grid;grid-template-columns:170px 1fr;gap:6px 14px}dt{color:v
 .hm td,.hm th{padding:0;text-align:center;font-size:12px}.hm th.l,.hm td.l{text-align:left;padding:4px 8px;white-space:nowrap;position:sticky;left:0;background:var(--panel);z-index:1}
 .hm th.c{writing-mode:vertical-rl;transform:rotate(180deg);height:150px;padding:6px 2px;font-weight:500;text-transform:none;letter-spacing:0;white-space:nowrap}
 .cell{display:block;width:30px;height:26px;line-height:26px;margin:1px auto;border-radius:4px;color:#fff;font-weight:700;cursor:pointer;border:0;padding:0}
-.cell.up{background:var(--up)}.cell.down{background:var(--down)}.cell.mixed{background:var(--mix)}.cell.null{background:var(--nul)}.cell.encoded{background:repeating-linear-gradient(45deg,var(--enc),var(--enc) 4px,#6bb89a 4px,#6bb89a 8px)}
+.cell.up{background:var(--up)}.cell.down{background:var(--down)}.cell.mixed{background:var(--mix)}.cell.null{background:var(--nul)}.cell.info{background:#8a7a4a}.cell.encoded{background:repeating-linear-gradient(45deg,var(--enc),var(--enc) 4px,#6bb89a 4px,#6bb89a 8px)}
 .legend span{margin-right:14px;font-size:13px}.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
 .note{background:var(--acc2);border-left:4px solid var(--acc);padding:8px 12px;border-radius:4px;font-size:13px;margin:10px 0}
 .bad{background:#fdecea;border-left-color:#c0392b}
@@ -52,6 +52,16 @@ dl{margin:0;display:grid;grid-template-columns:170px 1fr;gap:6px 14px}dt{color:v
 .small{font-size:13px;color:var(--mut)}
 .cmpgrid{overflow-x:auto}
 .cmpgrid table{min-width:700px}
+.mx{border-collapse:separate;border-spacing:0;font-size:12px}.mx th,.mx td{border-bottom:1px solid var(--line);border-right:1px solid #eee9de;padding:3px 4px;vertical-align:top;background:var(--panel)}
+.mx thead th{position:sticky;top:0;z-index:3;background:#f1efe7;text-align:center}
+.mx th.rl,.mx td.rl{position:sticky;left:0;z-index:2;min-width:210px;max-width:210px;text-align:left;background:var(--panel)}.mx thead th.rl{z-index:4;background:#f1efe7}
+.mx tr.prod td{background:var(--acc2);font-weight:700;color:var(--acc);position:sticky;left:0}
+.mx th{text-transform:none;letter-spacing:0;font-size:12px}.mx th.vc{height:150px;padding:4px 2px;vertical-align:bottom}.mx th.vc span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-weight:600}.mx th.vc i{font-weight:400;color:var(--mut);font-size:10px}.mx th.vc em{font-style:normal;font-weight:400;color:var(--mut);font-size:10px}.mx th.tc{min-width:170px;vertical-align:bottom}
+.mx td.c{text-align:center;min-width:34px;padding:2px}.mx td.tx{min-width:170px;max-width:210px;font-size:11px;line-height:1.3}
+.mc{display:block;margin:0 auto;min-width:30px;height:24px;line-height:24px;border-radius:4px;color:#fff;font-weight:700;cursor:pointer;border:0;padding:0 3px;font-size:12px}
+.mc small{font-weight:400;font-size:9px;margin-left:2px;opacity:.9}.mc.up{background:var(--up)}.mc.down{background:var(--down)}.mc.mixed{background:var(--mix)}.mc.null{background:var(--nul)}.mc.encoded{background:var(--enc)}.mc.info{background:#8a7a4a}
+.mx td.tx.has{cursor:pointer;background:#fbfaf5}.mx td.tx.has:hover{background:var(--acc2)}.mx td.tx.up{border-left:3px solid var(--up)}.mx td.tx.down{border-left:3px solid var(--down)}.mx td.tx.mixed{border-left:3px solid var(--mix)}
+.mx td.na{background:#f3f2ee}.mx .cov{display:block;font-weight:400;color:var(--mut);font-size:10px}
 .nw{white-space:nowrap}.stage{display:inline-flex;gap:2px;vertical-align:middle;margin-right:6px}.stage i{display:block;width:14px;height:8px;border-radius:2px;background:#e1ded3}.stage i.on{background:var(--acc)}
 .badge{display:inline-block;border-radius:4px;padding:1px 7px;font-size:12px;font-weight:600;background:#e6efe9;color:#1d5a3a;border:1px solid #b7d3c1;white-space:nowrap}
 .badge.appr{background:#e0ecf8;color:#174a7a;border-color:#a9c5e4}.badge.pre{background:#f1ece0;color:#6b5a2d;border-color:#d9cfa8}
@@ -76,21 +86,21 @@ dl{margin:0;display:grid;grid-template-columns:170px 1fr;gap:6px 14px}dt{color:v
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);
-const S=D.studies, BM=D.biomarkers, DS=D.discussion, PR=D.products, RV=D.reviews;
-let PRIV=null, state={tab:'overview',q:'',cat:'',vc:'',route:'',sel:new Set(),win:'',pq:'',pst:'',pvc:'',pnen:false,psrc:''};
+const S=D.studies, BM=D.biomarkers, DS=D.discussion, PR=D.products, RV=D.reviews, LB=D.labs;
+let PRIV=null, state={tab:'overview',q:'',cat:'',vc:'',route:'',sel:new Set(),win:'',mq:'',mp:'',mclass:'',mmin:1,mprod:'',mcat:'',mwin:'',mtxt:true,mempty:false,pq:'',pst:'',pvc:'',pnen:false,psrc:''};
 const CAT={ov_clinical:'OV clinical',ov_preclinical:'OV preclinical',net_context:'NET context',net_biomarker:'NEN biomarker'};
-const GL={up:'↑',down:'↓',mixed:'±',null:'○',encoded:'T'};
+const GL={up:'↑',down:'↓',mixed:'±',null:'○',encoded:'T',info:'◇'};
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const all=()=>PRIV&&PRIV.radnet?[PRIV.radnet,...S]:S;
 const byId=id=>all().find(s=>s.id===id);
 const label=id=>{const s=byId(id);return s?s.label:id};
-const TABS=[['overview','Overview'],['products','Product profiles'],['reviews','Reviews and gaps'],['studies','Studies'],['biomarkers','Blood biomarkers'],['compare','Compare with AdVince'],['biology','Four biology questions'],['discussion','Discussion checklist']];
+const TABS=[['overview','Overview'],['products','Product profiles'],['reviews','Reviews and gaps'],['studies','Studies'],['matrix','Marker × trial matrix'],['biomarkers','Protein detail'],['compare','Compare with AdVince'],['biology','Four biology questions'],['discussion','Discussion checklist']];
 function renderTabs(){const n=document.getElementById('tabs');n.innerHTML=TABS.map(([k,v])=>`<button role="tab" aria-selected="${state.tab===k}" data-t="${k}">${v}</button>`).join('');n.querySelectorAll('button').forEach(b=>b.onclick=()=>{state.tab=b.dataset.t;render()})}
 function chips(a){return (a||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}
 function render(){renderTabs();document.getElementById('sub').textContent=`${S.length} studies · ${PR.products.length} product profiles · ${BM.proteins.length} protein groups · built from ${D.meta.notes} repository notes · ${D.meta.date}`+(PRIV?' · private AdVince data loaded':'');
  document.getElementById('banner').classList.toggle('hide',!!PRIV);
  document.getElementById('clearp').classList.toggle('hide',!PRIV);
- const m=document.getElementById('main');m.innerHTML='';({overview,products,reviews,studies,biomarkers,compare,biology,discussion})[state.tab](m);m.focus&&0}
+ const m=document.getElementById('main');m.innerHTML='';({overview,products,reviews,matrix,studies,biomarkers,compare,biology,discussion})[state.tab](m);m.focus&&0}
 /* ---------- overview ---------- */
 function count(f){const o={};all().forEach(s=>{const k=f(s);o[k]=(o[k]||0)+1});return o}
 function barset(o,title){const mx=Math.max(...Object.values(o));return `<div class="card"><h2>${title}</h2>`+Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar"><div class="lab">${esc(k)}</div><div class="tr"><div class="fi" style="width:${v/mx*100}%"></div></div><b>${v}</b></div>`).join('')+'</div>'}
@@ -161,13 +171,70 @@ function reviews(m){
  <h2 style="margin-top:22px">Recent reviews to screen (neuroendocrine and oncolytic virus)</h2>
  <div class="wrap tall"><table><thead><tr><th>Review</th><th>Area</th><th>What it covers</th><th>Use in the manuscript</th><th>Reading status</th></tr></thead><tbody>${RV.reviews.map(r=>{const a=ART[r.article];const rs=READ[a.status]||['lead',a.status];return `<tr><td><b>${artLink(a)}</b></td><td><span class="chip ${r.area.includes('NEN')?'nen':''}">${esc(r.area)}</span></td><td class="small">${esc(r.covers)}</td><td class="small">${esc(r.use)}</td><td><span class="chip ${rs[0]}">${esc(rs[1])}</span></td></tr>`}).join('')}</tbody></table></div>`;
  m.querySelectorAll('a[data-p]').forEach(a=>a.onclick=e=>{e.preventDefault();openProduct(a.dataset.p)});}
+
+/* ---------- marker x trial matrix ---------- */
+const WC={'acute (0–8 h)':'A','intermediate (8–48 h)':'I','late (>48 h)':'L','baseline':'B','any':'·'};
+const EMPTYRE=/^(not extracted|not reported|not verified|na$|not applicable)/i;
+const TXTCOLS=[{key:'t:nab',group:'Antibody and virus',label:'Antibody and viral DNA',field:'nab_dna'},{key:'t:fever',group:'Clinical',label:'Fever / CRS',field:'fever'},{key:'t:lab',group:'Clinical',label:'Clinical laboratory',lab:true},{key:'t:img',group:'Imaging',label:'Imaging / necrosis',field:'necrosis_imaging'}];
+function matrixModel(){
+ const P=bmData();
+ const corder=[...new Set(P.map(p=>p.class||'Other'))];const pcols=P.map(p=>({key:'p:'+p.protein,group:p.class||'Other',label:p.protein,kind:'p',p})).sort((a,b)=>corder.indexOf(a.group)-corder.indexOf(b.group)||new Set(b.p.rows.map(r=>r.study)).size-new Set(a.p.rows.map(r=>r.study)).size||a.label.localeCompare(b.label));
+ const tcols=TXTCOLS.map(c=>({...c,kind:'t'}));
+ const prodOf={};PR.products.forEach((pr,i)=>pr.studies.forEach(s=>prodOf[s]={name:pr.name,i}));
+ const ids=[...S.map(s=>s.id)];P.forEach(p=>p.rows.forEach(r=>{if(!ids.includes(r.study))ids.push(r.study)}));
+ const rows=ids.map(id=>{const s=byId(id);const cells={};
+  pcols.forEach(c=>{const rs=c.p.rows.filter(r=>r.study===id&&(!state.mwin||r.window===state.mwin));if(rs.length)cells[c.key]={kind:'p',rs}});
+  tcols.forEach(c=>{if(c.lab){const rs=LB.rows.filter(r=>r.study===id);if(rs.length)cells[c.key]={kind:'t',dir:rs.length&&rs.every(r=>r.direction===rs[0].direction)?rs[0].direction:'mixed',text:rs.map(r=>r.marker+': '+r.text).join(' | ')}}
+   else if(s){const v=(s[c.field]||'').trim();if(v&&!EMPTYRE.test(v)){const nul=/^none/i.test(v);cells[c.key]={kind:'t',dir:nul?'null':'info',text:v}}}});
+  const na=s&&(s.fever||'').toLowerCase().startsWith('not applicable');
+  const pr=prodOf[id];return{id,s,label:s?s.label:(id==='radnet'?'AdVince (private data)':id),prod:pr?pr.name:(id==='radnet'?'AdVince (private data)':'No virus: NEN context and biomarker cohorts'),pi:pr?pr.i:(id==='radnet'?-1:999),cat:s?s.category:'private',cells,na}});
+ return{cols:[...pcols,...tcols],rows:rows.filter(r=>Object.keys(r.cells).length)};
+}
+function dirOf(rs){const d=[...new Set(rs.map(r=>r.direction))];return d.length===1?d[0]:'mixed'}
+function matrix(m){
+ const M=matrixModel();const q=state.mq.toLowerCase();
+ let rows=M.rows.filter(r=>(!state.mprod||r.prod===state.mprod)&&(!state.mcat||r.cat===state.mcat)&&(!q||(r.label+' '+r.prod).toLowerCase().includes(q)));
+ rows.sort((a,b)=>a.pi-b.pi||0);
+ let cols=M.cols.filter(c=>c.kind==='t'?state.mtxt:true);
+ const cov=c=>rows.filter(r=>r.cells[c.key]).length;
+ if(!state.mempty)cols=cols.filter(c=>cov(c)>0);
+ const pq=state.mp.toLowerCase();const classes=[...new Set(M.cols.filter(c=>c.kind==='p').map(c=>c.group))];
+ cols=cols.filter(c=>c.kind!=='p'||((!pq||c.label.toLowerCase().includes(pq))&&(!state.mclass||c.group===state.mclass)&&cov(c)>=state.mmin));
+ const nP=cols.filter(c=>c.kind==='p').length,nPall=M.cols.filter(c=>c.kind==='p'&&M.rows.some(r=>r.cells[c.key])).length;
+ const groups=[];cols.forEach(c=>{const g=groups[groups.length-1];if(g&&g.name===c.group)g.n++;else groups.push({name:c.group,n:1})});
+ const prods=[...new Set(M.rows.map(r=>r.prod))];
+ const cellHTML=(r,c)=>{const x=r.cells[c.key];if(!x)return `<td class="${c.kind==='t'?'tx':'c'}${r.na?' na':''}"></td>`;
+  if(c.kind==='p'){const d=dirOf(x.rs),w=[...new Set(x.rs.map(z=>WC[z.window]||'·'))].join('');return `<td class="c"><button class="mc ${d}" data-r="${r.id}" data-c="${c.key}" title="${esc(c.label)}: ${esc(x.rs.map(z=>z.direction+' '+z.window+': '+z.note).join(' | '))}">${GL[d]||''}<small>${w}</small></button></td>`}
+  return `<td class="tx has ${x.dir}" data-r="${r.id}" data-c="${c.key}" title="${esc(x.text)}">${esc(x.text.length>92?x.text.slice(0,90)+'…':x.text)}</td>`};
+ let html='',lastP=null;rows.forEach(r=>{if(r.prod!==lastP){html+=`<tr class="prod"><td colspan="${cols.length+1}">${esc(r.prod)}</td></tr>`;lastP=r.prod}
+  html+=`<tr><td class="rl"><b>${esc(r.label)}</b><br><span class="small">${esc(CAT[r.cat]||r.cat)}${r.na?' · virus-free cohort':''}</span></td>${cols.map(c=>cellHTML(r,c)).join('')}</tr>`});
+ m.innerHTML=`<div class="note">Rows are trials and studies, grouped by virus product; columns are blood proteins, antibody and viral DNA, fever, clinical laboratory results and imaging. A coloured cell holds what the source reported for that marker: ↑ up, ↓ down, ± mixed, ○ none reported, T encoded by the vector, ◇ association only (the paper links the protein to response or survival but reports no change on treatment). The letter under the arrow is the time window (A acute 0–8 h, I intermediate 8–48 h, L late >48 h, B baseline). An empty cell means not extracted from the repository notes, not that the marker was absent. Do not pool values across assays or units. Click a cell for the full entry. <a href="Marker_Trial_Matrix.csv" download>Download the matrix as CSV</a>.</div>
+ <div class="filters"><input type="search" id="mq" placeholder="Search trial or product" aria-label="Search trials" value="${esc(state.mq)}">
+ <label>Product <select id="mprod"><option value="">All</option>${prods.map(v=>`<option ${v===state.mprod?'selected':''}>${esc(v)}</option>`).join('')}</select></label>
+ <label>Type <select id="mcat"><option value="">All</option>${Object.entries(CAT).map(([k,v])=>`<option value="${k}" ${state.mcat===k?'selected':''}>${v}</option>`).join('')}</select></label>
+ <input type="search" id="mp" placeholder="Search protein (e.g. CXCL9)" aria-label="Search protein" value="${esc(state.mp)}">
+ <label>Protein class <select id="mclass"><option value="">All</option>${classes.map(v=>`<option ${v===state.mclass?'selected':''}>${esc(v)}</option>`).join('')}</select></label>
+ <label>Seen in at least <select id="mmin">${[1,2,3,4].map(v=>`<option value="${v}" ${state.mmin==v?'selected':''}>${v} trial${v>1?'s':''}</option>`).join('')}</select></label>
+ <label>Protein window <select id="mwin"><option value="">All windows</option>${BM.windows.map(w=>`<option ${state.mwin===w?'selected':''}>${esc(w)}</option>`).join('')}</select></label>
+ <label><input type="checkbox" id="mtxt" ${state.mtxt?'checked':''}> Text columns</label><label><input type="checkbox" id="mempty" ${state.mempty?'checked':''}> Show empty columns</label><span class="small">${rows.length} rows · ${nP} of ${nPall} protein columns · ${cols.length-nP} other columns</span></div>
+ <div class="wrap" style="max-height:78vh"><table class="mx"><thead><tr><th class="rl">Trial</th>${cols.map(c=>c.kind==='p'?`<th class="vc" title="${esc(c.label)} — ${esc(c.group)}"><span>${esc(c.label.length>24?c.label.slice(0,22)+'…':c.label)} <em>n=${cov(c)}</em></span></th>`:`<th class="tc">${esc(c.label)}<span class="cov">n=${cov(c)}</span></th>`).join('')}</tr></thead><tbody>${html}</tbody></table></div><p class="small">${LB.note}</p>`;
+ const re=(id,k)=>{const e=m.querySelector('#'+id);e.addEventListener('change',()=>{state[k]=e.type==='checkbox'?e.checked:e.value;matrix(m)})};
+ ['mprod','mcat','mwin','mtxt','mempty','mclass'].forEach(k=>re(k,k));
+ const mm=m.querySelector('#mmin');mm.addEventListener('change',()=>{state.mmin=+mm.value;matrix(m)});
+ const mp=m.querySelector('#mp');mp.addEventListener('input',()=>{state.mp=mp.value;const pos=mp.selectionStart;matrix(m);const n=m.querySelector('#mp');n.focus();n.setSelectionRange(pos,pos)});
+ const q2=m.querySelector('#mq');q2.addEventListener('input',()=>{state.mq=q2.value;const pos=q2.selectionStart;matrix(m);const n=m.querySelector('#mq');n.focus();n.setSelectionRange(pos,pos)});
+ m.querySelectorAll('[data-r][data-c]').forEach(e=>e.onclick=()=>{const r=M.rows.find(z=>z.id===e.dataset.r),c=M.cols.find(z=>z.key===e.dataset.c),x=r.cells[c.key];const d=document.getElementById('drawer');
+  const body=c.kind==='p'?x.rs.map(z=>`<p><b>${GL[z.direction]||''} ${esc(z.direction)}</b> · ${esc(z.window)} · ${esc(z.assay)} · ${esc(z.strength)}<br>${esc(z.note)}</p>`).join(''):`<p>${esc(x.text)}</p>`;
+  d.innerHTML=`<button id="cl" aria-label="Close details" style="float:right">Close</button><h2>${esc(c.label)}</h2><p><b>${esc(r.label)}</b><br><span class="small">${esc(r.prod)}</span></p>${body}${r.s?`<p><a href="#" id="os">Open the study record</a></p>`:''}`;
+  d.classList.add('open');document.getElementById('cl').onclick=()=>d.classList.remove('open');const o=document.getElementById('os');if(o)o.onclick=ev=>{ev.preventDefault();openStudy(r.id)}});
+}
 /* ---------- biomarkers ---------- */
 function bmData(){const P=BM.proteins.map(p=>({...p,rows:[...p.rows]}));if(PRIV&&PRIV.biomarkers)PRIV.biomarkers.forEach(r=>{let p=P.find(x=>x.protein===r.protein);if(!p){p={protein:r.protein,class:r.class||'',rows:[]};P.push(p)}p.rows.push(r)});return P}
 function biomarkers(m){
  const P=bmData();const studs=[...new Set(P.flatMap(p=>p.rows.map(r=>r.study)))];
  if(PRIV&&PRIV.radnet){const i=studs.indexOf('radnet');if(i>0){studs.splice(i,1);studs.unshift('radnet')}}
  const wins=['',...BM.windows];
- m.innerHTML=`<div class="filters"><label>Time window <select id="fw">${wins.map(w=>`<option value="${esc(w)}" ${state.win===w?'selected':''}>${w||'All windows'}</option>`).join('')}</select></label><div class="legend"><span><i style="background:var(--up)"></i>↑ up</span><span><i style="background:var(--down)"></i>↓ down</span><span><i style="background:var(--mix)"></i>± mixed</span><span><i style="background:var(--nul)"></i>○ null / limited</span><span><i style="background:var(--enc)"></i>T encoded by vector</span></div></div>
+ m.innerHTML=`<div class="filters"><label>Time window <select id="fw">${wins.map(w=>`<option value="${esc(w)}" ${state.win===w?'selected':''}>${w||'All windows'}</option>`).join('')}</select></label><div class="legend"><span><i style="background:var(--up)"></i>↑ up</span><span><i style="background:var(--down)"></i>↓ down</span><span><i style="background:var(--mix)"></i>± mixed</span><span><i style="background:var(--nul)"></i>○ null / limited</span><span><i style="background:var(--enc)"></i>T encoded by vector</span><span><i style="background:#8a7a4a"></i>◇ association only</span></div></div>
  <div class="note bad">${esc(BM.note)}</div>
  <div class="wrap"><table class="hm"><thead><tr><th class="l">Protein</th>${studs.map(s=>`<th class="c">${esc(label(s))}</th>`).join('')}</tr></thead><tbody>${P.map(p=>`<tr><td class="l"><b>${esc(p.protein)}</b><br><span class="small">${esc(p.class)}</span></td>${studs.map(s=>{const rs=p.rows.filter(r=>r.study===s&&(!state.win||r.window===state.win));if(!rs.length)return '<td></td>';const r=rs[0];const dir=rs.length>1&&new Set(rs.map(x=>x.direction)).size>1?'mixed':r.direction;return `<td><button class="cell ${dir}" data-p="${esc(p.protein)}" data-s="${s}" aria-label="${esc(p.protein)} in ${esc(label(s))}: ${dir}">${GL[dir]||''}</button></td>`}).join('')}</tr>`).join('')}</tbody></table></div><div class="card hide" id="bd" style="margin-top:12px"></div>`;
  document.getElementById('fw').onchange=e=>{state.win=e.target.value;biomarkers(m)};

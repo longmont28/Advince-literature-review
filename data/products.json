@@ -342,12 +342,13 @@
   },
   "senzer": {
    "type": "Clinical trial",
-   "status": "note",
+   "status": "read",
    "tl": "OncoVEX-GM-CSF phase II in melanoma",
    "phase": "Phase II",
    "doi": "10.1200/JCO.2009.24.3675",
    "cite": "Senzer et al. 2009. Phase II Clinical Trial of a Granulocyte-Macrophage Colony-Stimulating Factor–Encoding, Second-Generation Oncolytic Herpesvirus in Patients With Unresectable Metastatic Melanoma. Journal of Clinical Oncology",
-   "year": 2009
+   "year": 2009,
+   "note": "Read in full: 26% response (8 complete, 5 partial) in 50 patients; fever 52%; all 13 seronegative patients seroconverted by week 7; shedding rare (1 of 102 swabs)."
   },
   "kaufman": {
    "type": "Translational study",
@@ -416,12 +417,13 @@
   },
   "rudin": {
    "type": "Clinical trial",
-   "status": "note",
+   "status": "read",
    "tl": "SVV-001 phase I, adults with neuroendocrine features",
    "phase": "Phase I",
    "doi": "10.1158/1078-0432.CCR-10-1706",
    "cite": "Rudin et al. 2011. Phase I Clinical Study of Seneca Valley Virus (SVV-001),a Replication-Competent Picornavirus, in Advanced Solid Tumors with Neuroendocrine Features. Clinical Cancer Research",
-   "year": 2011
+   "year": 2011,
+   "note": "Read in full: 30 treated, no DLT, all developed neutralising antibody within 2 weeks; pyrexia in 12 of 30; one lymphopenia grade 3. Text and Table 1 disagree on how many patients had carcinoid tumours."
   },
   "burke": {
    "type": "Clinical trial",
@@ -465,12 +467,13 @@
   },
   "breitbach": {
    "type": "Clinical study",
-   "status": "note",
+   "status": "read",
    "tl": "Vascular disruption in humans",
    "phase": "Phase I/II",
    "doi": "10.1158/0008-5472.CAN-12-2687",
    "cite": "Breitbach et al. 2013. Oncolytic Vaccinia Virus Disrupts Tumor-Associated Vasculature in Humans. Cancer Research",
-   "year": 2013
+   "year": 2013,
+   "note": "Read in full: endothelial infection after IV dosing; day-5 MRI perfusion loss in liver tumours; no clinically significant coagulation or wound-healing toxicity."
   },
   "phocus": {
    "type": "Clinical trial",
@@ -634,20 +637,21 @@
   },
   "cg_lancet": {
    "type": "Clinical trial",
-   "status": "secondary",
+   "status": "read",
    "tl": "BOND-003 cohort C, Lancet Oncology 2026",
    "phase": "Phase III",
-   "note": "Reported through secondary sources: complete response 75.5% (112 treated, 110 evaluable). Cohort P topline: high-grade recurrence-free survival 80.4% at 9 months (company report). A rolling biologics submission was reported from Nov 2025 (truncated snippet; verify).",
-   "cite": "BOND-003 cohort C: cretostimogene in BCG-unresponsive non-muscle invasive bladder cancer with carcinoma in situ, Lancet Oncology 2026 (cited through secondary sources)",
+   "note": "Read in full: complete response 75% (83 of 110), no grade 3 or 4 treatment-related events; no systemic immune or antibody data in the main text.",
+   "cite": "Tyson et al. 2026. Intravesical cretostimogene grenadenorepvec oncolytic immunotherapy in high-risk, BCG-unresponsive, non-muscle-invasive bladder cancer with carcinoma in situ (BOND-003 Cohort C): a single-arm, phase 3 trial. The Lancet Oncology 27: 983–93",
    "year": 2026,
-   "doi_status": "DOI not found here"
+   "doi_status": "DOI checked in Crossref",
+   "doi": "10.1016/S1470-2045(26)00194-4"
   },
   "g47": {
    "type": "Clinical trial",
-   "status": "abstract",
+   "status": "read",
    "tl": "G47delta phase 2 in residual or recurrent glioblastoma",
    "phase": "Phase II",
-   "note": "Reported through a review: n=19, median progression-free survival 4.7 months from G47delta start, 1-year survival 84.2%. A correction notice exists for this article.",
+   "note": "Read in full: n=19, 1-year survival 84.2% (16 of 19), median overall survival 20.2 months from G47Δ start, fever 89.5%, lymphocyte decrease 47.4%, biopsy CD4/CD8 rise. A correction notice exists (10.1038/s41591-025-03619-5) that could not be opened here.",
    "doi": "10.1038/s41591-022-01897-x",
    "cite": "Todo et al. 2022. Intratumoral oncolytic herpes virus G47∆ for residual or recurrent glioblastoma: a phase 2 trial. Nature Medicine",
    "year": 2022
@@ -663,10 +667,10 @@
   },
   "viro15": {
    "type": "Clinical trial",
-   "status": "secondary",
+   "status": "read",
    "tl": "VIRO-15: Olvi-Vec priming before chemotherapy in platinum-resistant ovarian cancer",
    "phase": "Phase II",
-   "note": "Reported through secondary sources: progression-free survival 11.0 months with subsequent chemotherapy.",
+   "note": "Read in full: response rate by RECIST 54%, CA-125 response 85%, median progression-free survival 11.0 months, pyrexia 63%; immune findings in the discussion are cited from earlier work.",
    "doi": "10.1001/jamaoncol.2023.1007",
    "cite": "Holloway et al. 2023. Clinical Activity of Olvimulogene Nanivacirepvec-Primed Immunochemotherapy in Heavily Pretreated Patients With Platinum-Resistant or Platinum-Refractory Ovarian Cancer: The Nonrandomized Phase 2 VIRO-15 Clinical Trial. JAMA Oncology",
    "year": 2023
@@ -1149,7 +1153,8 @@
     "tvec_masterkey265",
     "tvec_ribas",
     "tvec_malvehy",
-    "oncovex_kaufman"
+    "oncovex_kaufman",
+    "tvec_senzer"
    ],
    "articles": [
     "senzer",
@@ -1162,7 +1167,7 @@
    "nen": false,
    "nen_note": "",
    "advince_note": "The reference approved oncolytic virus; its response definitions and biopsy biology frame how imaging response is interpreted.",
-   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article. Senzer 2009 read in full on 30 Dec 2026; other articles as marked.",
    "timeline": [
     {
      "year": 2009,
@@ -1292,7 +1297,7 @@
    "nen": true,
    "nen_note": "The only other oncolytic virus with a registered neuroendocrine-neoplasm trial; its early phase I included neuroendocrine-feature tumours.",
    "advince_note": "Closest neuroendocrine comparator. Single intravenous RNA virus versus repeated hepatic arterial adenovirus; viral detection did not translate into efficacy in the randomised study.",
-   "verification": "2025-2026 items are registry and press level; the primary data were not read.",
+   "verification": "2025-2026 items are registry and press level; the primary data were not read. Rudin 2011 read in full on 30 Dec 2026; other articles as marked.",
    "timeline": [
     {
      "year": 2011,
@@ -1354,7 +1359,7 @@
    "nen": false,
    "nen_note": "",
    "advince_note": "Negative randomised liver-cancer trials show that imaging and immune pharmacodynamics were not survival surrogates.",
-   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article. Breitbach 2013 read in full on 30 Dec 2026; other articles as marked.",
    "timeline": [
     {
      "year": 2013,
@@ -1699,14 +1704,16 @@
    "payload": "None",
    "indication": "Residual or recurrent glioblastoma",
    "route": "Intratumoral (stereotactic)",
-   "studies": [],
+   "studies": [
+    "g47_todo"
+   ],
    "articles": [
     "g47"
    ],
    "nen": false,
    "nen_note": "",
    "advince_note": "",
-   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "verification": "Primary paper read in full (uploaded by the user, 30 Dec 2026); other items rest on abstracts, registry records or secondary sources.",
    "timeline": [
     {
      "year": 2021,
@@ -1780,7 +1787,9 @@
    "payload": "GM-CSF",
    "indication": "BCG-unresponsive non-muscle-invasive bladder cancer",
    "route": "Intravesical",
-   "studies": [],
+   "studies": [
+    "cg0070_bond003"
+   ],
    "articles": [
     "cg_lancet",
     "cg_abs"
@@ -1788,7 +1797,7 @@
    "nen": false,
    "nen_note": "",
    "advince_note": "An oncolytic adenovirus close to approval; a late-stage adenovirus precedent.",
-   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "verification": "Primary paper read in full (uploaded by the user, 30 Dec 2026); other items rest on abstracts, registry records or secondary sources.",
    "timeline": [
     {
      "year": 2026,
@@ -1819,7 +1828,9 @@
    "payload": "Reporter genes (GLV-1h68 type)",
    "indication": "Platinum-resistant or refractory ovarian cancer",
    "route": "Intraperitoneal",
-   "studies": [],
+   "studies": [
+    "olvivec_viro15"
+   ],
    "articles": [
     "glv_nen",
     "viro15",
@@ -1828,7 +1839,7 @@
    "nen": true,
    "nen_note": "GLV-1h68 was highly active in neuroendocrine neoplasm cell lines (2020), and the registry links it to Olvi-Vec.",
    "advince_note": "A vaccinia with preclinical neuroendocrine activity that reached phase 3 in another tumour type.",
-   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "verification": "Primary paper read in full (uploaded by the user, 30 Dec 2026); other items rest on abstracts, registry records or secondary sources.",
    "timeline": [
     {
      "year": 2020,

@@ -1,0 +1,83 @@
+{
+ "note": "Clinical laboratory findings are largely not extracted in the repository notes, so this column is sparse by design. Each entry is taken from a study record or its linked repository note.",
+ "rows": [
+  {
+   "study": "onyx015_au2007",
+   "marker": "Liver chemistry",
+   "direction": "mixed",
+   "text": "Limited hepatic toxicity; transient liver-chemistry abnormalities in some patients (serial pre- and post-dose values)."
+  },
+  {
+   "study": "onyx015_reid2002",
+   "marker": "ALP, AST, ALT, bilirubin, lymphocytes",
+   "direction": "up",
+   "text": "Single-agent cycles, all-cause adverse events: raised ALP 59%, AST 56%, lymphopenia 44%, bilirubin and ALT 37% each (percentages use 27 as denominator although 25 received virus)."
+  },
+  {
+   "study": "tilt123",
+   "marker": "Lymphocyte count",
+   "direction": "down",
+   "text": "Transient lymphocyte count decrease after virus, reported to correlate with efficacy (TUNIMO phase I biomarker report)."
+  },
+  {
+   "study": "loAd703_lokon001",
+   "marker": "CA19-9",
+   "direction": "info",
+   "text": "CA19-9 tumour marker reported by dose, prior therapy, stage and injection site (post hoc subgroups)."
+  },
+  {
+   "study": "orienx010_mono",
+   "marker": "LDH",
+   "direction": "info",
+   "text": "Baseline LDH recorded."
+  },
+  {
+   "study": "svv_rudin",
+   "marker": "Lymphocytes (lymphopenia)",
+   "direction": "down",
+   "text": "At 10^11 vp/kg, grade 2 lymphopenia in 1 of 12 and grade 3 in 1 of 12. Blood counts and liver tests were done weekly but their values are not reported."
+  },
+  {
+   "study": "tvec_senzer",
+   "marker": "Anaemia, blood urea",
+   "direction": "info",
+   "text": "Adverse-event table lists anaemia 10.0% and blood urea increased 6.0% of 50 patients (grade columns not parsed). Entry required white cells, platelets, creatinine and liver function in range."
+  },
+  {
+   "study": "g47_todo",
+   "marker": "Lymphocytes, white cells",
+   "direction": "down",
+   "text": "Lymphocyte count decrease 47.4% (9 of 19), grade 3 or higher in 5 (26.3%) with recovery without treatment; white cell decrease 31.6% (6 of 19). Temozolomide may contribute."
+  },
+  {
+   "study": "pexavec",
+   "marker": "Platelets, PT/INR, creatinine, transaminases",
+   "direction": "info",
+   "text": "No clinically significant change after IV JX-594 in phase I (23 patients) or in 5 liver cancer patients with day-5 perfusion loss."
+  },
+  {
+   "study": "olvivec_viro15",
+   "marker": "CA-125",
+   "direction": "down",
+   "text": "Response by CA-125 (GCIG) 85% (95% CI 65–96); 25 of 26 evaluable patients had a decrease."
+  },
+  {
+   "study": "tsign_enad_iv",
+   "marker": "aPTT, kidney function",
+   "direction": "info",
+   "text": "Prolonged aPTT with transient antiphospholipid antibodies; serious acute kidney injury in 3.7% of 242 patients, typically 20–28 days after first dose; no excess liver toxicity or CRS signal attributed to the CD40 agonist transgene."
+  },
+  {
+   "study": "loAd703_lokon003",
+   "marker": "Lymphocytes",
+   "direction": "down",
+   "text": "Lymphocyte count decreased in 2 of 24 (8%) in the AE table."
+  },
+  {
+   "study": "olvivec_viro15",
+   "marker": "Haematology/chemistry",
+   "direction": "info",
+   "text": "No liver-enzyme or other laboratory abnormality is listed among TRAEs in ≥2 patients (eTable 2); the supplement gives no laboratory values. Platinum-based chemotherapy that followed caused platelet decrease (22%; grade 4 in 2 patients) and anaemia (19%)."
+  }
+ ]
+}

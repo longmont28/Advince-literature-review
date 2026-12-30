@@ -75,6 +75,30 @@
      "assay": "MSD ex vivo blood",
      "strength": "descriptive",
      "note": "Authors report limited induction ex vivo"
+    },
+    {
+     "study": "vsv_ifnb",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "plasma 30-plex Luminex",
+     "strength": "descriptive",
+     "note": "Shown among selected cytokines in Figure 1C; the text states a transient rise of multiple cytokines at 4 h, back to baseline by 24 to 48 h, classed as CRS (grade 1–2, 5 of 6 patients at the highest dose). Per-cytokine values are not given in the text."
+    },
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "any",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Transient rise with viraemia; peak on days 1–5 highest with flat 3-3-3 dosing and attenuated with low-high-high dosing (cytokine data in 107 of 119 patients)."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.51 (BH-adjusted, -log10 p 1.7); oncology panel log2 FC +0.52 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.68; not significant in PR, SD."
     }
    ]
   },
@@ -105,6 +129,30 @@
      "assay": "Olink",
      "strength": "descriptive",
      "note": "Vector encodes TNF; post-dose abundance is not induction"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.31, p=0.0087. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "vsv_ifnb",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "plasma 30-plex Luminex",
+     "strength": "descriptive",
+     "note": "Shown among selected cytokines in Figure 1C; the text states a transient rise of multiple cytokines at 4 h, back to baseline by 24 to 48 h, classed as CRS (grade 1–2, 5 of 6 patients at the highest dose). Per-cytokine values are not given in the text."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.32 (BH-adjusted, -log10 p 2.0); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.83, SD +0.45; not significant in PR."
     }
    ]
   },
@@ -171,6 +219,22 @@
      "assay": "serum",
      "strength": "descriptive",
      "note": "Stronger second injection"
+    },
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "any",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Transient rise with viraemia; peak on days 1–5 highest with flat 3-3-3 dosing and attenuated with low-high-high dosing (cytokine data in 107 of 119 patients)."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.35 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.61, SD +0.50; not significant in PR."
     }
    ]
   },
@@ -185,6 +249,22 @@
      "assay": "CBA pg/mL",
      "strength": "descriptive",
      "note": "0/6/24 h"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.45, p=0.029. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.57; not significant in PR."
     }
    ]
   },
@@ -233,14 +313,6 @@
      "note": "Stronger second injection"
     },
     {
-     "study": "loAd703_lokon002",
-     "direction": "up",
-     "window": "late (>48 h)",
-     "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "Week 7"
-    },
-    {
      "study": "orienx010_toripalimab",
      "direction": "up",
      "window": "late (>48 h)",
@@ -263,6 +335,22 @@
      "assay": "serum",
      "strength": "nominal",
      "note": "1.86-fold day 15"
+    },
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Second rise from about day 12 without clinical symptoms (IL-12p70, IFN-α2, IL-17A, IFN-γ); the authors link it to tumour pharmacodynamic effects."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +1.17 (BH-adjusted, -log10 p 2.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +1.07, PR +2.34; not significant in PD."
     }
    ]
   },
@@ -279,20 +367,28 @@
      "note": "With CXCL10, CXCL11"
     },
     {
-     "study": "loAd703_lokon002",
-     "direction": "up",
-     "window": "late (>48 h)",
-     "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "Week 7"
-    },
-    {
      "study": "oh2",
      "direction": "up",
      "window": "baseline",
      "assay": "Olink",
      "strength": "nominal",
      "note": "Higher baseline in short-treatment group"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.84, p=0.0035. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.45 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.29; not significant in SD, PR."
     }
    ]
   },
@@ -341,20 +437,28 @@
      "note": "Week 6"
     },
     {
-     "study": "loAd703_lokon002",
-     "direction": "up",
-     "window": "late (>48 h)",
-     "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "Week 7"
-    },
-    {
      "study": "reovirus_repeat",
      "direction": "up",
      "window": "acute (0–8 h)",
      "assay": "serum",
      "strength": "descriptive",
      "note": "Transient"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.66, p=0.013. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.60 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.46, PR +0.70; not significant in SD."
     }
    ]
   },
@@ -369,6 +473,22 @@
      "assay": "Olink",
      "strength": "descriptive",
      "note": "Day 36 with TIL combination (Paper 39)"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.45, p=0.011. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.24 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.30; not significant in PD, PR."
     }
    ]
   },
@@ -399,6 +519,14 @@
      "assay": "Olink",
      "strength": "descriptive",
      "note": "Induced despite limited benefit (non-OV)"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.35, p=0.045. Paired two-sided t-test, no multiple-comparison correction."
     }
    ]
   },
@@ -415,34 +543,28 @@
      "note": "Day 8"
     },
     {
-     "study": "loAd703_lokon002",
-     "direction": "up",
-     "window": "late (>48 h)",
-     "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "Week 7"
-    },
-    {
      "study": "oh2",
      "direction": "up",
      "window": "baseline",
      "assay": "Olink",
      "strength": "nominal",
      "note": "Higher baseline in short-treatment group"
-    }
-   ]
-  },
-  {
-   "protein": "IL15",
-   "class": "T/NK cytokine",
-   "rows": [
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.31, p=0.0049. Paired two-sided t-test, no multiple-comparison correction."
+    },
     {
      "study": "loAd703_lokon002",
      "direction": "up",
      "window": "late (>48 h)",
      "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "Week 7"
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.69 (BH-adjusted, -log10 p 6.3); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.99, SD +0.72, PR +0.74."
     }
    ]
   },
@@ -457,6 +579,14 @@
      "assay": "Olink NPX",
      "strength": "nominal",
      "note": "Higher HR for survival (HR 5.13), selected marker"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "info",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Above vs below median OS (7.5 months), week 7: IO panel difference -0.39 (nominal p=0.034), ONC panel difference -0.50 (nominal p=0.0045)."
     }
    ]
   },
@@ -471,6 +601,14 @@
      "assay": "Olink NPX",
      "strength": "fdr",
      "note": "Only FDR-significant circulating protein; atezolizumab interaction"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.22 (BH-adjusted, -log10 p 1.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.29."
     }
    ]
   },
@@ -507,44 +645,6 @@
      "assay": "Olink/CgA",
      "strength": "nominal",
      "note": "CgA fall >70% in 9/52 on SSA"
-    }
-   ]
-  },
-  {
-   "protein": "KLK14 / RTBDN / MDK / ITGAV / CAIX / HMOX1 / PDCD1",
-   "class": "NEN baseline proteins",
-   "rows": [
-    {
-     "study": "explain_ssa",
-     "direction": "mixed",
-     "window": "baseline",
-     "assay": "Olink",
-     "strength": "nominal",
-     "note": "KLK14 OR 36"
-    },
-    {
-     "study": "gronberg_sinet",
-     "direction": "mixed",
-     "window": "baseline",
-     "assay": "Olink",
-     "strength": "nominal",
-     "note": "RTBDN, MDK, ITGAV and survival"
-    },
-    {
-     "study": "dart_pnet",
-     "direction": "up",
-     "window": "late (>48 h)",
-     "assay": "Olink",
-     "strength": "descriptive",
-     "note": "PDCD1, CAIX, HMOX1 induced"
-    },
-    {
-     "study": "loAd703_lokon002",
-     "direction": "down",
-     "window": "late (>48 h)",
-     "assay": "Olink NPX",
-     "strength": "descriptive",
-     "note": "ITGAV decreased (non-NEN)"
     }
    ]
   },
@@ -597,6 +697,1936 @@
      "assay": "neutralisation",
      "strength": "descriptive",
      "note": "All within two weeks (non-adenovirus)"
+    }
+   ]
+  },
+  {
+   "protein": "KLK14",
+   "class": "NEN baseline proteins",
+   "rows": [
+    {
+     "study": "explain_ssa",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "KLK14 OR 36"
+    }
+   ]
+  },
+  {
+   "protein": "RTBDN",
+   "class": "NEN baseline proteins",
+   "rows": [
+    {
+     "study": "gronberg_sinet",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "RTBDN, MDK, ITGAV and survival"
+    }
+   ]
+  },
+  {
+   "protein": "MDK",
+   "class": "NEN baseline proteins",
+   "rows": [
+    {
+     "study": "gronberg_sinet",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "RTBDN, MDK, ITGAV and survival"
+    }
+   ]
+  },
+  {
+   "protein": "ITGAV",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "gronberg_sinet",
+     "direction": "mixed",
+     "window": "baseline",
+     "assay": "Olink",
+     "strength": "nominal",
+     "note": "RTBDN, MDK, ITGAV and survival"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.17 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD -0.17, SD -0.14, PR -0.25."
+    }
+   ]
+  },
+  {
+   "protein": "PDCD1",
+   "class": "Checkpoint (soluble)",
+   "rows": [
+    {
+     "study": "dart_pnet",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "PDCD1, CAIX, HMOX1 induced"
+    },
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.55, p=0.015. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.21 (BH-adjusted, -log10 p 1.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.67; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "CAIX",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "dart_pnet",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "PDCD1, CAIX, HMOX1 induced"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.30 (BH-adjusted, -log10 p 1.8); oncology panel log2 FC +0.33 (BH-adjusted, -log10 p 1.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.58; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "HMOX1",
+   "class": "Stress / regulatory",
+   "rows": [
+    {
+     "study": "dart_pnet",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink",
+     "strength": "descriptive",
+     "note": "PDCD1, CAIX, HMOX1 induced"
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.60 (BH-adjusted, -log10 p 7.2); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.62, SD +0.61, PR +0.94."
+    }
+   ]
+  },
+  {
+   "protein": "Gal-9",
+   "class": "Checkpoint (soluble)",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.25, p=0.0028. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.46 (BH-adjusted, -log10 p 7.2); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.45, SD +0.52, PR +0.46."
+    }
+   ]
+  },
+  {
+   "protein": "ADGRG1",
+   "class": "Tumour-associated / NK ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.64, p=0.0043. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.20 (BH-adjusted, -log10 p 1.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.59; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "MUC-16",
+   "class": "Tumour-associated / NK ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.42, p=0.0051; oncology panel log2 FC 0.27, p=0.025. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.65; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "ARG1",
+   "class": "Myeloid / regulatory enzyme",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.57, p=0.0059. Paired two-sided t-test, no multiple-comparison correction. The follow-up paper reports q=0.047 for ARG1 at week 9 (n 16)."
+    }
+   ]
+  },
+  {
+   "protein": "CXCL11",
+   "class": "IFN–CXCR3 chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.50, p=0.0099. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.38 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.02; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "MMP12",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.60, p=0.01. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.31 (BH-adjusted, -log10 p 1.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PR -0.93; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "CD8A",
+   "class": "T-cell associated",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.57, p=0.014. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.32 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.57; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CD5",
+   "class": "T-cell associated",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.26, p=0.017. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.20 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.51; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "GZMA",
+   "class": "Cytotoxic effector",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.49, p=0.017. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF9",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.35, p=0.019. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.15 (BH-adjusted, -log10 p 1.4); FDR 5%."
+    }
+   ]
+  },
+  {
+   "protein": "IL12RB1",
+   "class": "T/NK cytokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.21, p=0.019. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.35 (BH-adjusted, -log10 p 3.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.89, SD +0.30; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "MIC-A/B",
+   "class": "Tumour-associated / NK ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.29, p=0.021; oncology panel log2 FC 0.32, p=0.0051. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.17 (BH-adjusted, -log10 p 2.1); oncology panel log2 FC +0.17 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.46; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -1.09 (nominal p=0.042)."
+    }
+   ]
+  },
+  {
+   "protein": "KLRD1",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.47, p=0.022. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.34 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.72; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CRTAM",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.49, p=0.023. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.32 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.27; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "NCR1",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.21, p=0.029. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.18 (BH-adjusted, -log10 p 1.4); FDR 5%."
+    }
+   ]
+  },
+  {
+   "protein": "FASLG",
+   "class": "Death receptor / ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.25, p=0.03; oncology panel log2 FC 0.30, p=0.027. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.35 (BH-adjusted, -log10 p 2.2); oncology panel log2 FC -0.35 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.31, PR -0.44; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "ADA",
+   "class": "Metabolic / stress",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.31, p=0.031. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "NOS3",
+   "class": "Metabolic / stress",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.20, p=0.033. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "CCL3",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.28, p=0.033. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.29 (BH-adjusted, -log10 p 1.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.54; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "GZMH",
+   "class": "Cytotoxic effector",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 1.00, p=0.036; oncology panel log2 FC 1.09, p=0.03. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "CD27",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.24, p=0.038; oncology panel log2 FC 0.31, p=0.0044. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.15 (BH-adjusted, -log10 p 2.0); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.33; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CD83",
+   "class": "DC / APC marker",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: immuno-oncology panel log2 FC 0.18, p=0.046. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.42; not significant in PD. Above vs below median OS (7.5 months), week 7: IO panel difference -0.26 (nominal p=0.037)."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF6B",
+   "class": "Death receptor / ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.34, p=0.003. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.50 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.88, SD +0.51; not significant in PR. Above vs below median OS (7.5 months), week 7: difference -0.56, q=0.0389."
+    }
+   ]
+  },
+  {
+   "protein": "ADAM8",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.33, p=0.0038. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "CD48",
+   "class": "Immune receptor (SLAM family)",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.28, p=0.0041. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.09 (BH-adjusted, -log10 p 1.3); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.29; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "LY9",
+   "class": "Immune receptor (SLAM family)",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.36, p=0.0052. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.39; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF4",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.34, p=0.019. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.37 (BH-adjusted, -log10 p 4.2); oncology panel log2 FC +0.41 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.47, SD +0.43, PR +0.33."
+    }
+   ]
+  },
+  {
+   "protein": "CD160",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.27, p=0.03. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "EPHA2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.30, p=0.031. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.27 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.46; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.39 (nominal p=0.021)."
+    }
+   ]
+  },
+  {
+   "protein": "TFPI-2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.57, p=0.034. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.23 (BH-adjusted, -log10 p 1.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.59, SD +0.18; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "VIM",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.69, p=0.038. Paired two-sided t-test, no multiple-comparison correction."
+    }
+   ]
+  },
+  {
+   "protein": "VEGFR-3",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.13, p=0.038. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.11 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.11; not significant in PD, PR. Above vs below median OS (7.5 months), week 7: difference -0.20, q=0.0183."
+    }
+   ]
+  },
+  {
+   "protein": "MK",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.51, p=0.04. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "info",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Above vs below median OS (7.5 months), week 7: ONC panel difference -0.43 (nominal p=0.023)."
+    }
+   ]
+  },
+  {
+   "protein": "TXLNA",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon003",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Week 9 vs baseline, serum: oncology panel log2 FC 0.40, p=0.047. Paired two-sided t-test, no multiple-comparison correction."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.27 (BH-adjusted, -log10 p 1.5); FDR 5%. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.57 (nominal p=0.015)."
+    }
+   ]
+  },
+  {
+   "protein": "IL12",
+   "class": "T/NK cytokine",
+   "rows": [
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Second rise from about day 12 without clinical symptoms (IL-12p70, IFN-α2, IL-17A, IFN-γ); the authors link it to tumour pharmacodynamic effects."
+    },
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -1.15 (BH-adjusted, -log10 p 5.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -1.46, PR -2.04."
+    }
+   ]
+  },
+  {
+   "protein": "IFNB (IFN-β, encoded)",
+   "class": "Encoded transgene",
+   "rows": [
+    {
+     "study": "vsv_ifnb",
+     "direction": "encoded",
+     "window": "any",
+     "assay": "plasma ELISA pg/mL",
+     "strength": "descriptive",
+     "note": "Peak 4 h to 48 h after a single IV dose; higher dose level gave higher peak (r 0.79, P=0.0005). Peak 18,213 pg/mL in the complete responder; median peak 662.6 in responders vs 205.3 in non-responders (P=0.18, not significant). Viral transgene, not host response."
+    }
+   ]
+  },
+  {
+   "protein": "IFNA (IFN-α)",
+   "class": "Innate inflammation",
+   "rows": [
+    {
+     "study": "vsv_ifnb",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "plasma 30-plex Luminex",
+     "strength": "descriptive",
+     "note": "Shown among selected cytokines in Figure 1C; the text states a transient rise of multiple cytokines at 4 h, back to baseline by 24 to 48 h, classed as CRS (grade 1–2, 5 of 6 patients at the highest dose). Per-cytokine values are not given in the text."
+    },
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Second rise from about day 12 without clinical symptoms (IL-12p70, IFN-α2, IL-17A, IFN-γ); the authors link it to tumour pharmacodynamic effects."
+    }
+   ]
+  },
+  {
+   "protein": "CCL4",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "vsv_ifnb",
+     "direction": "up",
+     "window": "acute (0–8 h)",
+     "assay": "plasma 30-plex Luminex",
+     "strength": "descriptive",
+     "note": "Shown among selected cytokines in Figure 1C; the text states a transient rise of multiple cytokines at 4 h, back to baseline by 24 to 48 h, classed as CRS (grade 1–2, 5 of 6 patients at the highest dose). Per-cytokine values are not given in the text."
+    }
+   ]
+  },
+  {
+   "protein": "IL17A",
+   "class": "T-cell associated",
+   "rows": [
+    {
+     "study": "tsign_enad_iv",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "serum Luminex (17 cytokines)",
+     "strength": "descriptive",
+     "note": "Second rise from about day 12 without clinical symptoms (IL-12p70, IFN-α2, IL-17A, IFN-γ); the authors link it to tumour pharmacodynamic effects."
+    }
+   ]
+  },
+  {
+   "protein": "IL15",
+   "class": "T/NK cytokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.62 (BH-adjusted, -log10 p 6.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.48, SD +0.77, PR +0.58."
+    }
+   ]
+  },
+  {
+   "protein": "CCL17",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -1.04 (BH-adjusted, -log10 p 6.0); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -1.02, PR -1.83; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "CXCL5",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.83 (BH-adjusted, -log10 p 5.7); FDR 5%."
+    }
+   ]
+  },
+  {
+   "protein": "CX3CL1",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.46 (BH-adjusted, -log10 p 5.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.48, SD +0.64, PR +0.59."
+    }
+   ]
+  },
+  {
+   "protein": "PDGFB",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.40 (BH-adjusted, -log10 p 4.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.50, PR -0.74; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "ANGPT2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.34 (BH-adjusted, -log10 p 4.3); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.60, SD +0.45. Above vs below median OS (7.5 months), week 7: IO panel difference -0.41 (nominal p=0.027)."
+    }
+   ]
+  },
+  {
+   "protein": "CSF-1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.17 (BH-adjusted, -log10 p 4.3); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.34, SD +0.22, PR +0.21. Above vs below median OS (7.5 months), week 7: IO panel difference -0.16 (nominal p=0.022)."
+    }
+   ]
+  },
+  {
+   "protein": "ANGPT1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.51 (BH-adjusted, -log10 p 3.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.45, PR -1.22; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "PD-L2",
+   "class": "Checkpoint (soluble)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.25 (BH-adjusted, -log10 p 3.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.46, SD +0.32; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "CCL23",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.27 (BH-adjusted, -log10 p 3.2); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.45, SD +0.26; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF21",
+   "class": "Death receptor / ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.13 (BH-adjusted, -log10 p 3.2); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.14; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "PGF",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.27 (BH-adjusted, -log10 p 3.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.38, SD +0.42; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "EGF",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.62 (BH-adjusted, -log10 p 3.0); oncology panel log2 FC -0.60 (BH-adjusted, -log10 p 2.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD -0.58, PR -1.59; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "TIE2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.16 (BH-adjusted, -log10 p 2.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.33, SD +0.25."
+    }
+   ]
+  },
+  {
+   "protein": "LAG3",
+   "class": "Checkpoint (soluble)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.31 (BH-adjusted, -log10 p 2.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.61, SD +0.45, PR +0.40."
+    }
+   ]
+  },
+  {
+   "protein": "CCL7 (MCP-3)",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.34 (BH-adjusted, -log10 p 2.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.76; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "LAMP3",
+   "class": "DC / APC marker",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.41 (BH-adjusted, -log10 p 2.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.05; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CD4",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.17 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.40, SD +0.26; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "CD40L",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.63 (BH-adjusted, -log10 p 2.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PR -1.52; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "MMP7",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC -0.08 (BH-adjusted, -log10 p 1.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.10, PR -0.34. Above vs below median OS (7.5 months), week 7: IO panel difference -0.36 (nominal p=0.0037)."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF12A",
+   "class": "Death receptor / ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: immuno-oncology panel log2 FC +0.16 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.36; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "TNFSF13",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.25 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.24, SD +0.34; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "SDC1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.46 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +1.05; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: difference -0.70, q=0.0383."
+    }
+   ]
+  },
+  {
+   "protein": "CD207",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.46 (BH-adjusted, -log10 p 3.8); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.48, PR -0.86; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "5'-NT",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.38 (BH-adjusted, -log10 p 3.2); FDR 5%."
+    }
+   ]
+  },
+  {
+   "protein": "CTSV",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.22 (BH-adjusted, -log10 p 2.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD -0.39, SD -0.22, PR -0.36."
+    }
+   ]
+  },
+  {
+   "protein": "DLL1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.19 (BH-adjusted, -log10 p 2.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.28, SD +0.20; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "SCF",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.39 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD -0.46, SD -0.34; not significant in PR. Above vs below median OS (7.5 months), week 7: ONC panel difference +0.55 (nominal p=0.033)."
+    }
+   ]
+  },
+  {
+   "protein": "WFDC2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.18 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.41; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "FR-alpha",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.22 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.39; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "FCRLB",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.28 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.72, SD +0.22; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "TGFR-2",
+   "class": "Regulatory",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.20 (BH-adjusted, -log10 p 2.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.26; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "LYPD3",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.12 (BH-adjusted, -log10 p 2.1); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD -0.10, PR -0.38; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "WISP-1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.19 (BH-adjusted, -log10 p 2.0); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.38, SD +0.24, PR -0.21. Above vs below median OS (7.5 months), week 7: difference -0.36, q=0.0383."
+    }
+   ]
+  },
+  {
+   "protein": "RSPO3",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.16 (BH-adjusted, -log10 p 1.9); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.38; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "ERBB3",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.10 (BH-adjusted, -log10 p 1.7); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.21, SD +0.14; not significant in PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.34 (nominal p=0.0012)."
+    }
+   ]
+  },
+  {
+   "protein": "TNFRSF19",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.21 (BH-adjusted, -log10 p 1.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.34; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "GPC1",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.12 (BH-adjusted, -log10 p 1.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.14; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "S100A11",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.15 (BH-adjusted, -log10 p 1.6); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.35; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "MSLN",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.26 (BH-adjusted, -log10 p 1.5); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.82; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "PVRL4",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.14 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PD +0.38; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: difference -0.74, q=0.00421."
+    }
+   ]
+  },
+  {
+   "protein": "ITGB5",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.18 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PR -0.56; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "CD70",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.19 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): SD +0.31; not significant in PD, PR. Above vs below median OS (7.5 months), week 7: difference -0.44, q=0.0367."
+    }
+   ]
+  },
+  {
+   "protein": "SCAMP3",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC -0.35 (BH-adjusted, -log10 p 1.4); FDR 5%. Within response group (nominal p<0.05, week 7 minus week 1): PR -0.98; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "hK11",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "fdr",
+     "note": "Week 7 vs baseline, plasma: oncology panel log2 FC +0.10 (BH-adjusted, -log10 p 1.3); FDR 5%."
+    }
+   ]
+  },
+  {
+   "protein": "VEGFR-2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.15; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CCL19",
+   "class": "B/T-cell organising chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.56; not significant in PR."
+    }
+   ]
+  },
+  {
+   "protein": "VEGFA",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.40; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.43 (nominal p=0.0093)."
+    }
+   ]
+  },
+  {
+   "protein": "CXCL15",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): SD -0.76, PR -1.58; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "CASP-8",
+   "class": "Death receptor / ligand",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.76; not significant in PD."
+    }
+   ]
+  },
+  {
+   "protein": "CCL20",
+   "class": "Myeloid chemokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "info",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Above vs below median OS (7.5 months), week 7: IO panel difference -0.93 (nominal p=0.046)."
+    }
+   ]
+  },
+  {
+   "protein": "LAP TGF-b1",
+   "class": "Regulatory",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.63; not significant in SD. Above vs below median OS (7.5 months), week 7: IO panel difference -0.45 (nominal p=0.045)."
+    }
+   ]
+  },
+  {
+   "protein": "CD244",
+   "class": "T/NK receptor",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.56; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "IL7",
+   "class": "T/NK cytokine",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.80; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "TNFSF14",
+   "class": "T-cell co-stimulation",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.83; not significant in SD. Above vs below median OS (7.5 months), week 7: IO panel difference -1.06 (nominal p=0.0045)."
+    }
+   ]
+  },
+  {
+   "protein": "ADAM 8",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "mixed",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.39, SD -0.27, PR -0.62. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.62 (nominal p=0.0031)."
+    }
+   ]
+  },
+  {
+   "protein": "AREG",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.41; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.82 (nominal p=0.012)."
+    }
+   ]
+  },
+  {
+   "protein": "IFNgR1",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.17; not significant in SD, PR. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.27 (nominal p=0.0044)."
+    }
+   ]
+  },
+  {
+   "protein": "CEACAM5",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "mixed",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.94, PR -1.15; not significant in SD."
+    }
+   ]
+  },
+  {
+   "protein": "TLR3",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.18; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "ADAM-TS 15",
+   "class": "Matrix remodelling",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PD +0.27; not significant in SD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "FURIN",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "info",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Above vs below median OS (7.5 months), week 7: ONC panel difference -0.39 (nominal p=0.0057)."
+    }
+   ]
+  },
+  {
+   "protein": "CXL17",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): SD +0.21; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "TGF-alpha",
+   "class": "Regulatory",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.38; not significant in PD, SD. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.62 (nominal p=0.014)."
+    }
+   ]
+  },
+  {
+   "protein": "ERBB2",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.26; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "MIA",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.16; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "MetAP 2",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.58; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "RET",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "info",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "descriptive",
+     "note": "Above vs below median OS (7.5 months), week 7: ONC panel difference -0.40 (nominal p=0.0066)."
+    }
+   ]
+  },
+  {
+   "protein": "CDKN1A",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.66; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "S100A4",
+   "class": "Growth / burden",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.36; not significant in PD, SD."
+    }
+   ]
+  },
+  {
+   "protein": "IGF1R",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "down",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): PR -0.38; not significant in PD, SD. Above vs below median OS (7.5 months), week 7: ONC panel difference -0.34 (nominal p=0.019)."
+    }
+   ]
+  },
+  {
+   "protein": "CPE",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): SD +0.24; not significant in PD, PR."
+    }
+   ]
+  },
+  {
+   "protein": "CEACAM1",
+   "class": "Other (tumour biology)",
+   "rows": [
+    {
+     "study": "loAd703_lokon002",
+     "direction": "up",
+     "window": "late (>48 h)",
+     "assay": "Olink NPX",
+     "strength": "nominal",
+     "note": "Within response group (nominal p<0.05, week 7 minus week 1): SD +0.13; not significant in PD, PR."
     }
    ]
   }
