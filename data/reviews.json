@@ -1,0 +1,203 @@
+{
+ "intro": "Reviews were found by web search on 30 December 2026. Titles, abstracts, snippets or a fetch tool's account were read, not the full texts, except where marked. DOIs were checked in Crossref unless marked. The gaps below are suggestions for the manuscript, ranked by how directly they bear on a neuroendocrine liver-metastasis virus.",
+ "gaps": [
+  {
+   "priority": "High",
+   "topic": "Seneca Valley virus in neuroendocrine neoplasms",
+   "why": "The only other oncolytic virus with a registered trial in neuroendocrine neoplasms. Part A data (2026) show a combination with ipilimumab and nivolumab in high-grade disease. The earlier phase I and the randomised phase II give comparators for viral detection and outcome.",
+   "sources": [
+    "svv_nct",
+    "svv_nanets",
+    "rudin",
+    "n0923",
+    "rv_svv"
+   ],
+   "products": [
+    "svv"
+   ],
+   "action": "Discuss as the closest neuroendocrine comparator. Quote the 2026 figures only after reading the abstracts."
+  },
+  {
+   "priority": "High",
+   "topic": "Neuroendocrine tumour virotherapy reviews (Essand)",
+   "why": "Conceptual background for CgA-promoter and miR-122 liver-sparing adenovirus design, and the lineage that AdVince follows. Not yet cited in this database.",
+   "sources": [
+    "rv_essand2011",
+    "rv_essand2013",
+    "leja",
+    "yu"
+   ],
+   "products": [
+    "advince",
+    "leja"
+   ],
+   "action": "Cite in the Introduction for design rationale and in the Discussion for liver-metastasis targeting."
+  },
+  {
+   "priority": "High",
+   "topic": "Immunotherapy in neuroendocrine neoplasms is limited",
+   "why": "Recent reviews state that checkpoint inhibitors have limited and inconsistent efficacy in gastroenteropancreatic neoplasms, which supports an immune-priming virus rationale.",
+   "sources": [
+    "rv_nen2024",
+    "rv_nen2025"
+   ],
+   "products": [],
+   "action": "Use for the unmet-need sentence. Read both reviews before quoting numbers."
+  },
+  {
+   "priority": "Medium",
+   "topic": "Interferon-gamma and CXCR3-ligand axis with outcome",
+   "why": "Other oncolytic-virus and checkpoint studies link interferon-gamma-axis proteins to response; this supports a Th1 interpretation of prognostic proteins.",
+   "sources": [
+    "ranki",
+    "silk",
+    "il12_ad",
+    "antipd1_olink"
+   ],
+   "products": [
+    "oncos102",
+    "v937"
+   ],
+   "action": "Cite when writing the Th1 paragraph; mark associations as exploratory."
+  },
+  {
+   "priority": "Medium",
+   "topic": "Vaccinia with neuroendocrine preclinical activity now in phase 3",
+   "why": "GLV-1h68 killed neuroendocrine neoplasm cell lines; the same virus (Olvi-Vec) is in a phase 3 ovarian trial.",
+   "sources": [
+    "glv_nen",
+    "viro15",
+    "onprime"
+   ],
+   "products": [
+    "olvivec"
+   ],
+   "action": "Cite as a precedent for translating preclinical neuroendocrine activity."
+  },
+  {
+   "priority": "Medium",
+   "topic": "The approved and late-stage landscape changed in 2025-2026",
+   "why": "RP1 received FDA accelerated approval in August 2026; G47delta and H101 are approved in Japan and China; cretostimogene and Olvi-Vec are in phase 3. Statements that T-VEC is the only approved oncolytic virus in the West are out of date.",
+   "sources": [
+    "rp1_ign",
+    "rp1_appr",
+    "rp1_fda",
+    "g47",
+    "h101",
+    "cg_lancet",
+    "rv_viroj",
+    "rv_cimb",
+    "rv_nrco"
+   ],
+   "products": [
+    "rp1",
+    "g47",
+    "h101",
+    "cg0070",
+    "olvivec",
+    "tvec"
+   ],
+   "action": "Check the Introduction and Discussion for approval statements and update them."
+  },
+  {
+   "priority": "Medium",
+   "topic": "Liver-directed multi-armed herpes virus (VG161)",
+   "why": "Phase 1 in refractory hepatocellular carcinoma, with a predictive-gene analysis; a delivery-site comparator for intrahepatic virotherapy.",
+   "sources": [
+    "vg_nat",
+    "vg_op",
+    "vg_nct2"
+   ],
+   "products": [
+    "vg161"
+   ],
+   "action": "Cite once for liver-directed delivery. Check the patient numbers, which differ between secondary sources."
+  },
+  {
+   "priority": "Medium",
+   "topic": "Adenovirus plus checkpoint inhibitors",
+   "why": "A 2025 review of adenovirus-checkpoint synergy gives a framework for combination discussion.",
+   "sources": [
+    "rv_fimmu"
+   ],
+   "products": [
+    "enad",
+    "load703",
+    "oncos102"
+   ],
+   "action": "Cite in the combination-therapy paragraph."
+  },
+  {
+   "priority": "Low",
+   "topic": "Virus-associated neuroendocrine cancers",
+   "why": "Covers Merkel cell and other virus-driven neuroendocrine cancers; marginal for well-differentiated gastroenteropancreatic disease.",
+   "sources": [
+    "rv_prp2023"
+   ],
+   "products": [],
+   "action": "Cite only if the manuscript discusses viral aetiology."
+  }
+ ],
+ "reviews": [
+  {
+   "article": "rv_cimb",
+   "area": "Oncolytic virus",
+   "covers": "Product-by-product summaries of recombinant viruses; tables are images.",
+   "use": "Source of product facts for the new profiles (G47delta, VG161); verify against primary papers."
+  },
+  {
+   "article": "rv_viroj",
+   "area": "Oncolytic virus",
+   "covers": "Clinical trials and combination strategies, published May 2026.",
+   "use": "Landscape statement for the Introduction."
+  },
+  {
+   "article": "rv_fimmu",
+   "area": "Oncolytic virus",
+   "covers": "Adenovirus with checkpoint inhibitors.",
+   "use": "Combination-therapy rationale."
+  },
+  {
+   "article": "rv_nrco",
+   "area": "Oncolytic virus",
+   "covers": "T-VEC practice guidance and progress.",
+   "use": "Response assessment and injection practice with the approved reference virus."
+  },
+  {
+   "article": "rv_svv",
+   "area": "Oncolytic virus and NEN",
+   "covers": "Seneca Valley virus and the TEM8/ANTXR1 biomarker.",
+   "use": "Biomarker of susceptibility; compare with the CgA selectivity logic."
+  },
+  {
+   "article": "rv_essand2011",
+   "area": "NEN",
+   "covers": "Oncolytic viruses for neuroendocrine tumours.",
+   "use": "Design rationale for neuroendocrine-selective adenovirus."
+  },
+  {
+   "article": "rv_essand2013",
+   "area": "NEN",
+   "covers": "Virotherapy of neuroendocrine tumours, adenovirus for small-intestine NET liver metastases.",
+   "use": "Design rationale and liver-metastasis targeting."
+  },
+  {
+   "article": "rv_nen2024",
+   "area": "NEN",
+   "covers": "Immunotherapy in neuroendocrine neoplasms.",
+   "use": "Unmet need and checkpoint-inhibitor limits."
+  },
+  {
+   "article": "rv_nen2025",
+   "area": "NEN",
+   "covers": "Diagnostics and therapies in neuroendocrine neoplasms, critical review.",
+   "use": "Current treatment context."
+  },
+  {
+   "article": "rv_prp2023",
+   "area": "NEN",
+   "covers": "Virus-associated neuroendocrine cancers.",
+   "use": "Marginal."
+  }
+ ]
+}

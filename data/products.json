@@ -1,0 +1,1946 @@
+{
+ "stages": [
+  {
+   "key": "preclinical",
+   "label": "Preclinical"
+  },
+  {
+   "key": "phase1",
+   "label": "Phase I"
+  },
+  {
+   "key": "phase12",
+   "label": "Phase I/II"
+  },
+  {
+   "key": "phase2",
+   "label": "Phase II"
+  },
+  {
+   "key": "phase3",
+   "label": "Phase III"
+  },
+  {
+   "key": "approved",
+   "label": "Approved (at least one region)"
+  }
+ ],
+ "articles": {
+  "rv_cimb": {
+   "type": "Review",
+   "status": "fetched",
+   "tl": "Review of recombinant oncolytic viruses, product by product",
+   "note": "Read through a fetch tool account of the page; tables are images.",
+   "doi": "10.3390/cimb47110878",
+   "cite": "Zhang et al. 2025. Recombinant Oncolytic Viruses: Hexagonal Warriors in the Field of Solid Tumor Immunotherapy. Current Issues in Molecular Biology",
+   "year": 2025
+  },
+  "rv_viroj": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of clinical trials and combination strategies",
+   "doi": "10.1186/s12985-026-03207-0",
+   "cite": "Ardekani et al. 2026. Recent advances in oncolytic virotherapy: insights from clinical trials and combination treatment strategies. Virology Journal",
+   "year": 2026
+  },
+  "rv_fimmu": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of oncolytic adenovirus with checkpoint inhibitors",
+   "doi": "10.3389/fimmu.2025.1610858",
+   "cite": "Cheng et al. 2025. Synergy of oncolytic adenovirus and immune checkpoint inhibitors: transforming cancer immunotherapy paradigms. Frontiers in Immunology",
+   "year": 2025
+  },
+  "rv_nrco": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Practice guidance and progress review of oncolytic viruses (T-VEC focus)",
+   "doi": "10.1038/s41571-022-00719-w",
+   "cite": "Shalhout et al. 2023. Therapy with oncolytic viruses: progress and challenges. Nature Reviews Clinical Oncology",
+   "year": 2023
+  },
+  "rv_nen2025": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of diagnostics and therapies in neuroendocrine neoplasms",
+   "note": "DOI deduced from the page address, then confirmed in Crossref.",
+   "doi": "10.3390/cancers17223632",
+   "cite": "Hernandez-Felix et al. 2025. Emerging Diagnostics and Therapies in Neuroendocrine Neoplasms: A Critical Review. Cancers",
+   "year": 2025
+  },
+  "rv_nen2024": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of immunotherapy in neuroendocrine neoplasms",
+   "doi": "10.3390/cancers16142530",
+   "cite": "García-Torralba et al. 2024. Immunotherapy in Neuroendocrine Neoplasms: A Diamond to Cut. Cancers",
+   "year": 2024
+  },
+  "rv_svv": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of Seneca Valley virus and the TEM8/ANTXR1 biomarker",
+   "doi": "10.3389/fmolb.2022.930207",
+   "cite": "Corbett et al. 2022. Evolving role of seneca valley virus and its biomarker TEM8/ANTXR1 in cancer therapeutics. Frontiers in Molecular Biosciences",
+   "year": 2022
+  },
+  "rv_essand2011": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of oncolytic viruses for neuroendocrine tumours",
+   "doi": "10.1055/s-0031-1277225",
+   "cite": "Essand et al. 2011. Oncolytic Viruses for the Treatment of Neuroendocrine Tumors. Hormone and Metabolic Research",
+   "year": 2011
+  },
+  "rv_essand2013": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of virotherapy of neuroendocrine tumours",
+   "note": "Volume and pages as given in a search result; Crossref lists the online year 2012.",
+   "doi": "10.1159/000336084",
+   "cite": "Essand 2013 (online 2012). Virotherapy of Neuroendocrine Tumors. Neuroendocrinology 97:26-34",
+   "year": 2013
+  },
+  "rv_prp2023": {
+   "type": "Review",
+   "status": "abstract",
+   "tl": "Review of virus-associated neuroendocrine cancers",
+   "doi": "10.1016/j.prp.2023.154720",
+   "cite": "Banerjee et al. 2023. Virus-associated neuroendocrine cancers: Pathogenesis and current therapeutics. Pathology - Research and Practice",
+   "year": 2023
+  },
+  "glv_nen": {
+   "type": "Preclinical study",
+   "status": "abstract",
+   "tl": "GLV-1h68 active in neuroendocrine neoplasm cell lines",
+   "phase": "Preclinical",
+   "doi": "10.1186/s12885-020-07121-8",
+   "cite": "Kloker et al. 2020. Oncolytic vaccinia virus GLV-1h68 exhibits profound antitumoral activities in cell lines originating from neuroendocrine neoplasms. BMC Cancer",
+   "year": 2020
+  },
+  "il12_ad": {
+   "type": "Clinical trial",
+   "status": "abstract",
+   "tl": "IL-12-expressing adenovirus, pancreatic cancer",
+   "phase": "Phase I",
+   "doi": "10.1016/j.omto.2020.11.006",
+   "cite": "Barton et al. 2021. Phase I trial of oncolytic adenovirus-mediated cytotoxic and interleukin-12 gene therapy for the treatment of metastatic pancreatic cancer. Molecular Therapy Oncolytics",
+   "year": 2021
+  },
+  "antipd1_olink": {
+   "type": "Biomarker study",
+   "status": "abstract",
+   "tl": "Olink study of anti-PD-1 treated melanoma patients",
+   "doi": "10.1007/s00262-020-02497-9",
+   "cite": "Kasanen et al. 2020. Age-associated changes in the immune system may influence the response to anti-PD1 therapy in metastatic melanoma patients. Cancer Immunology, Immunotherapy",
+   "year": 2020
+  },
+  "onyx_reid": {
+   "type": "Clinical trial",
+   "status": "read",
+   "tl": "Phase II, hepatic arterial infusion, GI cancers metastatic to liver",
+   "phase": "Phase II",
+   "cite": "Reid et al. 2002. Hepatic arterial infusion of a replication-selective oncolytic adenovirus (dl1520): phase II viral, immunologic, and clinical endpoints. Cancer Research 62:6070-6079",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12414631/",
+   "doi_status": "PubMed record linked; DOI not recorded in the repository note"
+  },
+  "onyx_au": {
+   "type": "Clinical and mechanistic study",
+   "status": "note",
+   "tl": "Hepatic safety and receptor restriction in normal liver",
+   "phase": "Phase I/II programme",
+   "cite": "Au et al. 2007. Minimal hepatic toxicity of Onyx-015: spatial restriction of coxsackie-adenoviral receptor in normal liver. Cancer Gene Therapy 14:139-150",
+   "year": 2007,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7091580/",
+   "doi_status": "PMC record linked; DOI not recorded in the repository note"
+  },
+  "tilt_ccr": {
+   "type": "Clinical trial",
+   "status": "read",
+   "tl": "TUNIMO monotherapy phase I: safety, efficacy, biology",
+   "phase": "Phase I",
+   "note": "Safety sections read in an earlier step.",
+   "doi": "10.1158/1078-0432.CCR-23-3874",
+   "cite": "Pakola et al. 2024. Safety, Efficacy, and Biological Data of T-Cell–Enabling Oncolytic Adenovirus TILT-123 in Advanced Solid Cancers from the TUNIMO Monotherapy Phase I Trial. Clinical Cancer Research",
+   "year": 2024
+  },
+  "tilt_jecr": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Intravenous dosing gives systemic tumour transduction and immune response",
+   "phase": "Phase I",
+   "doi": "10.1186/s13046-024-03219-0",
+   "cite": "Jirovec et al. 2024. Single intravenous administration of oncolytic adenovirus TILT-123 results in systemic tumor transduction and immune response in patients with advanced solid tumors. Journal of Experimental & Clinical Cancer Research",
+   "year": 2024
+  },
+  "tilt_jitc": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Transient lymphocyte count decrease and efficacy",
+   "phase": "Phase I",
+   "doi": "10.1136/jitc-2024-010493",
+   "cite": "Pakola et al. 2025. Transient lymphocyte count decrease correlates with oncolytic adenovirus efficacy in humans: mechanistic and biomarker findings from TUNIMO phase I trial. Journal for ImmunoTherapy of Cancer",
+   "year": 2025
+  },
+  "lo1": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "LOKON001 arm 1: PDAC with chemotherapy",
+   "phase": "Phase I/II",
+   "doi": "10.1016/S1470-2045(24)00079-2",
+   "cite": "Musher et al. 2024. LOAd703 with gemcitabine/nab-paclitaxel in pancreatic ductal adenocarcinoma, LOKON001 arm 1. Lancet Oncology 25:488-500",
+   "year": 2024,
+   "doi_status": "DOI checked in Crossref"
+  },
+  "lo3": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "LOKON003: melanoma with atezolizumab",
+   "phase": "Phase I/II",
+   "doi": "10.1038/s41467-026-69629-0",
+   "cite": "Hamid et al. 2026. LOAd703-induced tumor microenvironment gene engineering in combination with atezolizumab in metastatic malignant melanoma: a phase I/II trial. Nature Communications",
+   "year": 2026
+  },
+  "lo3b": {
+   "type": "Translational study",
+   "status": "note",
+   "tl": "Myeloid reprogramming and T cell fitness (LOKON003 follow-up)",
+   "phase": "Phase I/II",
+   "doi": "10.1186/s40364-026-00917-z",
+   "cite": "Wiktorin et al. 2026. Reprogramming myeloid cells and restoring T cell fitness in checkpoint inhibitor resistant melanoma patients. Biomarker Research",
+   "year": 2026
+  },
+  "lo2": {
+   "type": "Translational study",
+   "status": "note",
+   "tl": "LOKON002 translational: tumour remodelling and survival signatures",
+   "phase": "Phase I/IIb",
+   "doi": "10.1136/jitc-2026-016908",
+   "cite": "Wenthe et al. 2026. Immunostimulatory gene therapy with chemotherapy remodels pancreatic tumors and induces immune signatures associated with prolonged survival. Journal for ImmunoTherapy of Cancer",
+   "year": 2026
+  },
+  "lo2c": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "LOKON002 clinical trial report",
+   "phase": "Phase I/IIb",
+   "doi": "10.1158/1078-0432.CCR-25-4396",
+   "cite": "Hahn et al. 2026. Tumor Microenvironment Gene Engineering with LOAd703 in Patients with Solid Malignancies: LOKON002 Phase I/IIb Clinical Trial. Clinical Cancer Research",
+   "year": 2026
+  },
+  "ranki": {
+   "type": "Clinical trial",
+   "status": "read",
+   "tl": "Phase I, repeated intratumoral dosing with low-dose cyclophosphamide",
+   "phase": "Phase I",
+   "note": "Read in full in an earlier step.",
+   "doi": "10.1186/s40425-016-0121-5",
+   "cite": "Ranki et al. 2016. Phase I study with ONCOS-102 for the treatment of solid tumors – an evaluation of clinical response and exploratory analyses of immune markers. Journal for ImmunoTherapy of Cancer",
+   "year": 2016
+  },
+  "gc2017": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "IV EnAd in patients undergoing primary tumour resection",
+   "phase": "Phase I",
+   "doi": "10.1186/s40425-017-0277-7",
+   "cite": "Garcia-Carbonero et al. 2017. Phase 1 study of intravenous administration of the chimeric adenovirus enadenotucirev in patients undergoing primary tumor resection. Journal for ImmunoTherapy of Cancer",
+   "year": 2017
+  },
+  "machiels": {
+   "type": "Clinical trial",
+   "status": "read",
+   "tl": "EVOLVE: IV dose escalation",
+   "phase": "Phase I",
+   "note": "Read in an earlier step.",
+   "doi": "10.1186/s40425-019-0510-7",
+   "cite": "Machiels et al. 2019. A phase 1 dose escalation study of the oncolytic adenovirus enadenotucirev, administered intravenously to patients with epithelial solid tumors (EVOLVE). Journal for ImmunoTherapy of Cancer",
+   "year": 2019
+  },
+  "fakih": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "SPICE: EnAd plus nivolumab",
+   "phase": "Phase I",
+   "doi": "10.1136/jitc-2022-006561",
+   "cite": "Fakih et al. 2023. Safety and efficacy of the tumor-selective adenovirus enadenotucirev, in combination with nivolumab, in patients with advanced/metastatic epithelial cancer: a phase I clinical trial (SPICE). Journal for ImmunoTherapy of Cancer",
+   "year": 2023
+  },
+  "tsign_note": {
+   "type": "Clinical study",
+   "status": "abstract",
+   "tl": "EnAd and T-SIGn armed vectors, intravenous delivery",
+   "cite": "EnAd and T-SIGn armed vectors, intravenous delivery (Oxford group; search-result level)",
+   "year": 2019,
+   "doi_status": "Search-result snippet only; citation not recorded in this database"
+  },
+  "lang": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Phase I: replication and immunotherapeutic effects in glioma",
+   "phase": "Phase I",
+   "doi": "10.1200/JCO.2017.75.8219",
+   "cite": "Lang et al. 2018. Phase I Study of DNX-2401 (Delta-24-RGD) Oncolytic Adenovirus: Replication and Immunotherapeutic Effects in Recurrent Malignant Glioma. Journal of Clinical Oncology",
+   "year": 2018
+  },
+  "nassiri": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "CAPTIVE/KEYNOTE-192: DNX-2401 plus pembrolizumab",
+   "phase": "Phase I/II",
+   "note": "A correction was published in 2025 (image duplication in an extended data figure).",
+   "doi": "10.1038/s41591-023-02347-y",
+   "cite": "Nassiri et al. 2023. DNX-2401 plus pembrolizumab in recurrent glioblastoma (CAPTIVE). Nature Medicine 29:1370-1378",
+   "year": 2023,
+   "doi_status": "DOI checked in Crossref"
+  },
+  "vcn_stroma": {
+   "type": "Preclinical and clinical study",
+   "status": "note",
+   "tl": "Stroma disruption by VCN-01 in pancreatic cancer",
+   "phase": "Preclinical, intratumoral clinical",
+   "doi": "10.1136/jitc-2021-003254",
+   "cite": "Bazan-Peregrino et al. 2021. VCN-01 disrupts pancreatic cancer stroma and exerts antitumor effects. Journal for ImmunoTherapy of Cancer",
+   "year": 2021
+  },
+  "vcn_iv": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Phase I, intravenous VCN-01 with or without chemotherapy",
+   "phase": "Phase I",
+   "doi": "10.1136/jitc-2021-003255",
+   "cite": "Garcia-Carbonero et al. 2022. Phase I, multicenter, open-label study of intravenous VCN-01 oncolytic adenovirus with or without nab-paclitaxel plus gemcitabine in patients with advanced solid tumors. Journal for ImmunoTherapy of Cancer",
+   "year": 2022
+  },
+  "vcn_virage": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "VIRAGE: randomised phase 2b with chemotherapy",
+   "phase": "Phase IIb",
+   "doi": "10.1038/s41591-026-04705-y",
+   "cite": "Garcia-Carbonero et al. 2026. Intravenous hyaluronidase-expressing oncolytic adenovirus with chemotherapy in metastatic pancreatic cancer: a randomized phase 2b trial. Nature Medicine",
+   "year": 2026
+  },
+  "cui": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Phase Ib monotherapy in melanoma",
+   "phase": "Phase Ib",
+   "doi": "10.1136/jitc-2021-004307",
+   "cite": "Cui et al. 2022. OrienX010, an oncolytic virus, in patients with unresectable stage IIIC–IV melanoma: a phase Ib study. Journal for ImmunoTherapy of Cancer",
+   "year": 2022
+  },
+  "liu": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Neoadjuvant OrienX010 plus toripalimab, acral melanoma",
+   "phase": "Phase Ib",
+   "doi": "10.1038/s41392-024-02029-2",
+   "cite": "Liu et al. 2024. Neoadjuvant oncolytic virus orienx010 and toripalimab in resectable acral melanoma: a phase Ib trial. Signal Transduction and Targeted Therapy",
+   "year": 2024
+  },
+  "senzer": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "OncoVEX-GM-CSF phase II in melanoma",
+   "phase": "Phase II",
+   "doi": "10.1200/JCO.2009.24.3675",
+   "cite": "Senzer et al. 2009. Phase II Clinical Trial of a Granulocyte-Macrophage Colony-Stimulating Factor–Encoding, Second-Generation Oncolytic Herpesvirus in Patients With Unresectable Metastatic Melanoma. Journal of Clinical Oncology",
+   "year": 2009
+  },
+  "kaufman": {
+   "type": "Translational study",
+   "status": "note",
+   "tl": "Local and distant immunity after intralesional OncoVEX-GM-CSF",
+   "phase": "Phase II",
+   "doi": "10.1245/s10434-009-0809-6",
+   "cite": "Kaufman et al. 2009. Local and Distant Immunity Induced by Intralesional Vaccination with an Oncolytic Herpes Virus Encoding GM-CSF in Patients with Stage IIIc and IV Melanoma. Annals of Surgical Oncology",
+   "year": 2009
+  },
+  "optim": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "OPTiM: randomised phase III against GM-CSF",
+   "phase": "Phase III",
+   "doi": "10.1200/JCO.2014.58.3377",
+   "cite": "Andtbacka et al. 2015. Talimogene Laherparepvec Improves Durable Response Rate in Patients With Advanced Melanoma. Journal of Clinical Oncology",
+   "year": 2015
+  },
+  "ribas": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "T-VEC plus pembrolizumab phase Ib, biopsy biology",
+   "phase": "Phase Ib",
+   "note": "An erratum exists for this article.",
+   "doi": "10.1016/j.cell.2017.08.027",
+   "cite": "Ribas et al. 2017. Oncolytic Virotherapy Promotes Intratumoral T Cell Infiltration and Improves Anti-PD-1 Immunotherapy. Cell",
+   "year": 2017
+  },
+  "malvehy": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Non-injected lesion biopsies after T-VEC",
+   "phase": "Phase II",
+   "doi": "10.1136/jitc-2020-001621",
+   "cite": "Malvehy et al. 2021. Talimogene laherparepvec upregulates immune-cell populations in non-injected lesions: findings from a phase II, multicenter, open-label study in patients with stage IIIB–IVM1c melanoma. Journal for ImmunoTherapy of Cancer",
+   "year": 2021
+  },
+  "mk265": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "MASTERKEY-265: T-VEC plus pembrolizumab, double-blind",
+   "phase": "Phase III",
+   "doi": "10.1200/JCO.22.00343",
+   "cite": "Chesney et al. 2023. Randomized, Double-Blind, Placebo-Controlled, Global Phase III Trial of Talimogene Laherparepvec Combined With Pembrolizumab for Advanced Melanoma. Journal of Clinical Oncology",
+   "year": 2023
+  },
+  "yu": {
+   "type": "Preclinical study",
+   "status": "read",
+   "tl": "Preclinical evaluation of AdVince",
+   "phase": "Preclinical",
+   "note": "Read in an earlier step from the PDF.",
+   "doi": "10.1159/000448430",
+   "cite": "Yu et al. 2016. Preclinical Evaluation of AdVince, an Oncolytic Adenovirus Adapted for Treatment of Liver Metastases from Neuroendocrine Cancer. Neuroendocrinology",
+   "year": 2016
+  },
+  "leja": {
+   "type": "Preclinical study",
+   "status": "abstract",
+   "tl": "Somatostatin motifs added to a CgA-regulated, miR-122 liver-detargeted adenovirus",
+   "phase": "Preclinical",
+   "cite": "Leja et al. 2011. Oncolytic adenovirus modified with somatostatin motifs for selective infection of neuroendocrine tumor cells. Gene Therapy (citation from memory; not verified here)",
+   "year": 2011,
+   "doi_status": "DOI not checked; the repository record is at snippet level"
+  },
+  "rudin": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "SVV-001 phase I, adults with neuroendocrine features",
+   "phase": "Phase I",
+   "doi": "10.1158/1078-0432.CCR-10-1706",
+   "cite": "Rudin et al. 2011. Phase I Clinical Study of Seneca Valley Virus (SVV-001),a Replication-Competent Picornavirus, in Advanced Solid Tumors with Neuroendocrine Features. Clinical Cancer Research",
+   "year": 2011
+  },
+  "burke": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "NTX-010 phase I in children",
+   "phase": "Phase I",
+   "doi": "10.1002/pbc.25269",
+   "cite": "Burke et al. 2014. Phase I trial of Seneca Valley Virus (NTX‐010) in children with relapsed/refractory solid tumors: A report of the Children's Oncology Group. Pediatric Blood & Cancer",
+   "year": 2014
+  },
+  "n0923": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Alliance N0923: randomised phase II in small-cell lung cancer",
+   "phase": "Phase II",
+   "note": "Primary PFS equal in both arms; stopped for futility.",
+   "cite": "Alliance N0923: NTX-010 (Seneca Valley virus) versus placebo after platinum chemotherapy in extensive-stage small-cell lung cancer (PMID 31605793; NCT01017601)",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7279615/",
+   "doi_status": "PMC record linked; DOI not recorded"
+  },
+  "svv_nct": {
+   "type": "Registered trial",
+   "status": "registry",
+   "tl": "SVV-001 with ipilimumab and nivolumab in high-grade NEN (NCT06889493)",
+   "phase": "Phase I",
+   "cite": "NCT06889493: SVV-001 plus ipilimumab and nivolumab in high-grade neuroendocrine neoplasms (registry record)",
+   "year": 2025,
+   "url": "https://clinicaltrials.gov/study/NCT06889493",
+   "doi_status": "Registry record; started 19 May 2025, recruiting at the time of the search"
+  },
+  "svv_nanets": {
+   "type": "Conference or press report",
+   "status": "secondary",
+   "tl": "NANETS 2026 part A report: 13 patients, 3 dose levels",
+   "phase": "Phase I",
+   "note": "Reported: 13 patients, 3 dose levels, no dose-limiting toxicity, 1 complete metabolic response. Also an ASCO 2026 presentation and AACR 2026 late-breaking abstract LB-B002 per search results; check the abstracts before quoting.",
+   "cite": "Targeted Oncology report of NANETS 2026 part A data for SVV-001 plus ipilimumab and nivolumab (7 Nov 2026)",
+   "year": 2026,
+   "doi_status": "Press report; no DOI or address recorded here"
+  },
+  "breitbach": {
+   "type": "Clinical study",
+   "status": "note",
+   "tl": "Vascular disruption in humans",
+   "phase": "Phase I/II",
+   "doi": "10.1158/0008-5472.CAN-12-2687",
+   "cite": "Breitbach et al. 2013. Oncolytic Vaccinia Virus Disrupts Tumor-Associated Vasculature in Humans. Cancer Research",
+   "year": 2013
+  },
+  "phocus": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "PHOCUS: Pexa-Vec then sorafenib versus sorafenib",
+   "phase": "Phase III",
+   "cite": "PHOCUS: sequential Pexa-Vec and sorafenib in advanced hepatocellular carcinoma (NCT02562755)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095598/",
+   "doi_status": "PMC record linked; DOI not recorded"
+  },
+  "traverse": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "TRAVERSE: second-line Pexa-Vec versus best supportive care",
+   "phase": "Phase IIb",
+   "cite": "TRAVERSE: Pexa-Vec plus best supportive care versus best supportive care after sorafenib failure (randomised)",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682346/",
+   "doi_status": "PMC record linked; DOI not recorded"
+  },
+  "west": {
+   "type": "Clinical study",
+   "status": "abstract",
+   "tl": "Intravenous vaccinia: differential immune response",
+   "phase": "Phase I/II",
+   "doi": "10.3390/cancers14092181",
+   "cite": "West et al. 2022. Intravenous Oncolytic Vaccinia Virus Therapy Results in a Differential Immune Response between Cancer Patients. Cancers",
+   "year": 2022
+  },
+  "cook": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Single-dose systemic VSV-IFNb-NIS in T-cell lymphoma",
+   "phase": "Phase I",
+   "doi": "10.1182/bloodadvances.2021006631",
+   "cite": "Cook et al. 2022. Clinical Activity of Single Dose Systemic Oncolytic VSV Virotherapy in Patients with Relapsed Refractory T-Cell Lymphoma. Blood Advances",
+   "year": 2022
+  },
+  "reo1": {
+   "type": "Clinical trial",
+   "status": "abstract",
+   "tl": "Reovirus phase I, 76 courses, no DLT, neutralising antibodies",
+   "phase": "Phase I",
+   "cite": "Reovirus phase I trial (PMID 18981012; abstract only)",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18981012/",
+   "doi_status": "PubMed record linked; DOI not recorded"
+  },
+  "reo2": {
+   "type": "Translational study",
+   "status": "abstract",
+   "tl": "NK-cell and interferon gene response after repeated reovirus doses",
+   "phase": "Phase I",
+   "cite": "Reovirus repeat-dose immune response in colorectal liver metastases (PMID 25469725; abstract only)",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25469725/",
+   "doi_status": "PubMed record linked; DOI not recorded"
+  },
+  "reo3": {
+   "type": "Clinical study",
+   "status": "note",
+   "tl": "Repeat-dose neoadjuvant reovirus cohorts",
+   "phase": "Phase I",
+   "cite": "Repeat-dose reovirus neoadjuvant cohorts (PMID 41696944; title not recorded here)",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106913/",
+   "doi_status": "PMC record linked; DOI not recorded"
+  },
+  "oh2": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "Phase Ia/Ib in PD-1 pretreated melanoma with biomarkers",
+   "phase": "Phase Ia/Ib",
+   "doi": "10.1136/jitc-2024-010662",
+   "cite": "Wang et al. 2025. Oncolytic virus OH2 extends survival in patients with PD-1 pretreated melanoma: phase Ia/Ib trial results and biomarker insights. Journal for ImmunoTherapy of Cancer",
+   "year": 2025
+  },
+  "silk": {
+   "type": "Clinical trial",
+   "status": "note",
+   "tl": "CAPRA: V937 plus pembrolizumab in melanoma",
+   "phase": "Phase Ib",
+   "doi": "10.1007/s00262-022-03314-1",
+   "cite": "Silk et al. 2022. A phase 1b single-arm trial of intratumoral oncolytic virus V937 in combination with pembrolizumab in patients with advanced melanoma: results from the CAPRA study. Cancer Immunology, Immunotherapy",
+   "year": 2022
+  },
+  "asp_note": {
+   "type": "Clinical study",
+   "status": "note",
+   "tl": "ASP9801 repeated-injection kinetics (repository notes 38 and 40)",
+   "phase": "Early clinical",
+   "cite": "ASP9801 repeat-injection protein kinetics, summarised in repository notes 38 and 40",
+   "year": 2020,
+   "doi_status": "Primary paper not recorded in this database yet"
+  },
+  "lera_note": {
+   "type": "Clinical study",
+   "status": "abstract",
+   "tl": "Lerapolturev: peripheral immune function and progression-free survival",
+   "phase": "Early clinical",
+   "cite": "Lerapolturev (PVSRIPO) in melanoma: blood immune phenotypes and survival (search-result level)",
+   "year": 2020,
+   "doi_status": "Primary paper not recorded in this database yet"
+  },
+  "tg_note": {
+   "type": "Clinical study",
+   "status": "abstract",
+   "tl": "TG6002 with oral 5-fluorocytosine, hepatic-artery delivery",
+   "phase": "Phase I",
+   "cite": "TG6002 plus 5-fluorocytosine via the hepatic artery in liver-dominant colorectal cancer (search-result level)",
+   "year": 2022,
+   "doi_status": "Primary paper not recorded in this database yet"
+  },
+  "can_note": {
+   "type": "Clinical study",
+   "status": "abstract",
+   "tl": "CAN-3110: immune changes linked to survival in glioblastoma",
+   "phase": "Phase I",
+   "cite": "CAN-3110 (oncolytic HSV-1) in recurrent glioblastoma: intratumoral and peripheral immune changes (search-result level)",
+   "year": 2023,
+   "doi_status": "Primary paper not recorded in this database yet"
+  },
+  "rp1_ign": {
+   "type": "Clinical trial",
+   "status": "abstract",
+   "tl": "IGNYTE: RP1 plus nivolumab, anti-PD-1-failed melanoma",
+   "phase": "Phase I/II",
+   "note": "Reported: n=140, objective response 32.9% (15.0% complete), median response duration 33.7 months, overall survival 75.3% at 1 year and 63.3% at 2 years (search-result level; check the paper).",
+   "doi": "10.1200/JCO-25-01346",
+   "cite": "Wong et al. 2025. RP1 Combined With Nivolumab in Advanced Anti–PD-1–Failed Melanoma (IGNYTE). Journal of Clinical Oncology",
+   "year": 2025
+  },
+  "rp1_appr": {
+   "type": "Regulatory review",
+   "status": "abstract",
+   "tl": "RP1: first approval summary",
+   "note": "Found through a Crossref title search; the abstract was not read.",
+   "doi": "10.1007/s40265-026-02412-z",
+   "cite": "Lee 2026. Vusolimogene oderparepvec: first approval. Drugs",
+   "year": 2026
+  },
+  "rp1_fda": {
+   "type": "Regulatory record",
+   "status": "secondary",
+   "tl": "FDA accelerated approval of RP1 (Tudriqev) with nivolumab, 6 Aug 2026",
+   "phase": "Approved",
+   "cite": "FDA accelerated approval of vusolimogene oderparepvec (Tudriqev) with nivolumab for anti-PD-1-refractory cutaneous melanoma, 6 Aug 2026; advisory committee 30 Jul 2026",
+   "year": 2026,
+   "doi_status": "From search results; FDA record not opened here"
+  },
+  "cg_abs": {
+   "type": "Conference abstract",
+   "status": "abstract",
+   "tl": "BOND-003: cystectomy-free survival, conference abstract",
+   "phase": "Phase III",
+   "doi": "10.1200/jco.2026.44.7_suppl.741",
+   "cite": "Steinberg et al. 2026. Cystectomy-free survival following cretostimogene grenadenorepvec in high-risk BCG-unresponsive non-muscle invasive bladder cancer. Journal of Clinical Oncology (conference abstract)",
+   "year": 2026,
+   "doi_status": "DOI checked in Crossref; abstract not read in full"
+  },
+  "cg_lancet": {
+   "type": "Clinical trial",
+   "status": "secondary",
+   "tl": "BOND-003 cohort C, Lancet Oncology 2026",
+   "phase": "Phase III",
+   "note": "Reported through secondary sources: complete response 75.5% (112 treated, 110 evaluable). Cohort P topline: high-grade recurrence-free survival 80.4% at 9 months (company report). A rolling biologics submission was reported from Nov 2025 (truncated snippet; verify).",
+   "cite": "BOND-003 cohort C: cretostimogene in BCG-unresponsive non-muscle invasive bladder cancer with carcinoma in situ, Lancet Oncology 2026 (cited through secondary sources)",
+   "year": 2026,
+   "doi_status": "DOI not found here"
+  },
+  "g47": {
+   "type": "Clinical trial",
+   "status": "abstract",
+   "tl": "G47delta phase 2 in residual or recurrent glioblastoma",
+   "phase": "Phase II",
+   "note": "Reported through a review: n=19, median progression-free survival 4.7 months from G47delta start, 1-year survival 84.2%. A correction notice exists for this article.",
+   "doi": "10.1038/s41591-022-01897-x",
+   "cite": "Todo et al. 2022. Intratumoral oncolytic herpes virus G47∆ for residual or recurrent glioblastoma: a phase 2 trial. Nature Medicine",
+   "year": 2022
+  },
+  "h101": {
+   "type": "Clinical trial",
+   "status": "secondary",
+   "tl": "Phase III with cisplatin-based chemotherapy in head and neck or oesophageal squamous cancer",
+   "phase": "Phase III",
+   "cite": "Xia et al. 2004. Phase III randomized trial of intratumoral E1B-deleted adenovirus (H101) with cisplatin-based chemotherapy. Ai Zheng 23 (citation from memory; not verified here)",
+   "year": 2004,
+   "doi_status": "No DOI found; Crossref title search missed it"
+  },
+  "viro15": {
+   "type": "Clinical trial",
+   "status": "secondary",
+   "tl": "VIRO-15: Olvi-Vec priming before chemotherapy in platinum-resistant ovarian cancer",
+   "phase": "Phase II",
+   "note": "Reported through secondary sources: progression-free survival 11.0 months with subsequent chemotherapy.",
+   "doi": "10.1001/jamaoncol.2023.1007",
+   "cite": "Holloway et al. 2023. Clinical Activity of Olvimulogene Nanivacirepvec-Primed Immunochemotherapy in Heavily Pretreated Patients With Platinum-Resistant or Platinum-Refractory Ovarian Cancer: The Nonrandomized Phase 2 VIRO-15 Clinical Trial. JAMA Oncology",
+   "year": 2023
+  },
+  "onprime": {
+   "type": "Registered trial",
+   "status": "registry",
+   "tl": "OnPrime/GOG-3076 phase 3 (NCT05281471)",
+   "phase": "Phase III",
+   "cite": "NCT05281471: OnPrime/GOG-3076, Olvi-Vec then chemotherapy and bevacizumab in platinum-resistant or refractory ovarian cancer (registry record)",
+   "year": 2022,
+   "url": "https://clinicaltrials.gov/study/NCT05281471",
+   "doi_status": "Registry record; recruiting since 31 Aug 2022, primary completion December 2026 per the record seen"
+  },
+  "obp_abs1": {
+   "type": "Conference abstract",
+   "status": "abstract",
+   "tl": "Early phase I, intratumoral telomelysin (conference abstract)",
+   "phase": "Phase I",
+   "doi": "10.1016/s1525-0016(16)39100-6",
+   "cite": "Phase I study of intratumoral injection with telomerase-specific replication-competent oncolytic adenovirus (Molecular Therapy 2009, supplement abstract 742; authors not listed in Crossref)",
+   "year": 2009,
+   "doi_status": "DOI checked in Crossref; abstract only"
+  },
+  "obp_abs2": {
+   "type": "Conference abstract",
+   "status": "abstract",
+   "tl": "Endoscopic OBP-301 with radiotherapy in oesophageal cancer (conference abstract)",
+   "phase": "Phase I",
+   "doi": "10.1200/jco.2019.37.4_suppl.130",
+   "cite": "Tanabe et al. 2019. Endoscopic intratumoral injection of OBP-301 (telomelysin) with radiotherapy in esophageal cancer patients unfit for surgery. Journal of Clinical Oncology (conference abstract)",
+   "year": 2019,
+   "doi_status": "DOI checked in Crossref; abstract only"
+  },
+  "obp_nct1": {
+   "type": "Registered trial",
+   "status": "registry",
+   "tl": "NRG-GI007: OBP-301 with chemoradiation (NCT04391049)",
+   "phase": "Phase I",
+   "cite": "NCT04391049: NRG-GI007, OBP-301 with chemoradiation in oesophageal cancer (registry record)",
+   "year": 2020,
+   "url": "https://clinicaltrials.gov/study/NCT04391049",
+   "doi_status": "Registry record"
+  },
+  "obp_nct2": {
+   "type": "Registered trial",
+   "status": "registry",
+   "tl": "OBP-301 with pembrolizumab (NCT03921021)",
+   "phase": "Phase II",
+   "cite": "NCT03921021: OBP-301 with pembrolizumab (registry record)",
+   "year": 2019,
+   "url": "https://clinicaltrials.gov/study/NCT03921021",
+   "doi_status": "Registry record"
+  },
+  "vg_nat": {
+   "type": "Clinical trial",
+   "status": "abstract",
+   "tl": "VG161 in refractory hepatocellular carcinoma, phase 1",
+   "phase": "Phase I",
+   "note": "Secondary sources disagree on the phase 1 size (37 versus 44 patients); a review reports objective response 17.65% and overall survival 9.4 months. Check the Nature paper. A correction notice exists.",
+   "doi": "10.1038/s41586-025-08717-5",
+   "cite": "Shen et al. 2025. Oncolytic virus VG161 in refractory hepatocellular carcinoma. Nature",
+   "year": 2025
+  },
+  "vg_op": {
+   "type": "Opinion",
+   "status": "abstract",
+   "tl": "Commentary on VG161 in refractory liver cancer",
+   "doi": "10.3389/fonc.2025.1605177",
+   "cite": "Li et al. 2025. Oncolytic virus VG161 offers new hope for refractory liver cancer. Frontiers in Oncology",
+   "year": 2025
+  },
+  "vg_nct2": {
+   "type": "Registered trial",
+   "status": "registry",
+   "tl": "VG161 with nivolumab, phase 2 (NCT05223816)",
+   "phase": "Phase II",
+   "cite": "NCT05223816: VG161 with nivolumab in hepatocellular carcinoma (registry record)",
+   "year": 2022,
+   "url": "https://clinicaltrials.gov/study/NCT05223816",
+   "doi_status": "Registry record"
+  }
+ },
+ "products": [
+  {
+   "id": "onyx015",
+   "name": "ONYX-015 (dl1520)",
+   "aliases": [
+    "dl1520"
+   ],
+   "virus_class": "adenovirus",
+   "stage": "phase3",
+   "stage_detail": "Phase III in head and neck cancer was started in the programme; development stopped and it was not approved. Phase II hepatic arterial data are in this database.",
+   "backbone": "Group C adenovirus (Ad2/Ad5 hybrid) with E1B-55K deletion",
+   "targeting": "Native receptors; liver restriction attributed to low receptor display on normal hepatocytes (Au 2007)",
+   "payload": "None (unarmed)",
+   "indication": "Colorectal and other liver metastases (hepatic arterial); head and neck cancer",
+   "route": "Hepatic arterial infusion; intratumoral",
+   "studies": [
+    "onyx015_au2007",
+    "onyx015_reid2002"
+   ],
+   "articles": [
+    "onyx_reid",
+    "onyx_au"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Closest precedent for repeated hepatic arterial adenovirus infusion in liver metastases; the fever, liver-enzyme and cytokine pattern is the comparator.",
+   "verification": "Phase III status stated from general knowledge of the programme; not re-verified here. Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2002,
+     "event": "Phase II, hepatic arterial infusion, GI cancers metastatic to liver",
+     "article": "onyx_reid"
+    },
+    {
+     "year": 2007,
+     "event": "Hepatic safety and receptor restriction in normal liver",
+     "article": "onyx_au"
+    }
+   ],
+   "years": "2002-2007",
+   "latest_year": 2007
+  },
+  {
+   "id": "tilt123",
+   "name": "TILT-123",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase1",
+   "stage_detail": "Phase I (TUNIMO monotherapy) reported; combination studies are registered but not reviewed here.",
+   "backbone": "Ad5/3 chimeric adenovirus",
+   "targeting": "Ad3 knob for CD46/DSG2-type binding",
+   "payload": "TNF-alpha and IL-2",
+   "indication": "Advanced solid cancers (sarcoma-rich cohort)",
+   "route": "Intravenous then intratumoral",
+   "studies": [
+    "tilt123"
+   ],
+   "articles": [
+    "tilt_ccr",
+    "tilt_jecr",
+    "tilt_jitc"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Armed adenovirus with longitudinal cytokine data; lymphocyte count dip and cytokine kinetics are direct comparators.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2024,
+     "event": "Intravenous dosing gives systemic tumour transduction and immune response",
+     "article": "tilt_jecr"
+    },
+    {
+     "year": 2024,
+     "event": "TUNIMO monotherapy phase I: safety, efficacy, biology",
+     "article": "tilt_ccr"
+    },
+    {
+     "year": 2025,
+     "event": "Transient lymphocyte count decrease and efficacy",
+     "article": "tilt_jitc"
+    }
+   ],
+   "years": "2024-2025",
+   "latest_year": 2025
+  },
+  {
+   "id": "load703",
+   "name": "LOAd703",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase12",
+   "stage_detail": "Phase I/II and I/IIb studies (LOKON001, 002, 003) reported.",
+   "backbone": "Ad5/35 chimeric adenovirus with conditional replication",
+   "targeting": "Ad35 fibre (CD46)",
+   "payload": "CD40L and 4-1BBL",
+   "indication": "Pancreatic cancer with chemotherapy; melanoma with atezolizumab; other solid tumours",
+   "route": "Intratumoral",
+   "studies": [
+    "loAd703_lokon001",
+    "loAd703_lokon003",
+    "loAd703_lokon002"
+   ],
+   "articles": [
+    "lo1",
+    "lo3",
+    "lo3b",
+    "lo2",
+    "lo2c"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Intratumoral armed adenovirus with chemotherapy; survival-linked immune signatures are relevant to the prognostic-protein question.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2024,
+     "event": "LOKON001 arm 1: PDAC with chemotherapy",
+     "article": "lo1"
+    },
+    {
+     "year": 2026,
+     "event": "LOKON002 clinical trial report",
+     "article": "lo2c"
+    },
+    {
+     "year": 2026,
+     "event": "LOKON002 translational: tumour remodelling and survival signatures",
+     "article": "lo2"
+    },
+    {
+     "year": 2026,
+     "event": "LOKON003: melanoma with atezolizumab",
+     "article": "lo3"
+    },
+    {
+     "year": 2026,
+     "event": "Myeloid reprogramming and T cell fitness (LOKON003 follow-up)",
+     "article": "lo3b"
+    }
+   ],
+   "years": "2024-2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "oncos102",
+   "name": "ONCOS-102",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase1",
+   "stage_detail": "Phase I in refractory solid tumours (2016). Later studies exist but are not covered here.",
+   "backbone": "Ad5/3 chimeric adenovirus, E1A delta-24 type deletion",
+   "targeting": "Ad3 knob",
+   "payload": "GM-CSF",
+   "indication": "Refractory solid tumours",
+   "route": "Intratumoral with low-dose cyclophosphamide",
+   "studies": [
+    "oncos102"
+   ],
+   "articles": [
+    "ranki"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Phase I immune-marker data (CXCL9/10-type interferon axis) used in the discussion of the Th1 signature.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2016,
+     "event": "Phase I, repeated intratumoral dosing with low-dose cyclophosphamide",
+     "article": "ranki"
+    }
+   ],
+   "years": "2016",
+   "latest_year": 2016
+  },
+  {
+   "id": "enad",
+   "name": "Enadenotucirev (EnAd)",
+   "aliases": [
+    "EnAd"
+   ],
+   "virus_class": "adenovirus",
+   "stage": "phase1",
+   "stage_detail": "Phase I studies (EVOLVE, tumour-resection cohort, SPICE with nivolumab).",
+   "backbone": "Ad11p/Ad3 chimera, group B",
+   "targeting": "CD46 and DSG2",
+   "payload": "None (unarmed)",
+   "indication": "Metastatic epithelial tumours, including microsatellite-stable colorectal cancer",
+   "route": "Intravenous",
+   "studies": [
+    "enad_evolve",
+    "enad_spice"
+   ],
+   "articles": [
+    "gc2017",
+    "machiels",
+    "fakih"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Intravenous adenovirus with cytokine attenuation after the first infusion; a repeat-dosing comparator.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2017,
+     "event": "IV EnAd in patients undergoing primary tumour resection",
+     "article": "gc2017"
+    },
+    {
+     "year": 2019,
+     "event": "EVOLVE: IV dose escalation",
+     "article": "machiels"
+    },
+    {
+     "year": 2023,
+     "event": "SPICE: EnAd plus nivolumab",
+     "article": "fakih"
+    }
+   ],
+   "years": "2017-2023",
+   "latest_year": 2023
+  },
+  {
+   "id": "tsign",
+   "name": "T-SIGn armed EnAd derivatives",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase1",
+   "stage_detail": "Early clinical programme in the Oxford lineage; stage per the repository record only.",
+   "backbone": "Ad11p/Ad3 chimera (EnAd platform)",
+   "targeting": "CD46 and DSG2",
+   "payload": "FAP-TAc, IFN-alpha, CXCL9 and CXCL10 (named in the record; others to verify)",
+   "indication": "Epithelial tumours",
+   "route": "Intravenous",
+   "studies": [
+    "tsign_enad_iv"
+   ],
+   "articles": [
+    "tsign_note"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Armed versus unarmed comparison separates viral transgene from host cytokines.",
+   "verification": "Snippet level only.",
+   "timeline": [
+    {
+     "year": 2019,
+     "event": "EnAd and T-SIGn armed vectors, intravenous delivery",
+     "article": "tsign_note"
+    }
+   ],
+   "years": "2019",
+   "latest_year": 2019
+  },
+  {
+   "id": "dnx2401",
+   "name": "DNX-2401 (Delta-24-RGD)",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase12",
+   "stage_detail": "Phase I, then phase I/II with pembrolizumab (CAPTIVE).",
+   "backbone": "Ad5 with E1A delta-24 deletion (Rb-pathway selective)",
+   "targeting": "RGD-modified fibre (integrin binding)",
+   "payload": "None",
+   "indication": "Recurrent glioblastoma",
+   "route": "Intratumoral",
+   "studies": [
+    "dnx2401_lang",
+    "dnx2401_captive"
+   ],
+   "articles": [
+    "lang",
+    "nassiri"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Tumour-immune data after intratumoral adenovirus; tissue rather than circulating markers.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2018,
+     "event": "Phase I: replication and immunotherapeutic effects in glioma",
+     "article": "lang"
+    },
+    {
+     "year": 2023,
+     "event": "CAPTIVE/KEYNOTE-192: DNX-2401 plus pembrolizumab",
+     "article": "nassiri"
+    }
+   ],
+   "years": "2018-2023",
+   "latest_year": 2023
+  },
+  {
+   "id": "vcn01",
+   "name": "VCN-01",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "phase2",
+   "stage_detail": "Randomised phase 2b (VIRAGE) reported 2026.",
+   "backbone": "Ad5-based, Rb-pathway selective",
+   "targeting": "RGD-modified fibre",
+   "payload": "Hyaluronidase (PH20)",
+   "indication": "Pancreatic cancer with gemcitabine and nab-paclitaxel",
+   "route": "Intravenous; intratumoral",
+   "studies": [
+    "vcn01_iv",
+    "vcn01_virage",
+    "vcn01_it"
+   ],
+   "articles": [
+    "vcn_stroma",
+    "vcn_iv",
+    "vcn_virage"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Systemic adenovirus plus chemotherapy in a randomised setting; an outcome benchmark for virus-plus-chemotherapy designs.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2021,
+     "event": "Stroma disruption by VCN-01 in pancreatic cancer",
+     "article": "vcn_stroma"
+    },
+    {
+     "year": 2022,
+     "event": "Phase I, intravenous VCN-01 with or without chemotherapy",
+     "article": "vcn_iv"
+    },
+    {
+     "year": 2026,
+     "event": "VIRAGE: randomised phase 2b with chemotherapy",
+     "article": "vcn_virage"
+    }
+   ],
+   "years": "2021-2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "orienx010",
+   "name": "OrienX010",
+   "aliases": [],
+   "virus_class": "HSV",
+   "stage": "phase1",
+   "stage_detail": "Phase Ib monotherapy and phase Ib with toripalimab.",
+   "backbone": "HSV-1",
+   "targeting": "Native HSV entry",
+   "payload": "GM-CSF",
+   "indication": "Melanoma",
+   "route": "Intratumoral",
+   "studies": [
+    "orienx010_toripalimab",
+    "orienx010_mono"
+   ],
+   "articles": [
+    "cui",
+    "liu"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2022,
+     "event": "Phase Ib monotherapy in melanoma",
+     "article": "cui"
+    },
+    {
+     "year": 2024,
+     "event": "Neoadjuvant OrienX010 plus toripalimab, acral melanoma",
+     "article": "liu"
+    }
+   ],
+   "years": "2022-2024",
+   "latest_year": 2024
+  },
+  {
+   "id": "tvec",
+   "name": "Talimogene laherparepvec (T-VEC)",
+   "aliases": [
+    "OncoVEX-GM-CSF",
+    "Imlygic"
+   ],
+   "virus_class": "HSV",
+   "stage": "approved",
+   "stage_detail": "Approved for unresectable melanoma after the phase III OPTiM trial; combination with pembrolizumab was tested in a phase III trial (MASTERKEY-265). Approval dates are not re-verified here.",
+   "backbone": "HSV-1 with ICP34.5 and ICP47 deletions",
+   "targeting": "Native HSV entry",
+   "payload": "GM-CSF",
+   "indication": "Unresectable melanoma",
+   "route": "Intratumoral",
+   "studies": [
+    "tvec_optim",
+    "tvec_masterkey265",
+    "tvec_ribas",
+    "tvec_malvehy",
+    "oncovex_kaufman"
+   ],
+   "articles": [
+    "senzer",
+    "kaufman",
+    "optim",
+    "ribas",
+    "malvehy",
+    "mk265"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "The reference approved oncolytic virus; its response definitions and biopsy biology frame how imaging response is interpreted.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2009,
+     "event": "Local and distant immunity after intralesional OncoVEX-GM-CSF",
+     "article": "kaufman"
+    },
+    {
+     "year": 2009,
+     "event": "OncoVEX-GM-CSF phase II in melanoma",
+     "article": "senzer"
+    },
+    {
+     "year": 2015,
+     "event": "OPTiM: randomised phase III against GM-CSF",
+     "article": "optim"
+    },
+    {
+     "year": 2017,
+     "event": "T-VEC plus pembrolizumab phase Ib, biopsy biology",
+     "article": "ribas"
+    },
+    {
+     "year": 2021,
+     "event": "Non-injected lesion biopsies after T-VEC",
+     "article": "malvehy"
+    },
+    {
+     "year": 2023,
+     "event": "MASTERKEY-265: T-VEC plus pembrolizumab, double-blind",
+     "article": "mk265"
+    }
+   ],
+   "years": "2009-2023",
+   "latest_year": 2023
+  },
+  {
+   "id": "advince",
+   "name": "AdVince",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "preclinical",
+   "stage_detail": "Published preclinical evaluation (2016). Clinical development is not described in this public database.",
+   "backbone": "Ad5-based; fibre modification to verify",
+   "targeting": "Native or modified Ad5 fibre; hepatocyte de-targeting is by microRNA, not receptor",
+   "payload": "None (unarmed; to verify)",
+   "indication": "Liver metastases from neuroendocrine cancer",
+   "route": "Hepatic artery (design intent)",
+   "studies": [
+    "advince_preclinical"
+   ],
+   "articles": [
+    "yu"
+   ],
+   "nen": true,
+   "nen_note": "Neuroendocrine-selective by design: a chromogranin A promoter drives E1A, and miR-122 target sites block replication in hepatocytes.",
+   "advince_note": "The product of interest. Preclinical selectivity and ex vivo cytokine and complement data.",
+   "verification": "Preclinical paper read earlier from the PDF. Design details marked to verify remain unchecked.",
+   "timeline": [
+    {
+     "year": 2016,
+     "event": "Preclinical evaluation of AdVince",
+     "article": "yu"
+    }
+   ],
+   "years": "2016",
+   "latest_year": 2016
+  },
+  {
+   "id": "leja",
+   "name": "Ad5(CgA-E1A-miR122) with somatostatin motifs",
+   "aliases": [],
+   "virus_class": "adenovirus",
+   "stage": "preclinical",
+   "stage_detail": "Preclinical design lineage.",
+   "backbone": "Ad5 with somatostatin motifs in the capsid",
+   "targeting": "CAR and integrins plus somatostatin-receptor binding",
+   "payload": "None (unarmed)",
+   "indication": "Neuroendocrine tumours, midgut carcinoid liver metastases",
+   "route": "Not applicable",
+   "studies": [
+    "leja_nen_preclinical"
+   ],
+   "articles": [
+    "leja"
+   ],
+   "nen": true,
+   "nen_note": "Same CgA-regulated, liver-detargeted principle as AdVince, with added somatostatin-receptor targeting.",
+   "advince_note": "Earlier design lineage of the neuroendocrine-selective vector.",
+   "verification": "Snippet level; citation from memory.",
+   "timeline": [
+    {
+     "year": 2011,
+     "event": "Somatostatin motifs added to a CgA-regulated, miR-122 liver-detargeted adenovirus",
+     "article": "leja"
+    }
+   ],
+   "years": "2011",
+   "latest_year": 2011
+  },
+  {
+   "id": "svv",
+   "name": "Seneca Valley virus (SVV-001, NTX-010)",
+   "aliases": [
+    "NTX-010"
+   ],
+   "virus_class": "picornavirus",
+   "stage": "phase2",
+   "stage_detail": "Randomised phase II (small-cell lung cancer, negative). Phase I in high-grade neuroendocrine neoplasms with ipilimumab and nivolumab is recruiting (NCT06889493); part A data were reported in 2026.",
+   "backbone": "Seneca Valley virus, RNA picornavirus",
+   "targeting": "TEM8 (ANTXR1) per search results; neuroendocrine tropism",
+   "payload": "None (unarmed)",
+   "indication": "Small-cell lung cancer; neuroendocrine-feature solid tumours; high-grade NEN",
+   "route": "Intravenous; intratumoral in the NEN trial (per press release)",
+   "studies": [
+    "svv_alliance",
+    "svv_rudin",
+    "svv_nen_ipinivo"
+   ],
+   "articles": [
+    "rudin",
+    "burke",
+    "n0923",
+    "svv_nct",
+    "svv_nanets",
+    "rv_svv"
+   ],
+   "nen": true,
+   "nen_note": "The only other oncolytic virus with a registered neuroendocrine-neoplasm trial; its early phase I included neuroendocrine-feature tumours.",
+   "advince_note": "Closest neuroendocrine comparator. Single intravenous RNA virus versus repeated hepatic arterial adenovirus; viral detection did not translate into efficacy in the randomised study.",
+   "verification": "2025-2026 items are registry and press level; the primary data were not read.",
+   "timeline": [
+    {
+     "year": 2011,
+     "event": "SVV-001 phase I, adults with neuroendocrine features",
+     "article": "rudin"
+    },
+    {
+     "year": 2014,
+     "event": "NTX-010 phase I in children",
+     "article": "burke"
+    },
+    {
+     "year": 2019,
+     "event": "Alliance N0923: randomised phase II in small-cell lung cancer",
+     "article": "n0923"
+    },
+    {
+     "year": 2022,
+     "event": "Review of Seneca Valley virus and the TEM8/ANTXR1 biomarker",
+     "article": "rv_svv"
+    },
+    {
+     "year": 2025,
+     "event": "SVV-001 with ipilimumab and nivolumab in high-grade NEN (NCT06889493)",
+     "article": "svv_nct"
+    },
+    {
+     "year": 2026,
+     "event": "NANETS 2026 part A report: 13 patients, 3 dose levels",
+     "article": "svv_nanets"
+    }
+   ],
+   "years": "2011-2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "pexavec",
+   "name": "Pexa-Vec (JX-594)",
+   "aliases": [
+    "JX-594"
+   ],
+   "virus_class": "vaccinia",
+   "stage": "phase3",
+   "stage_detail": "Randomised phase III (PHOCUS) and phase IIb (TRAVERSE) did not show a survival benefit.",
+   "backbone": "Vaccinia (Wyeth strain), thymidine kinase deleted",
+   "targeting": "Native vaccinia entry",
+   "payload": "GM-CSF",
+   "indication": "Hepatocellular carcinoma; renal cancer",
+   "route": "Intratumoral; intravenous",
+   "studies": [
+    "pexavec"
+   ],
+   "articles": [
+    "breitbach",
+    "phocus",
+    "traverse",
+    "west"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Negative randomised liver-cancer trials show that imaging and immune pharmacodynamics were not survival surrogates.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2013,
+     "event": "Vascular disruption in humans",
+     "article": "breitbach"
+    },
+    {
+     "year": 2019,
+     "event": "TRAVERSE: second-line Pexa-Vec versus best supportive care",
+     "article": "traverse"
+    },
+    {
+     "year": 2022,
+     "event": "Intravenous vaccinia: differential immune response",
+     "article": "west"
+    },
+    {
+     "year": 2024,
+     "event": "PHOCUS: Pexa-Vec then sorafenib versus sorafenib",
+     "article": "phocus"
+    }
+   ],
+   "years": "2013-2024",
+   "latest_year": 2024
+  },
+  {
+   "id": "vsv",
+   "name": "VSV-IFNb-NIS",
+   "aliases": [],
+   "virus_class": "VSV",
+   "stage": "phase1",
+   "stage_detail": "Phase I studies.",
+   "backbone": "Vesicular stomatitis virus",
+   "targeting": "Native VSV entry",
+   "payload": "Interferon-beta and sodium iodide symporter",
+   "indication": "T-cell lymphoma; endometrial cancer",
+   "route": "Intravenous",
+   "studies": [
+    "vsv_ifnb"
+   ],
+   "articles": [
+    "cook"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2022,
+     "event": "Single-dose systemic VSV-IFNb-NIS in T-cell lymphoma",
+     "article": "cook"
+    }
+   ],
+   "years": "2022",
+   "latest_year": 2022
+  },
+  {
+   "id": "pelareorep",
+   "name": "Pelareorep (reovirus)",
+   "aliases": [],
+   "virus_class": "reovirus",
+   "stage": "phase1",
+   "stage_detail": "Highest stage in this database is cohort and phase I work; later programmes exist but were not reviewed.",
+   "backbone": "Reovirus type 3 Dearing (dsRNA)",
+   "targeting": "Native entry; Ras-pathway selectivity proposed",
+   "payload": "None",
+   "indication": "Colorectal liver metastases and other cancers",
+   "route": "Intravenous",
+   "studies": [
+    "reovirus_repeat"
+   ],
+   "articles": [
+    "reo1",
+    "reo2",
+    "reo3"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Repeat-dose innate response with a refractory interval; relevant to cycle-to-cycle cytokine induction.",
+   "verification": "Abstract level for two items.",
+   "timeline": [
+    {
+     "year": 2008,
+     "event": "Reovirus phase I, 76 courses, no DLT, neutralising antibodies",
+     "article": "reo1"
+    },
+    {
+     "year": 2015,
+     "event": "NK-cell and interferon gene response after repeated reovirus doses",
+     "article": "reo2"
+    },
+    {
+     "year": 2026,
+     "event": "Repeat-dose neoadjuvant reovirus cohorts",
+     "article": "reo3"
+    }
+   ],
+   "years": "2008-2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "oh2",
+   "name": "OH2",
+   "aliases": [],
+   "virus_class": "HSV",
+   "stage": "phase12",
+   "stage_detail": "Phase Ia/Ib in melanoma.",
+   "backbone": "HSV-2",
+   "targeting": "Native HSV entry",
+   "payload": "GM-CSF",
+   "indication": "Melanoma after PD-1 treatment",
+   "route": "Intratumoral",
+   "studies": [
+    "oh2"
+   ],
+   "articles": [
+    "oh2"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Olink biomarker study after intratumoral virus in melanoma.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2025,
+     "event": "Phase Ia/Ib in PD-1 pretreated melanoma with biomarkers",
+     "article": "oh2"
+    }
+   ],
+   "years": "2025",
+   "latest_year": 2025
+  },
+  {
+   "id": "v937",
+   "name": "V937 (coxsackievirus A21)",
+   "aliases": [],
+   "virus_class": "picornavirus",
+   "stage": "phase1",
+   "stage_detail": "Phase Ib with pembrolizumab (CAPRA).",
+   "backbone": "Coxsackievirus A21, RNA picornavirus",
+   "targeting": "ICAM-1 and DAF (natural receptors)",
+   "payload": "None",
+   "indication": "Melanoma",
+   "route": "Intratumoral; intravenous",
+   "studies": [
+    "v937_capra"
+   ],
+   "articles": [
+    "silk"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "Interferon-gamma-related genes with response in a combination setting.",
+   "verification": "Built from this database's study records and the article notes; see the verification marks on each article.",
+   "timeline": [
+    {
+     "year": 2022,
+     "event": "CAPRA: V937 plus pembrolizumab in melanoma",
+     "article": "silk"
+    }
+   ],
+   "years": "2022",
+   "latest_year": 2022
+  },
+  {
+   "id": "asp9801",
+   "name": "ASP9801",
+   "aliases": [],
+   "virus_class": "vaccinia",
+   "stage": "phase1",
+   "stage_detail": "Early clinical, stage per the repository record.",
+   "backbone": "Vaccinia",
+   "targeting": "Native entry",
+   "payload": "IL-7 and IL-12 (to verify)",
+   "indication": "Solid tumours",
+   "route": "Intratumoral",
+   "studies": [
+    "asp9801"
+   ],
+   "articles": [
+    "asp_note"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "Primary paper not recorded here.",
+   "timeline": [
+    {
+     "year": 2020,
+     "event": "ASP9801 repeated-injection kinetics (repository notes 38 and 40)",
+     "article": "asp_note"
+    }
+   ],
+   "years": "2020",
+   "latest_year": 2020
+  },
+  {
+   "id": "lerapolturev",
+   "name": "Lerapolturev (PVSRIPO)",
+   "aliases": [],
+   "virus_class": "picornavirus",
+   "stage": "phase1",
+   "stage_detail": "Early clinical, stage per the repository record.",
+   "backbone": "Poliovirus type 1 with rhinovirus 2 IRES",
+   "targeting": "CD155 (poliovirus receptor)",
+   "payload": "None",
+   "indication": "Melanoma; glioblastoma",
+   "route": "Intratumoral",
+   "studies": [
+    "lerapolturev_pbmc"
+   ],
+   "articles": [
+    "lera_note"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "Primary paper not recorded here.",
+   "timeline": [
+    {
+     "year": 2020,
+     "event": "Lerapolturev: peripheral immune function and progression-free survival",
+     "article": "lera_note"
+    }
+   ],
+   "years": "2020",
+   "latest_year": 2020
+  },
+  {
+   "id": "tg6002",
+   "name": "TG6002 with 5-fluorocytosine",
+   "aliases": [],
+   "virus_class": "vaccinia",
+   "stage": "phase1",
+   "stage_detail": "Phase I with oral 5-fluorocytosine.",
+   "backbone": "Vaccinia",
+   "targeting": "Native entry",
+   "payload": "Prodrug-converting enzyme (to verify)",
+   "indication": "Liver-dominant metastatic colorectal cancer",
+   "route": "Intrahepatic artery",
+   "studies": [
+    "tg6002_iha"
+   ],
+   "articles": [
+    "tg_note"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "A vaccinia delivered by hepatic artery to liver metastases: a delivery-route comparator.",
+   "verification": "Primary paper not recorded here.",
+   "timeline": [
+    {
+     "year": 2022,
+     "event": "TG6002 with oral 5-fluorocytosine, hepatic-artery delivery",
+     "article": "tg_note"
+    }
+   ],
+   "years": "2022",
+   "latest_year": 2022
+  },
+  {
+   "id": "can3110",
+   "name": "CAN-3110",
+   "aliases": [],
+   "virus_class": "HSV",
+   "stage": "phase1",
+   "stage_detail": "Early clinical in glioblastoma.",
+   "backbone": "HSV-1 (rQNestin34.5v.2)",
+   "targeting": "Native HSV entry",
+   "payload": "ICP34.5 under a nestin promoter",
+   "indication": "Recurrent glioblastoma",
+   "route": "Intratumoral",
+   "studies": [
+    "can3110_gbm"
+   ],
+   "articles": [
+    "can_note"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "Primary paper not recorded here.",
+   "timeline": [
+    {
+     "year": 2023,
+     "event": "CAN-3110: immune changes linked to survival in glioblastoma",
+     "article": "can_note"
+    }
+   ],
+   "years": "2023",
+   "latest_year": 2023
+  },
+  {
+   "id": "h101",
+   "name": "H101 (Oncorine)",
+   "aliases": [
+    "Oncorine"
+   ],
+   "virus_class": "adenovirus",
+   "stage": "approved",
+   "stage_detail": "Approved in China in 2005 for head and neck / nasopharyngeal cancer with cisplatin-based chemotherapy, on the basis of a randomised phase III trial.",
+   "backbone": "Ad5 with E1B-55K and E3 region deletions",
+   "targeting": "Native receptors",
+   "payload": "None (unarmed)",
+   "indication": "Head and neck and nasopharyngeal cancer; oesophageal cancer in trials",
+   "route": "Intratumoral",
+   "studies": [],
+   "articles": [
+    "h101"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "The first approved oncolytic adenovirus, and a close relative of ONYX-015; the oldest outcome evidence for a replicating adenovirus.",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2004,
+     "event": "Phase III with cisplatin-based chemotherapy in head and neck or oesophageal squamous cancer",
+     "article": "h101"
+    },
+    {
+     "year": 2005,
+     "event": "Approved in China (per secondary sources)"
+    }
+   ],
+   "years": "2004-2005",
+   "latest_year": 2005
+  },
+  {
+   "id": "g47",
+   "name": "G47delta (teserpaturev, Delytact)",
+   "aliases": [
+    "teserpaturev",
+    "Delytact"
+   ],
+   "virus_class": "HSV",
+   "stage": "approved",
+   "stage_detail": "Conditional, time-limited approval in Japan in June 2021 for malignant glioma, after a single-arm phase 2 trial.",
+   "backbone": "HSV-1, triple-mutated (ICP34.5, ICP6, ICP47)",
+   "targeting": "Native HSV entry",
+   "payload": "None",
+   "indication": "Residual or recurrent glioblastoma",
+   "route": "Intratumoral (stereotactic)",
+   "studies": [],
+   "articles": [
+    "g47"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2021,
+     "event": "Conditional approval in Japan"
+    },
+    {
+     "year": 2022,
+     "event": "G47delta phase 2 in residual or recurrent glioblastoma",
+     "article": "g47"
+    }
+   ],
+   "years": "2021-2022",
+   "latest_year": 2022
+  },
+  {
+   "id": "rp1",
+   "name": "RP1 (vusolimogene oderparepvec, Tudriqev)",
+   "aliases": [
+    "Tudriqev",
+    "vusolimogene oderparepvec"
+   ],
+   "virus_class": "HSV",
+   "stage": "approved",
+   "stage_detail": "FDA accelerated approval on 6 Aug 2026 with nivolumab for anti-PD-1-refractory cutaneous melanoma; advisory committee on 30 Jul 2026. Based on the single-arm IGNYTE trial.",
+   "backbone": "HSV-1 with fusogenic GALV-GP-R- protein",
+   "targeting": "Native HSV entry",
+   "payload": "GM-CSF and GALV-GP-R-",
+   "indication": "Anti-PD-1-failed cutaneous melanoma",
+   "route": "Intratumoral every 2 weeks for 8 doses, nivolumab from week 3",
+   "studies": [],
+   "articles": [
+    "rp1_ign",
+    "rp1_appr",
+    "rp1_fda"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "A second oncolytic virus approved in the US; any statement that T-VEC is the only approved oncolytic virus there is now out of date.",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2025,
+     "event": "IGNYTE: RP1 plus nivolumab, anti-PD-1-failed melanoma",
+     "article": "rp1_ign"
+    },
+    {
+     "year": 2026,
+     "event": "FDA accelerated approval of RP1 (Tudriqev) with nivolumab, 6 Aug 2026",
+     "article": "rp1_fda"
+    },
+    {
+     "year": 2026,
+     "event": "RP1: first approval summary",
+     "article": "rp1_appr"
+    }
+   ],
+   "years": "2025-2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "cg0070",
+   "name": "Cretostimogene grenadenorepvec (CG0070)",
+   "aliases": [
+    "CG0070"
+   ],
+   "virus_class": "adenovirus",
+   "stage": "phase3",
+   "stage_detail": "Phase 3 single-arm BOND-003 reported (cohort C); a rolling biologics submission was reported from Nov 2025 (verify).",
+   "backbone": "Adenovirus with an E2F promoter driving E1A (RB-pathway selective)",
+   "targeting": "Native receptors",
+   "payload": "GM-CSF",
+   "indication": "BCG-unresponsive non-muscle-invasive bladder cancer",
+   "route": "Intravesical",
+   "studies": [],
+   "articles": [
+    "cg_lancet",
+    "cg_abs"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "An oncolytic adenovirus close to approval; a late-stage adenovirus precedent.",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2026,
+     "event": "BOND-003 cohort C, Lancet Oncology 2026",
+     "article": "cg_lancet"
+    },
+    {
+     "year": 2026,
+     "event": "BOND-003: cystectomy-free survival, conference abstract",
+     "article": "cg_abs"
+    }
+   ],
+   "years": "2026",
+   "latest_year": 2026
+  },
+  {
+   "id": "olvivec",
+   "name": "Olvi-Vec (olvimulogene nanivacirepvec; GL-ONC1, GLV-1h68)",
+   "aliases": [
+    "GL-ONC1",
+    "GLV-1h68"
+   ],
+   "virus_class": "vaccinia",
+   "stage": "phase3",
+   "stage_detail": "Phase 3 OnPrime/GOG-3076 recruiting since 31 Aug 2022; primary completion December 2026 per the registry record. Phase 2 VIRO-15 reported in 2023.",
+   "backbone": "Vaccinia (Lister-derived, multi-gene insertions)",
+   "targeting": "Native vaccinia entry",
+   "payload": "Reporter genes (GLV-1h68 type)",
+   "indication": "Platinum-resistant or refractory ovarian cancer",
+   "route": "Intraperitoneal",
+   "studies": [],
+   "articles": [
+    "glv_nen",
+    "viro15",
+    "onprime"
+   ],
+   "nen": true,
+   "nen_note": "GLV-1h68 was highly active in neuroendocrine neoplasm cell lines (2020), and the registry links it to Olvi-Vec.",
+   "advince_note": "A vaccinia with preclinical neuroendocrine activity that reached phase 3 in another tumour type.",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2020,
+     "event": "GLV-1h68 active in neuroendocrine neoplasm cell lines",
+     "article": "glv_nen"
+    },
+    {
+     "year": 2022,
+     "event": "OnPrime/GOG-3076 phase 3 (NCT05281471)",
+     "article": "onprime"
+    },
+    {
+     "year": 2023,
+     "event": "VIRO-15: Olvi-Vec priming before chemotherapy in platinum-resistant ovarian cancer",
+     "article": "viro15"
+    }
+   ],
+   "years": "2020-2023",
+   "latest_year": 2023
+  },
+  {
+   "id": "obp301",
+   "name": "OBP-301 (telomelysin, suratadenoturev)",
+   "aliases": [
+    "telomelysin",
+    "suratadenoturev"
+   ],
+   "virus_class": "adenovirus",
+   "stage": "phase2",
+   "stage_detail": "Phase I with radiotherapy in oesophageal cancer, NRG-GI007 phase I with chemoradiation, and a phase II with pembrolizumab.",
+   "backbone": "Ad5 with an hTERT promoter driving E1",
+   "targeting": "Native receptors",
+   "payload": "None",
+   "indication": "Oesophageal cancer; other solid tumours",
+   "route": "Intratumoral (endoscopic)",
+   "studies": [],
+   "articles": [
+    "obp_abs1",
+    "obp_abs2",
+    "obp_nct1",
+    "obp_nct2"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full. Primary phase I papers were not located.",
+   "timeline": [
+    {
+     "year": 2009,
+     "event": "Early phase I, intratumoral telomelysin (conference abstract)",
+     "article": "obp_abs1"
+    },
+    {
+     "year": 2019,
+     "event": "Endoscopic OBP-301 with radiotherapy in oesophageal cancer (conference abstract)",
+     "article": "obp_abs2"
+    },
+    {
+     "year": 2019,
+     "event": "OBP-301 with pembrolizumab (NCT03921021)",
+     "article": "obp_nct2"
+    },
+    {
+     "year": 2020,
+     "event": "NRG-GI007: OBP-301 with chemoradiation (NCT04391049)",
+     "article": "obp_nct1"
+    }
+   ],
+   "years": "2009-2020",
+   "latest_year": 2020
+  },
+  {
+   "id": "vg161",
+   "name": "VG161",
+   "aliases": [],
+   "virus_class": "HSV",
+   "stage": "phase2",
+   "stage_detail": "Phase 1 in refractory hepatocellular carcinoma published in Nature 2025; phase 2 with nivolumab is registered.",
+   "backbone": "HSV-1",
+   "targeting": "Native HSV entry",
+   "payload": "IL-12, IL-15, IL-15 receptor alpha and a PD-1/PD-L1-blocking fusion protein",
+   "indication": "Refractory hepatocellular carcinoma",
+   "route": "Intratumoral, liver",
+   "studies": [],
+   "articles": [
+    "vg_nat",
+    "vg_op",
+    "vg_nct2"
+   ],
+   "nen": false,
+   "nen_note": "",
+   "advince_note": "A liver-directed, multi-armed oncolytic virus with a predictive-gene analysis; relevant for intrahepatic delivery.",
+   "verification": "New lead from 2026 searches. Facts come from search results, abstracts and secondary sources; none of the primary papers was read in full.",
+   "timeline": [
+    {
+     "year": 2022,
+     "event": "VG161 with nivolumab, phase 2 (NCT05223816)",
+     "article": "vg_nct2"
+    },
+    {
+     "year": 2025,
+     "event": "Commentary on VG161 in refractory liver cancer",
+     "article": "vg_op"
+    },
+    {
+     "year": 2025,
+     "event": "VG161 in refractory hepatocellular carcinoma, phase 1",
+     "article": "vg_nat"
+    }
+   ],
+   "years": "2022-2025",
+   "latest_year": 2025
+  }
+ ]
+}

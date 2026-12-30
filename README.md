@@ -246,3 +246,10 @@ Partial original text audit; visual audit pending.
 
 ## Paper 40 — Adenovirus prime-boost hypothesis
 [Notes](Literature/40_Adenovirus_Prime_Boost_Comparative_Evidence.md)
+
+## Product profiles and reviews (added 30 Dec 2026)
+
+- `data/products.json`: one profile per virus product (29), with stage reached (preclinical to approved), year range, platform, payload, timeline and linked articles. Every article carries a reading status; items from 2025-2026 searches are snippet, abstract or secondary-source level and marked as such.
+- `data/reviews.json`: recent neuroendocrine and oncolytic-virus reviews and the suggested discussion gaps.
+- `python3 scripts/build.py` checks that product study ids and article keys exist, and also writes `Evidence/OV_Product_Profiles.md`.
+- Run `python3 scripts/check_public.py` before any commit.
